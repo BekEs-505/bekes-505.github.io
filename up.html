@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" type="image/png" href="https://i.imgur.com/2wbjIOh.png">
+<title>BEKES منشئ مستودعات Sileo</title>
+<style>
+:root{
+  --bg:#070710;
+  --bg-card:rgba(255,255,255,0.035);
+  --bg-card-hover:rgba(255,255,255,0.06);
+  --bg-elevated:rgba(255,255,255,0.05);
+  --bg-input:rgba(255,255,255,0.04);
+  --text:#ffffff;
+  --text-2:rgba(255,255,255,0.62);
+  --text-3:rgba(255,255,255,0.34);
+  --border:rgba(255,255,255,0.09);
+  --border-bright:rgba(255,255,255,0.18);
+  --accent-violet:#7c3aed;
+  --accent-cyan:#06b6d4;
+  --accent-purple:#a855f7;
+  --success:#10b981;
+  --error:#ef4444;
+  --warn:#f59e0b;
+  --gradient-main:linear-gradient(135deg,#7c3aed 0%,#a855f7 35%,#06b6d4 100%);
+  --gradient-btn:linear-gradient(135deg,#7c3aed 0%,#a855f7 100%);
+  --gradient-success:linear-gradient(135deg,#10b981 0%,#06b6d4 100%);
+  --gradient-danger:linear-gradient(135deg,#ef4444 0%,#f97316 100%);
+  --radius-sm:10px;
+  --radius:16px;
+  --radius-lg:22px;
+  --sans:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Arabic','Inter','Segoe UI',Roboto,sans-serif;
+  --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{
+  font-family:var(--sans);
+  background:#070710;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 50% -10%, rgba(124,58,237,.22), transparent 65%),
+    radial-gradient(ellipse 50% 40% at 85% 8%, rgba(6,182,212,.1), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 15% 8%, rgba(168,85,247,.1), transparent 60%),
+    radial-gradient(ellipse 40% 60% at 50% 100%, rgba(6,182,212,.06), transparent 60%);
+  background-attachment:fixed;
+  color:var(--text);
+  min-height:100vh;
+  padding-bottom:80px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  letter-spacing:-0.011em;
+  overflow-x:hidden;
+}
+::selection{background:var(--accent-violet);color:#fff}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.1);border-radius:4px}
+::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,0.2)}
+
+.app{max-width:760px;margin:0 auto;padding:0 20px;position:relative}
+
+.hero{padding:64px 0 44px;text-align:center;position:relative}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.3);border-radius:100px;font-size:11px;font-weight:600;letter-spacing:0.5px;color:#c4b5fd;margin-bottom:24px}
+.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:#a855f7;box-shadow:0 0 10px #a855f7}
+.hero-icon{width:96px;height:96px;margin:0 auto 24px;border-radius:24px;padding:3px;background:var(--gradient-main);box-shadow:0 20px 60px rgba(124,58,237,.4),0 0 80px rgba(168,85,247,.25);position:relative}
+.hero-icon-inner{width:100%;height:100%;border-radius:21px;overflow:hidden;background:#0d0d18;display:flex;align-items:center;justify-content:center}
+.hero-icon img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-title{font-size:52px;font-weight:800;letter-spacing:-0.04em;line-height:1;margin-bottom:14px;background:linear-gradient(135deg,#ffffff 0%,#c4b5fd 50%,#67e8f9 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero-subtitle{font-size:15px;color:var(--text-2);font-weight:500;max-width:420px;margin:0 auto;line-height:1.6}
+.hero-features{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:28px}
+.feature{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:100px;font-size:11.5px;font-weight:500;color:var(--text-2);transition:all .2s}
+.feature:hover{border-color:var(--border-bright);background:rgba(255,255,255,0.07);color:var(--text)}
+.feature::before{content:'✓';color:#10b981;font-weight:700;font-size:11px}
+
+.section{margin-bottom:40px}
+.section-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.section-num{width:32px;height:32px;border-radius:10px;background:var(--gradient-btn);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:12px;font-weight:700;color:#fff;box-shadow:0 4px 16px rgba(124,58,237,.35);flex-shrink:0}
+.section-title{font-size:18px;font-weight:700;letter-spacing:-0.01em;color:var(--text)}
+.section-subtitle{font-size:11px;color:var(--text-3);margin-top:2px;font-weight:500}
+
+.card{background:var(--bg-card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;position:relative}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.15),transparent);pointer-events:none}
+
+.field{padding:16px 20px;border-bottom:1px solid var(--border);display:flex;flex-direction:column;gap:6px;transition:background .2s}
+.field:last-child{border-bottom:none}
+.field:focus-within{background:rgba(124,58,237,.04)}
+.field label{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--text-2);letter-spacing:0.3px}
+.field label .icon{font-size:14px;opacity:.85}
+.field input{background:transparent;border:none;outline:none;color:var(--text);font-family:var(--sans);font-size:14.5px;font-weight:500;padding:6px 0;width:100%;letter-spacing:0}
+.field input::placeholder{color:var(--text-3);font-weight:400}
+.field .hint{font-size:11px;color:var(--text-3);font-weight:500;line-height:1.5;margin-top:2px}
+
+.dropzone{border:1.5px dashed var(--border-bright);border-radius:var(--radius-lg);padding:56px 24px;text-align:center;cursor:pointer;transition:all .3s cubic-bezier(.4,0,.2,1);background:var(--bg-card);position:relative;overflow:hidden}
+.dropzone::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center, rgba(124,58,237,.12), transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.dropzone:hover::before,.dropzone.dragover::before{opacity:1}
+.dropzone:hover,.dropzone.dragover{border-color:#a855f7;border-style:solid;background:rgba(124,58,237,.04);transform:translateY(-2px)}
+.dropzone-icon{display:inline-flex;width:56px;height:56px;border-radius:16px;background:var(--gradient-btn);align-items:center;justify-content:center;font-size:26px;margin-bottom:16px;box-shadow:0 8px 24px rgba(124,58,237,.35);transition:transform .3s}
+.dropzone:hover .dropzone-icon{transform:scale(1.05) rotate(-4deg)}
+.dropzone-text{font-size:15px;font-weight:700;color:var(--text);margin-bottom:6px}
+.dropzone-hint{font-size:12px;color:var(--text-3);font-weight:500}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;font-family:var(--sans);font-size:14.5px;font-weight:700;letter-spacing:0.01em;border:none;border-radius:14px;cursor:pointer;transition:all .2s cubic-bezier(.4,0,.2,1);width:100%;position:relative;overflow:hidden}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--gradient-btn);color:#fff;box-shadow:0 8px 24px rgba(124,58,237,.4),inset 0 1px 0 rgba(255,255,255,.15)}
+.btn-primary::after{content:'';position:absolute;inset:0;background:linear-gradient(120deg, transparent 30%, rgba(255,255,255,.25) 50%, transparent 70%);transform:translateX(-100%);transition:transform .7s}
+.btn-primary:hover:not(:disabled){box-shadow:0 12px 32px rgba(124,58,237,.55),inset 0 1px 0 rgba(255,255,255,.2);transform:translateY(-1px)}
+.btn-primary:hover:not(:disabled)::after{transform:translateX(100%)}
+.btn-primary:disabled{opacity:.35;cursor:not-allowed;box-shadow:none;transform:none}
+.btn-secondary{background:var(--bg-elevated);color:var(--text);border:1px solid var(--border);box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.btn-secondary:hover{background:rgba(255,255,255,0.08);border-color:var(--border-bright);transform:translateY(-1px)}
+.btn-danger{background:rgba(239,68,68,.1);color:#fca5a5;border:1px solid rgba(239,68,68,.3)}
+.btn-danger:hover{background:rgba(239,68,68,.18);border-color:rgba(239,68,68,.5);color:#fecaca}
+.btn-sm{padding:9px 14px;font-size:12px;width:auto;border-radius:10px;gap:6px}
+.btn-accent{background:rgba(168,85,247,.12);color:#d8b4fe;border:1px solid rgba(168,85,247,.3)}
+.btn-accent:hover{background:rgba(168,85,247,.2);border-color:rgba(168,85,247,.5);color:#e9d5ff}
+
+.pkg-list{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.pkg-empty{text-align:center;padding:24px 20px;font-size:12.5px;color:var(--text-3);font-weight:500}
+.pkg-card{background:var(--bg-card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;position:relative;animation:slideIn .3s cubic-bezier(.4,0,.2,1);transition:border-color .2s}
+.pkg-card:hover{border-color:var(--border-bright)}
+@keyframes slideIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.pkg-head{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;gap:12px;border-bottom:1px solid var(--border)}
+.pkg-info{flex:1;min-width:0}
+.pkg-name{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--text);letter-spacing:-0.005em}
+.pkg-meta{font-size:11.5px;color:var(--text-3);margin-top:3px;direction:ltr;text-align:right;font-weight:500}
+.pkg-actions{display:flex;gap:8px;padding:12px 18px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+.pkg-details{padding:18px;display:flex;flex-direction:column;gap:14px}
+.pkg-details[hidden]{display:none}
+.pkg-details .field{padding:0;border:none}
+.pkg-details .field:focus-within{background:transparent}
+.pkg-details textarea{background:var(--bg-input);border:1px solid var(--border);border-radius:var(--radius-sm);color:var(--text);font-family:var(--sans);font-size:13px;padding:11px 13px;min-height:74px;resize:vertical;outline:none;width:100%;line-height:1.6;transition:border-color .15s, background .15s;font-weight:500}
+.pkg-details textarea:focus{border-color:var(--accent-violet);background:rgba(124,58,237,.04)}
+
+.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.social-grid input{background:var(--bg-input);border:1px solid var(--border);border-radius:var(--radius-sm);color:var(--text);font-family:var(--sans);font-size:12.5px;padding:10px 12px;outline:none;transition:border-color .15s, background .15s;font-weight:500}
+.social-grid input:focus{border-color:var(--accent-violet);background:rgba(124,58,237,.04)}
+
+.shots-strip{display:flex;gap:8px;overflow-x:auto;padding:4px 0;scrollbar-width:none;align-items:center}
+.shots-strip::-webkit-scrollbar{display:none}
+.shot-thumb{position:relative;width:68px;height:118px;border-radius:10px;overflow:hidden;flex-shrink:0;border:1px solid var(--border);background:var(--bg-elevated)}
+.shot-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.shot-thumb .remove-shot{position:absolute;top:4px;left:4px;width:20px;height:20px;border-radius:50%;background:rgba(0,0,0,.75);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:11px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:700;transition:background .15s;backdrop-filter:blur(8px)}
+.shot-thumb .remove-shot:hover{background:var(--error)}
+.shot-add-btn{width:68px;height:118px;border-radius:10px;border:1.5px dashed var(--border-bright);background:var(--bg-input);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--text-2);font-size:11px;font-weight:600;flex-shrink:0;transition:all .15s}
+.shot-add-btn:hover{border-color:var(--accent-violet);color:#d8b4fe;background:rgba(124,58,237,.06)}
+.shot-add-btn .plus{font-size:22px;line-height:1;font-weight:300}
+
+.status{margin-top:16px;border-radius:var(--radius);padding:16px 20px;font-size:13.5px;line-height:1.75;display:none;animation:statusIn .3s ease;font-weight:500;border:1px solid;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+@keyframes statusIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.status.show{display:block}
+.status.info{background:rgba(6,182,212,.08);border-color:rgba(6,182,212,.25);color:#67e8f9}
+.status.success{background:rgba(16,185,129,.08);border-color:rgba(16,185,129,.3);color:#6ee7b7}
+.status.error{background:rgba(239,68,68,.08);border-color:rgba(239,68,68,.3);color:#fca5a5}
+.status.warn{background:rgba(245,158,11,.08);border-color:rgba(245,158,11,.3);color:#fcd34d}
+.status strong{color:var(--text);font-weight:700}
+.status a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+.log{margin-top:12px;max-height:220px;overflow-y:auto;font-size:11.5px;font-family:var(--mono);direction:ltr;text-align:left;background:#030308;border-radius:var(--radius);padding:14px 18px;border:1px solid var(--border);display:none;line-height:1.65}
+.log.show{display:block}
+.log-line{padding:1px 0;color:var(--text-2);white-space:pre-wrap;word-break:break-all}
+.log-line.ok{color:#6ee7b7}
+.log-line.err{color:#fca5a5}
+.log-line.info{color:#67e8f9}
+
+.repo-info{text-align:center;padding:10px 0 4px;font-size:12px;color:var(--text-3);font-weight:500;min-height:24px}
+.repo-info strong{color:#d8b4fe;font-weight:700}
+.repo-loader{display:inline-block;width:14px;height:14px;border:2px solid rgba(168,85,247,.3);border-top-color:#a855f7;border-radius:50%;animation:spin .8s linear infinite;vertical-align:middle;margin-left:6px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.footer{text-align:center;padding:48px 0 24px;font-size:11.5px;color:var(--text-3);border-top:1px solid var(--border);margin-top:48px;font-weight:500;line-height:1.8}
+.footer a{color:#a855f7;text-decoration:none;transition:color .15s;font-weight:600}
+.footer a:hover{color:#c4b5fd}
+.footer-credit{margin-top:8px;display:inline-flex;align-items:center;gap:6px}
+
+@media (max-width:520px){
+  .app{padding:0 16px}
+  .hero{padding:44px 0 32px}
+  .hero-icon{width:80px;height:80px;border-radius:20px;padding:3px}
+  .hero-icon-inner{border-radius:18px}
+  .hero-title{font-size:38px}
+  .hero-subtitle{font-size:13.5px}
+  .section{margin-bottom:32px}
+  .section-num{width:28px;height:28px;font-size:11px}
+  .section-title{font-size:16px}
+  .field{padding:14px 16px}
+  .dropzone{padding:44px 20px}
+  .btn{padding:15px 20px;font-size:14px}
+  .social-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="app">
+
+  <header class="hero">
+    <div class="hero-badge">BekesDev</div>
+    <div class="hero-icon">
+      <div class="hero-icon-inner">
+        <img src="https://i.imgur.com/2wbjIOh.png" alt="BEKES"
+             onerror="this.onerror=null;this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3QgZmlsbD0iIzBkMGQxOCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ii8+PHRleHQgeD0iMzIiIHk9IjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYTg1NWY3IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9ImJvbGQiPlI8L3RleHQ+PC9zdmc+'">
+      </div>
+    </div>
+    <h1 class="hero-title">منشئ مستودعات Sileo</h1>
+    <p class="hero-subtitle">أداة احترافية لبناء مستودعات Sileo ورفعها إلى GitHub  بواسطة بيكاس </p>
+    <div class="hero-features">
+      <span class="feature">رفع فوري</span>
+      <span class="feature">تجاهل المكرر</span>
+      <span class="feature">إدارة كاملة</span>
+      <span class="feature">دعم rootless/roothide/rootful</span>
+    </div>
+  </header>
+
+  <!-- 01 · CONFIG -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">01</div>
+      <div>
+        <div class="section-title">الإعدادات</div>
+        <div class="section-subtitle">يتم حفظها تلقائياً في متصفحك</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="field">
+        <label><span class="icon">🔑</span> رمز الوصول الشخصي — GitHub Token</label>
+        <input id="token" type="password" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" autocomplete="off">
+        <div class="hint">رمز fine-grained مع صلاحية Contents: Write</div>
+      </div>
+      <div class="field">
+        <label><span class="icon">👤</span> اسم المستخدم</label>
+        <input id="owner" placeholder="BekEs-505" autocomplete="off">
+      </div>
+      <div class="field">
+        <label><span class="icon">📁</span> اسم المستودع</label>
+        <input id="repo" placeholder="bekes-505.github.io" autocomplete="off">
+      </div>
+      <div class="field">
+        <label><span class="icon">🌿</span> الفرع</label>
+        <input id="branch" placeholder="main" value="main" autocomplete="off">
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · LOCAL PACKAGES -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">02</div>
+      <div>
+        <div class="section-title">حزم جديدة للرفع</div>
+        <div class="section-subtitle">أضف ملفات .deb — يتم تصنيفها تلقائياً حسب المعمارية</div>
+      </div>
+    </div>
+    <div class="dropzone" id="dropzone">
+      <div class="dropzone-icon">📥</div>
+      <div class="dropzone-text">اسحب ملفات .deb هنا</div>
+      <div class="dropzone-hint">أو اضغط للاختيار من جهازك</div>
+    </div>
+    <input id="debInput" type="file" accept=".deb" multiple hidden>
+    <div class="pkg-list" id="pkgList"></div>
+    <div id="pkgEmpty" class="pkg-empty" style="display:none">— لا توجد حزم بعد —</div>
+  </section>
+
+  <!-- 03 · REPO MANAGEMENT -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">03</div>
+      <div>
+        <div class="section-title">إدارة المستودع</div>
+        <div class="section-subtitle">حذف الأدوات الموجودة، تعديلها، أو إضافة لقطات</div>
+      </div>
+    </div>
+    <button class="btn btn-accent" id="loadRepoBtn">
+      🔄 عرض أدوات المستودع
+    </button>
+    <div class="repo-info" id="repoInfo"></div>
+    <div class="pkg-list" id="repoList"></div>
+  </section>
+
+  <!-- 04 · EXECUTE -->
+  <section class="section">
+    <div class="section-head">
+      <div class="section-num">04</div>
+      <div>
+        <div class="section-title">التنفيذ</div>
+        <div class="section-subtitle">رفع الحزم الجديدة إلى GitHub</div>
+      </div>
+    </div>
+    <button class="btn btn-primary" id="uploadBtn" disabled>
+      <span>⬆️</span><span>رفع إلى GitHub</span>
+    </button>
+    <button class="btn btn-secondary" id="clearBtn" style="margin-top:10px">
+      🗑️ مسح الحزم المحلية
+    </button>
+  </section>
+
+  <div class="status" id="status"></div>
+  <div class="log" id="log"></div>
+
+  <footer class="footer">
+    BEKES منشئ مستودعات Sileo<br>
+    <div class="footer-credit">
+      <a href="https://github.com/BekEs-505" target="_blank">بيكاس | BekEs</a>
+      <span>@</span>
+      <span>2034</span>
+    </div>
+  </footer>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/spark-md5@3.0.2/spark-md5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lzma@2.3.0/src/lzma_worker-min.js"></script>
+
+<script>
+'use strict';
+
+/* ═══════════════════════════════════════════════════════════
+   STATE
+   ═══════════════════════════════════════════════════════════ */
+const State = {
+  packages: [],
+  repoPackages: [],
+  repoLoaded: false,
+  uploading: false,
+};
+const $ = id => document.getElementById(id);
+
+/* ═══════════════════════════════════════════════════════════
+   FIXED CONFIG
+   ═══════════════════════════════════════════════════════════ */
+const FIXED_HEADER_URL = 'https://raw.githubusercontent.com/BekEs-505/main/header.png';
+const FIXED_TINT_COLOR = '#5AC8FA';
+const SOURCE_ICON      = 'https://i.imgur.com/2wbjIOh.png';
+const FORCED_SECTION   = 'Tweaks';
+const FIXED_SOCIAL = {
+  x: 'B6_7E', snapchat: 'B6_7E', telegram: 'B6_7E',
+  instagram: 'B6_7E', tiktok: 'B6_7E'
+};
+
+/* ═══════════════════════════════════════════════════════════
+   ARCH FOLDER COLORS (visual indicator)
+   ═══════════════════════════════════════════════════════════ */
+const ARCH_COLORS = {
+  rootless: '#06b6d4',
+  roothide: '#a855f7',
+  rootful:  '#10b981'
+};
+const ARCH_FOLDERS = ['rootless', 'roothide', 'rootful'];
+
+/* ═══════════════════════════════════════════════════════════
+   UTILITIES
+   ═══════════════════════════════════════════════════════════ */
+function uint8ToBase64(u8) {
+  let bin = '';
+  const CHUNK = 0x8000;
+  for (let i = 0; i < u8.length; i += CHUNK) {
+    bin += String.fromCharCode.apply(null, u8.subarray(i, i + CHUNK));
+  }
+  return btoa(bin);
+}
+function bufToHex(buf) {
+  return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+function formatSize(bytes) {
+  if (bytes >= 1048576) return (bytes / 1048576).toFixed(1) + ' MB';
+  if (bytes >= 1024)    return Math.round(bytes / 1024) + ' KB';
+  return bytes + ' B';
+}
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[c]));
+}
+function extFromName(name) {
+  const m = name.match(/\.([^.]+)$/);
+  return m ? m[1].toLowerCase() : 'png';
+}
+
+/* ═══════════════════════════════════════════════════════════
+   ARCH FOLDER DETECTION
+   - iphoneos-arm          → rootful
+   - iphoneos-arm64        → rootless
+   - iphoneos-arm64e       → roothide
+   - "roothide" in control → roothide
+   ═══════════════════════════════════════════════════════════ */
+function detectArchFolder(arch, controlText) {
+  const a = String(arch || '').toLowerCase().trim();
+  const t = String(controlText || '').toLowerCase();
+
+  // Roothide: explicit mention or arm64e
+  if (t.includes('roothide') || a === 'iphoneos-arm64e') return 'roothide';
+
+  // Rootful: legacy arm
+  if (a === 'iphoneos-arm') return 'rootful';
+
+  // Rootless: modern arm64
+  if (a === 'iphoneos-arm64') return 'rootless';
+
+  // Partial matches
+  if (a.includes('arm64e')) return 'roothide';
+  if (a.includes('arm64'))  return 'rootless';
+  if (a.includes('arm'))    return 'rootful';
+
+  return 'rootless';
+}
+
+/**
+ * الحصول على مسار الـ .deb الكامل داخل المستودع
+ * rootless/roothide/rootful
+ */
+function getDebPath(pkg) {
+  if (pkg.debPath) return pkg.debPath;
+  const folder = pkg.archFolder || 'rootless';
+  return `debs/${folder}/${pkg.filename}`;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   DEB PARSER
+   ═══════════════════════════════════════════════════════════ */
+function parseAr(u8) {
+  const dec = new TextDecoder();
+  if (dec.decode(u8.slice(0, 8)) !== '!<arch>\n') throw new Error('ليس ملف ar صالح');
+  let off = 8;
+  const entries = [];
+  while (off + 60 <= u8.length) {
+    const hdr = dec.decode(u8.slice(off, off + 60));
+    const name = hdr.slice(0, 16).trim().replace(/\/$/, '');
+    const size = parseInt(hdr.slice(48, 58).trim(), 10);
+    if (isNaN(size) || size < 0) break;
+    const dataStart = off + 60;
+    const dataEnd = dataStart + size;
+    entries.push({ name, data: u8.slice(dataStart, dataEnd) });
+    off = dataEnd;
+    if (off % 2 === 1) off++;
+  }
+  return entries;
+}
+function extractFileFromTar(tar, targetName) {
+  const dec = new TextDecoder();
+  let off = 0;
+  while (off + 512 <= tar.length) {
+    const hdr = tar.slice(off, off + 512);
+    if (hdr[0] === 0 && hdr[1] === 0) break;
+    let name = dec.decode(hdr.slice(0, 100)).replace(/\0.*/, '');
+    const type = String.fromCharCode(hdr[156]);
+    const sizeStr = dec.decode(hdr.slice(124, 136)).replace(/\0.*/, '').trim();
+    const size = parseInt(sizeStr, 8) || 0;
+    const dataStart = off + 512;
+    const dataEnd = dataStart + size;
+    if (type === 'x' || type === 'g') { off = Math.ceil(dataEnd / 512) * 512; continue; }
+    if (name === targetName || name === './' + targetName || name === targetName.replace(/^\.\//, '')) {
+      return tar.slice(dataStart, dataEnd);
+    }
+    if (!name && size === 0) break;
+    off = Math.ceil(dataEnd / 512) * 512;
+  }
+  return null;
+}
+async function decompressGzip(u8) {
+  const stream = new Blob([u8]).stream().pipeThrough(new DecompressionStream('gzip'));
+  return new Uint8Array(await new Response(stream).arrayBuffer());
+}
+function decompressXz(u8) {
+  return new Promise((resolve, reject) => {
+    if (typeof LZMA === 'undefined') { reject(new Error('مكتبة LZMA غير محمّلة')); return; }
+    try { LZMA.decompress(u8, result => resolve(new Uint8Array(result)), reject); }
+    catch (e) { reject(e); }
+  });
+}
+function parseControlFields(text) {
+  const fields = [];
+  const lines = text.split(/\r?\n/);
+  let cur = null;
+  for (const line of lines) {
+    if (!line.trim()) continue;
+    if ((line.startsWith(' ') || line.startsWith('\t')) && cur) { cur[1] += '\n' + line; }
+    else {
+      const idx = line.indexOf(':');
+      if (idx > 0) { cur = [line.slice(0, idx).trim(), line.slice(idx + 1).trim()]; fields.push(cur); }
+    }
+  }
+  return fields;
+}
+async function parseDeb(file) {
+  const ab = await file.arrayBuffer();
+  const u8 = new Uint8Array(ab);
+  const arEntries = parseAr(u8);
+  const controlEntry = arEntries.find(e => e.name.startsWith('control.tar'));
+  if (!controlEntry) throw new Error('لم يتم العثور على control.tar.*');
+  let tarData;
+  if (controlEntry.name.endsWith('.gz')) tarData = await decompressGzip(controlEntry.data);
+  else if (controlEntry.name.endsWith('.xz') || controlEntry.name.endsWith('.lzma')) tarData = await decompressXz(controlEntry.data);
+  else if (controlEntry.name.endsWith('.zst') || controlEntry.name.endsWith('.zstd')) throw new Error('ضغط zstd غير مدعوم');
+  else tarData = controlEntry.data;
+  const controlBuf = extractFileFromTar(tarData, './control') || extractFileFromTar(tarData, 'control');
+  if (!controlBuf) throw new Error('لم يتم العثور على ملف control');
+  const controlText = new TextDecoder().decode(controlBuf);
+  return { fields: parseControlFields(controlText), controlText, rawData: u8 };
+}
+
+/* ═══════════════════════════════════════════════════════════
+   HASHING
+   ═══════════════════════════════════════════════════════════ */
+async function computeHashes(u8) {
+  const md5 = SparkMD5.ArrayBuffer.hash(u8.buffer);
+  const sha1   = bufToHex(await crypto.subtle.digest('SHA-1',   u8));
+  const sha256 = bufToHex(await crypto.subtle.digest('SHA-256', u8));
+  return { md5, sha1, sha256 };
+}
+async function computeGitBlobSha(u8) {
+  const header = new TextEncoder().encode(`blob ${u8.length}\0`);
+  const combined = new Uint8Array(header.length + u8.length);
+  combined.set(header, 0);
+  combined.set(u8, header.length);
+  return bufToHex(await crypto.subtle.digest('SHA-1', combined));
+}
+
+/* ═══════════════════════════════════════════════════════════
+   PACKAGES FILE
+   ═══════════════════════════════════════════════════════════ */
+function parsePackagesFile(text) {
+  const stanzas = text.trim().split(/\n\s*\n/);
+  const out = [];
+  for (const s of stanzas) {
+    if (!s.trim()) continue;
+    const fields = parseControlFields(s);
+    const map = {};
+    for (const [k, v] of fields) map[k] = v;
+    if (map.Package) out.push(fields);
+  }
+  return out;
+}
+function findField(fields, key) {
+  for (const [k, v] of fields) if (k === key) return v;
+  return null;
+}
+function setField(fields, key, value) {
+  for (const f of fields) if (f[0] === key) { f[1] = value; return; }
+  fields.push([key, value]);
+}
+
+function forceSectionTweaks(fields) {
+  const out = fields.map(f => [...f]);
+  let hasSection = false;
+  for (const f of out) {
+    if (f[0] === 'Section') { f[1] = FORCED_SECTION; hasSection = true; }
+  }
+  if (!hasSection) {
+    let insertAt = -1;
+    for (let i = 0; i < out.length; i++) {
+      if (out[i][0] === 'Version') { insertAt = i + 1; break; }
+    }
+    if (insertAt === -1) {
+      for (let i = 0; i < out.length; i++) {
+        if (out[i][0] === 'Package') { insertAt = i + 1; break; }
+      }
+    }
+    if (insertAt === -1) out.push(['Section', FORCED_SECTION]);
+    else out.splice(insertAt, 0, ['Section', FORCED_SECTION]);
+  }
+  return out;
+}
+
+/**
+ * بناء stanza حزمة جديدة — يفرض Section: Tweaks
+ * ويستخدم pkg.debPath (debs/<folder>/<filename>) في Filename
+ */
+function buildPackageStanza(pkg, baseUrl) {
+  const skipKeys = new Set([
+    'SileoDepiction','Depiction','Icon','Filename',
+    'Size','MD5sum','SHA1','SHA256'
+  ]);
+  const cleanFields = pkg.fields.filter(([k]) => !skipKeys.has(k));
+  const forcedFields = forceSectionTweaks(cleanFields);
+
+  const out = forcedFields.map(([k, v]) => `${k}: ${v}`);
+  const debPath = getDebPath(pkg);
+  out.push(`Filename: ./${debPath}`);
+  out.push(`Size: ${pkg.size}`);
+  out.push(`MD5sum: ${pkg.hashes.md5}`);
+  out.push(`SHA1: ${pkg.hashes.sha1}`);
+  out.push(`SHA256: ${pkg.hashes.sha256}`);
+  out.push(`Icon: ${SOURCE_ICON}`);
+  out.push(`SileoDepiction: ${baseUrl}/depictions/${pkg.package}/depiction.json`);
+  out.push(`Depiction: ${baseUrl}/depictions/${pkg.package}/index.html`);
+  return out.join('\n');
+}
+
+function buildPackagesText(existing, newPkgs, baseUrl) {
+  const map = new Map();
+  for (const fields of existing) {
+    const name = findField(fields, 'Package');
+    if (name) map.set(name, { fields, source: 'existing' });
+  }
+  for (const pkg of newPkgs) {
+    const clean = pkg.fields.filter(([k]) =>
+      k !== 'SileoDepiction' && k !== 'Depiction' && k !== 'Icon' &&
+      k !== 'Filename' && k !== 'Size' &&
+      k !== 'MD5sum' && k !== 'SHA1' && k !== 'SHA256'
+    );
+    map.set(pkg.package, { fields: clean, source: 'new', pkg });
+  }
+
+  const parts = [];
+  for (const [name, entry] of map.entries()) {
+    if (entry.source === 'new') {
+      parts.push(buildPackageStanza(entry.pkg, baseUrl));
+    } else {
+      const fs = forceSectionTweaks(entry.fields);
+      if (!findField(fs, 'SileoDepiction'))
+        setField(fs, 'SileoDepiction', `${baseUrl}/depictions/${name}/depiction.json`);
+      if (!findField(fs, 'Depiction'))
+        setField(fs, 'Depiction', `${baseUrl}/depictions/${name}/index.html`);
+      parts.push(fs.map(([k, v]) => `${k}: ${v}`).join('\n'));
+    }
+  }
+  return parts.join('\n\n') + '\n';
+}
+
+/* ═══════════════════════════════════════════════════════════
+   DEPICTION JSON
+   ═══════════════════════════════════════════════════════════ */
+function buildDepictionJson(pkg, baseUrl, cfg) {
+  const shots = pkg.shots || [];
+  const shotUrls = shots.map((s, i) =>
+    `${baseUrl}/assets/screenshots/${pkg.package}/${i + 1}.${s.ext}`
+  );
+  const screenshots = shotUrls.map((url, i) => ({
+    url, fullSizeURL: url, accessibilityText: `Screenshot ${i + 1}`
+  }));
+  const detailsViews = [];
+  if (screenshots.length) {
+    detailsViews.push({ class: 'DepictionScreenshotsView', itemCornerRadius: 16, itemSize: '{160, 275.4}', screenshots });
+    detailsViews.push({ class: 'DepictionSpacerView', spacing: 12 });
+  } else {
+    detailsViews.push({ class: 'DepictionMarkdownView', markdown: '*📷 لا توجد لقطات شاشة*' });
+    detailsViews.push({ class: 'DepictionSpacerView', spacing: 8 });
+  }
+  detailsViews.push(
+    { class: 'DepictionHeaderView', title: pkg.name, useBoldText: true },
+    { class: 'DepictionSubheaderView', title: `v${pkg.version}  •  ${formatSize(pkg.size)}  •  ${pkg.section}`, useBoldText: false },
+    { class: 'DepictionSpacerView', spacing: 8 },
+    { class: 'DepictionSeparatorView' },
+    { class: 'DepictionHeaderView', title: '📋  المعلومات', useBoldText: true },
+    { class: 'DepictionTableTextView', title: '📦  الحزمة', text: pkg.package },
+    { class: 'DepictionTableTextView', title: '🔢  الإصدار', text: pkg.version },
+    { class: 'DepictionTableTextView', title: '💾  الحجم', text: formatSize(pkg.size) },
+    { class: 'DepictionTableTextView', title: '🏗️  المعمارية', text: pkg.arch },
+    { class: 'DepictionTableTextView', title: '🗂️  القسم', text: pkg.section },
+    { class: 'DepictionTableTextView', title: '👨‍💻  المؤلف', text: pkg.author },
+    { class: 'DepictionTableTextView', title: '📱  التوافق', text: 'iOS 14.0 – iOS 18.x' },
+    { class: 'DepictionSeparatorView' },
+    { class: 'DepictionHeaderView', title: '📝  الوصف', useBoldText: true },
+    { class: 'DepictionMarkdownView', markdown: pkg.descFinal || 'لا يوجد وصف.' },
+    { class: 'DepictionSeparatorView' },
+    { class: 'DepictionSpacerView', spacing: 12 },
+    { class: 'DepictionMarkdownView', markdown: '**❤️ Made with love by B6_7E | بيكاس**' },
+    { class: 'DepictionSpacerView', spacing: 12 }
+  );
+  const x  = pkg.social.x         || cfg.social.x;
+  const sn = pkg.social.snapchat  || cfg.social.snapchat;
+  const tg = pkg.social.telegram  || cfg.social.telegram;
+  const ig = pkg.social.instagram || cfg.social.instagram;
+  const tt = pkg.social.tiktok    || cfg.social.tiktok;
+  const socialViews = [
+    { class: 'DepictionSpacerView', spacing: 24 },
+    { class: 'DepictionHeaderView', title: '🌐  تواصل معي', useBoldText: true },
+    { class: 'DepictionSubheaderView', title: 'تابعني على منصات التواصل الاجتماعي', useBoldText: false },
+    { class: 'DepictionSpacerView', spacing: 16 },
+    { class: 'DepictionMarkdownView', markdown: '> **🚀 ابقَ على اطلاع!**\n>\n> تابعني للحصول على آخر التحديثات والدعم الفني' },
+    { class: 'DepictionSpacerView', spacing: 16 },
+    { class: 'DepictionSeparatorView' },
+    { class: 'DepictionSpacerView', spacing: 12 },
+    { class: 'DepictionHeaderView', title: '📱  المنصات', useBoldText: true },
+    { class: 'DepictionSubheaderView', title: 'اضغط على أي منصة للتواصل', useBoldText: false },
+    { class: 'DepictionSpacerView', spacing: 12 },
+    { class: 'DepictionTableButtonView', title: 'X (تويتر)', action: `https://twitter.com/${x}`, icon: `https://cdn.simpleicons.org/x/1DA1F2`, iconCornerRadius: 10, chevron: true },
+    { class: 'DepictionTableButtonView', title: 'سناب شات', action: `https://snapchat.com/add/${sn}`, icon: `https://cdn.simpleicons.org/snapchat/FFCC00`, iconCornerRadius: 10, chevron: true },
+    { class: 'DepictionTableButtonView', title: 'تيليجرام', action: `https://t.me/${tg}`, icon: `https://cdn.simpleicons.org/telegram/26A5E4`, iconCornerRadius: 10, chevron: true },
+    { class: 'DepictionTableButtonView', title: 'إنستغرام', action: `https://instagram.com/${ig}`, icon: `https://cdn.simpleicons.org/instagram/E4405F`, iconCornerRadius: 10, chevron: true },
+    { class: 'DepictionTableButtonView', title: 'تيك توك', action: `https://tiktok.com/@${tt}`, icon: `https://cdn.simpleicons.org/tiktok/FE2C55`, iconCornerRadius: 10, chevron: true },
+    { class: 'DepictionSpacerView', spacing: 16 },
+    { class: 'DepictionSeparatorView' },
+    { class: 'DepictionSpacerView', spacing: 16 },
+    { class: 'DepictionMarkdownView', markdown: '**💬  تحتاج مساعدة؟ تواصل معي!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*' },
+    { class: 'DepictionSpacerView', spacing: 24 }
+  ];
+  const dep = {
+    minVersion: '0.1', class: 'DepictionTabView', tintColor: cfg.tintColor,
+    tabs: [
+      { tabname: 'التفاصيل', class: 'DepictionStackView', views: detailsViews },
+      { tabname: 'التواصل', class: 'DepictionStackView', views: socialViews }
+    ]
+  };
+  if (cfg.headerUrl) dep.headerImage = cfg.headerUrl;
+  return dep;
+}
+
+function buildIndexHtml(pkg, baseUrl, cfg) {
+  const shots = pkg.shots || [];
+  let shotsHtml = shots.length
+    ? shots.map((s, i) => `<img src="${baseUrl}/assets/screenshots/${pkg.package}/${i + 1}.${s.ext}" alt="screenshot">`).join('')
+    : '<div class="no-shots">📷 لا توجد لقطات شاشة</div>';
+  const x  = pkg.social.x         || cfg.social.x;
+  const sn = pkg.social.snapchat  || cfg.social.snapchat;
+  const tg = pkg.social.telegram  || cfg.social.telegram;
+  const ig = pkg.social.instagram || cfg.social.instagram;
+  const tt = pkg.social.tiktok    || cfg.social.tiktok;
+  const sileoUrl = `sileo://depiction?url=${baseUrl}/depictions/${pkg.package}/depiction.json`;
+  const headerImg = cfg.headerUrl ? `background-image:url('${escapeHtml(cfg.headerUrl)}');` : '';
+  const esc = escapeHtml;
+  return `<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" type="image/png" href="${esc(SOURCE_ICON)}">
+<title>${esc(pkg.name)} — صفحة الحزمة</title><style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Arabic","SF Pro Display","Segoe UI",Roboto,sans-serif;background:#000;color:#fff;min-height:100vh;padding-bottom:80px;-webkit-font-smoothing:antialiased}
+.hero{position:relative;height:260px;${headerImg}background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:28px 24px;overflow:hidden;background-color:#1c1c1e}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.15),rgba(0,0,0,0.9))}
+.hero-content{position:relative;z-index:2;width:100%}
+.hero h1{font-size:32px;font-weight:800;letter-spacing:-0.6px;line-height:1.1}
+.hero p{color:rgba(255,255,255,0.72);font-size:14px;margin-top:8px;font-weight:500}
+.container{max-width:680px;margin:0 auto;padding:0 20px}
+.screenshots{display:flex;gap:14px;overflow-x:auto;padding:28px 0 8px;scrollbar-width:none}
+.screenshots::-webkit-scrollbar{display:none}
+.screenshots img{width:160px;height:275px;border-radius:14px;object-fit:cover;flex-shrink:0;box-shadow:0 6px 24px rgba(0,0,0,0.55);border:1px solid rgba(255,255,255,0.08)}
+.no-shots{padding:40px;text-align:center;color:#555;background:#1c1c1e;border-radius:16px;width:100%}
+.section{margin-top:28px}
+.section h2{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.4px;color:rgba(255,255,255,0.45);margin-bottom:12px;padding:0 4px}
+.card{background:#1c1c1e;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,0.06)}
+.row{display:flex;justify-content:space-between;padding:15px 18px;font-size:15px;border-bottom:1px solid rgba(255,255,255,0.05)}
+.row:last-child{border-bottom:none}
+.row .label{color:rgba(255,255,255,0.6)}
+.row .value{color:#fff;font-weight:600;text-align:left;direction:ltr;max-width:62%;word-break:break-word}
+.desc{background:#1c1c1e;border-radius:16px;padding:20px;font-size:15px;line-height:1.8;border:1px solid rgba(255,255,255,0.06);white-space:pre-wrap;word-wrap:break-word}
+.social{display:flex;flex-direction:column;gap:10px;background:#1c1c1e;border-radius:16px;padding:14px;border:1px solid rgba(255,255,255,0.06)}
+.social a{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;padding:12px 14px;border-radius:12px;transition:background .2s;font-size:16px;font-weight:500}
+.social a:hover{background:rgba(255,255,255,0.06)}
+.social a img{width:32px;height:32px;border-radius:8px;flex-shrink:0}
+.social a span{flex:1;text-align:right}
+.social a.en span{text-align:left;direction:ltr}
+.social a .arrow{color:rgba(255,255,255,0.35);font-weight:400;direction:ltr}
+.cta{display:block;text-align:center;text-decoration:none;background:${esc(cfg.tintColor)};color:#000;font-weight:700;font-size:16px;padding:17px;border-radius:14px;margin-top:28px}
+.footer{text-align:center;color:rgba(255,255,255,0.25);font-size:12px;margin-top:44px}
+</style></head><body>
+<div class="hero"><div class="hero-content"><h1>${esc(pkg.name)}</h1><p>الإصدار ${esc(pkg.version)} · ${esc(formatSize(pkg.size))} · ${esc(pkg.section)}</p></div></div>
+<div class="container">
+<div class="screenshots">${shotsHtml}</div>
+<div class="section"><h2>المعلومات</h2><div class="card">
+<div class="row"><span class="label">الحزمة</span><span class="value">${esc(pkg.package)}</span></div>
+<div class="row"><span class="label">الإصدار</span><span class="value">${esc(pkg.version)}</span></div>
+<div class="row"><span class="label">المؤلف</span><span class="value">${esc(pkg.author)}</span></div>
+<div class="row"><span class="label">القسم</span><span class="value">${esc(pkg.section)}</span></div>
+<div class="row"><span class="label">المعمارية</span><span class="value">${esc(pkg.arch)}</span></div>
+<div class="row"><span class="label">الحجم</span><span class="value">${esc(formatSize(pkg.size))}</span></div>
+</div></div>
+<div class="section"><h2>📝 الوصف</h2><div class="desc">${esc(pkg.descFinal)}</div></div>
+<div class="section"><h2>🌐 التواصل الاجتماعي</h2><div class="social">
+<a href="https://twitter.com/${esc(x)}" target="_blank"><img src="https://cdn.simpleicons.org/x/1DA1F2" alt="X"><span class="en">X (تويتر)</span><span class="arrow">‹</span></a>
+<a href="https://snapchat.com/add/${esc(sn)}" target="_blank"><img src="https://cdn.simpleicons.org/snapchat/FFCC00" alt="Snapchat"><span class="en">سناب شات</span><span class="arrow">‹</span></a>
+<a href="https://t.me/${esc(tg)}" target="_blank"><img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram"><span class="en">تيليجرام</span><span class="arrow">‹</span></a>
+<a href="https://instagram.com/${esc(ig)}" target="_blank"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram"><span class="en">إنستغرام</span><span class="arrow">‹</span></a>
+<a href="https://tiktok.com/@${esc(tt)}" target="_blank"><img src="https://cdn.simpleicons.org/tiktok/FE2C55" alt="TikTok"><span class="en">تيك توك</span><span class="arrow">‹</span></a>
+</div></div>
+<a class="cta" href="${esc(sileoUrl)}">فتح في Sileo</a>
+<div class="footer">${esc(pkg.name)} · ${esc(pkg.version)} · ${esc(pkg.package)}</div>
+</div></body></html>`;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   GITHUB API
+   ═══════════════════════════════════════════════════════════ */
+async function gh(token, method, path, body) {
+  const res = await fetch(`https://api.github.com${path}`, {
+    method,
+    headers: {
+      'Authorization': `token ${token}`,
+      'Accept': 'application/vnd.github+json',
+      'Content-Type': 'application/json'
+    },
+    body: body ? JSON.stringify(body) : undefined
+  });
+  if (!res.ok) {
+    let msg = `GitHub API ${res.status}`;
+    try { const j = await res.json(); msg += ` — ${j.message || 'خطأ'}`; } catch (e) {}
+    throw new Error(msg);
+  }
+  return res.json();
+}
+async function getRepoInfo(token, owner, repo) { return gh(token, 'GET', `/repos/${owner}/${repo}`); }
+async function getBranchSnapshot(token, owner, repo, branch) {
+  try {
+    const ref = await gh(token, 'GET', `/repos/${owner}/${repo}/git/ref/heads/${branch}`);
+    const commitSha = ref.object.sha;
+    const tree = await gh(token, 'GET', `/repos/${owner}/${repo}/git/trees/${commitSha}?recursive=1`);
+    const fileMap = {};
+    for (const e of tree.tree) if (e.type === 'blob') fileMap[e.path] = e.sha;
+    return { commitSha, treeSha: tree.sha, fileMap };
+  } catch (e) {
+    if (/404/.test(e.message) || /Git Reference Not Found/.test(e.message)) return null;
+    throw e;
+  }
+}
+async function createBlob(token, owner, repo, u8) {
+  const content = uint8ToBase64(u8);
+  const r = await gh(token, 'POST', `/repos/${owner}/${repo}/git/blobs`, { content, encoding: 'base64' });
+  return r.sha;
+}
+async function uploadBlobsParallel(items, token, owner, repo, onProgress) {
+  const results = new Array(items.length);
+  let idx = 0, done = 0;
+  async function worker() {
+    while (true) {
+      const i = idx++;
+      if (i >= items.length) break;
+      const f = items[i];
+      const sha = await createBlob(token, owner, repo, f.data);
+      results[i] = { path: f.path, sha };
+      done++;
+      if (onProgress) onProgress(done, items.length);
+    }
+  }
+  await Promise.all(Array(8).fill(null).map(worker));
+  return results.filter(Boolean);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   UI HELPERS
+   ═══════════════════════════════════════════════════════════ */
+function setStatus(msg, type) {
+  const el = $('status');
+  el.className = 'status show ' + (type || 'info');
+  el.innerHTML = msg;
+}
+function hideStatus() { $('status').className = 'status'; }
+function logLine(msg, type) {
+  const log = $('log');
+  log.classList.add('show');
+  const line = document.createElement('div');
+  line.className = 'log-line' + (type ? ' ' + type : '');
+  line.textContent = msg;
+  log.appendChild(line);
+  log.scrollTop = log.scrollHeight;
+}
+function clearLog() { $('log').innerHTML = ''; $('log').classList.remove('show'); }
+
+function getCfg() {
+  return {
+    token: $('token').value.trim(),
+    owner: $('owner').value.trim(),
+    repo: $('repo').value.trim(),
+    branch: $('branch').value.trim() || 'main'
+  };
+}
+function getBaseUrl(owner, repo) { return `https://${owner}.github.io/${repo}`; }
+function getDepCfg() {
+  return { headerUrl: FIXED_HEADER_URL, tintColor: FIXED_TINT_COLOR, social: FIXED_SOCIAL };
+}
+
+/* ═══════════════════════════════════════════════════════════
+   LOAD REPO PACKAGES
+   ═══════════════════════════════════════════════════════════ */
+async function loadRepoPackages() {
+  const { token, owner, repo, branch } = getCfg();
+  if (!token || !owner || !repo) {
+    setStatus('❌ أدخل الرمز والمستخدم والمستودع أولاً', 'error');
+    return;
+  }
+
+  const infoEl = $('repoInfo');
+  infoEl.innerHTML = 'جاري التحميل<span class="repo-loader"></span>';
+
+  try {
+    clearLog();
+    logLine(`> تحميل أدوات المستودع ${owner}/${repo}`, 'info');
+
+    const snapshot = await getBranchSnapshot(token, owner, repo, branch);
+    if (!snapshot) {
+      State.repoPackages = [];
+      State.repoLoaded = true;
+      renderRepoPackages();
+      infoEl.innerHTML = '<strong>المستودع فارغ</strong> — لم يتم العثور على الفرع';
+      setStatus('ℹ️ المستودع فارغ أو الفرع غير موجود', 'warn');
+      return;
+    }
+
+    let packagesText = '';
+    try {
+      const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/Packages?${Date.now()}`);
+      if (res.ok) packagesText = await res.text();
+    } catch (e) {}
+
+    if (!packagesText.trim()) {
+      State.repoPackages = [];
+      State.repoLoaded = true;
+      renderRepoPackages();
+      infoEl.innerHTML = '<strong>لا توجد حزم</strong> — المستودع جاهز لكنه فارغ';
+      setStatus('ℹ️ لا توجد حزم في المستودع بعد', 'info');
+      return;
+    }
+
+    const entries = parsePackagesFile(packagesText);
+
+    State.repoPackages = entries.map(fields => {
+      const get = k => findField(fields, k) || '';
+      const packageId = get('Package');
+
+      // ─── استخراج مسار الـ .deb ومعمارية المجلد ───
+      const rawFilename = get('Filename') || '';
+      // إزالة البادئة ./ إن وجدت
+      const debPath = rawFilename.replace(/^\.\//, ''); // e.g. "debs/rootless/foo.deb"
+      let archFolder = 'rootless';
+      let filename = debPath.replace(/^debs\//, ''); // e.g. "rootless/foo.deb" أو "foo.deb"
+      const m = filename.match(/^(rootless|roothide|rootful)\/(.+)$/);
+      if (m) {
+        archFolder = m[1];
+        filename = m[2];
+      } else {
+        // صيغة قديمة بدون مجلد — نعتمد على Architecture
+        archFolder = detectArchFolder(get('Architecture'), '');
+        filename = filename.replace(/^debs\//, '');
+      }
+
+      const shots = [];
+      const prefix = `assets/screenshots/${packageId}/`;
+      for (const path in snapshot.fileMap) {
+        if (path.startsWith(prefix)) {
+          const name = path.replace(prefix, '');
+          shots.push({ name, ext: name.split('.').pop(), path, _isNew: false });
+        }
+      }
+      shots.sort((a, b) => (parseInt(a.name) || 0) - (parseInt(b.name) || 0));
+
+      return {
+        fields,
+        package: packageId,
+        name: get('Name') || packageId,
+        version: get('Version') || '1.0',
+        author: get('Author') || get('Maintainer') || 'بيكاس',
+        descRaw: get('Description') || '',
+        descClean: (get('Description') || 'لا يوجد وصف.').replace(/\n /g, '\n').trim(),
+        section: get('Section') || 'Tweaks',
+        arch: get('Architecture') || 'iphoneos-arm64',
+        filename,
+        archFolder,
+        debPath,
+        size: parseInt(get('Size')) || 0,
+        shots,
+        _originalShots: shots.map(s => ({ ...s })),
+        _loaded: false,
+        _editing: false,
+        _originalDescs: null,
+        _originalSocial: null,
+        descAr: '',
+        descEn: '',
+        social: {}
+      };
+    });
+
+    State.repoLoaded = true;
+    renderRepoPackages();
+    infoEl.innerHTML = `<strong>${State.repoPackages.length}</strong> أداة في المستودع`;
+    logLine(`  ✓ تم تحميل ${State.repoPackages.length} أداة`, 'ok');
+    setStatus(`✅ تم تحميل <strong>${State.repoPackages.length}</strong> أداة من المستودع`, 'success');
+
+  } catch (err) {
+    console.error(err);
+    infoEl.innerHTML = 'فشل التحميل';
+    logLine(`✗ خطأ: ${err.message}`, 'err');
+    setStatus(`❌ <strong>فشل التحميل</strong><br>${escapeHtml(err.message)}`, 'error');
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   RENDER REPO PACKAGES
+   ═══════════════════════════════════════════════════════════ */
+function renderRepoPackages() {
+  const list = $('repoList');
+  if (!list) return;
+  list.innerHTML = '';
+
+  if (!State.repoLoaded || State.repoPackages.length === 0) return;
+
+  State.repoPackages.forEach((pkg, i) => {
+    const folder = pkg.archFolder || 'rootless';
+    const folderColor = ARCH_COLORS[folder] || '#06b6d4';
+    const card = document.createElement('div');
+    card.className = 'pkg-card';
+    card.innerHTML = `
+      <div class="pkg-head">
+        <div class="pkg-info">
+          <div class="pkg-name">${escapeHtml(pkg.name)}</div>
+          <div class="pkg-meta">${escapeHtml(pkg.package)} · v${escapeHtml(pkg.version)} · ${formatSize(pkg.size)} · ${escapeHtml(pkg.arch)} · <span style="color:${folderColor};font-weight:700">📁 ${escapeHtml(folder)}</span></div>
+        </div>
+      </div>
+      <div class="pkg-actions">
+        <button class="btn btn-danger btn-sm repo-delete" data-i="${i}">🗑️ حذف الأداة</button>
+        <button class="btn btn-secondary btn-sm repo-edit" data-i="${i}">${pkg._editing ? '✖ إخفاء' : '✏️ تعديل'}</button>
+      </div>
+      ${pkg._editing ? renderRepoEditForm(pkg, i) : ''}
+    `;
+    list.appendChild(card);
+  });
+
+  list.querySelectorAll('.repo-delete').forEach(b => {
+    b.addEventListener('click', () => deleteRepoPackage(+b.dataset.i));
+  });
+  list.querySelectorAll('.repo-edit').forEach(b => {
+    b.addEventListener('click', () => toggleEditRepoPackage(+b.dataset.i));
+  });
+
+  list.querySelectorAll('.repo-desc-ar').forEach(t => {
+    t.addEventListener('input', e => { State.repoPackages[+t.dataset.i].descAr = e.target.value; });
+  });
+  list.querySelectorAll('.repo-desc-en').forEach(t => {
+    t.addEventListener('input', e => { State.repoPackages[+t.dataset.i].descEn = e.target.value; });
+  });
+  list.querySelectorAll('.repo-social-x').forEach(t => {
+    t.addEventListener('input', e => { State.repoPackages[+t.dataset.i].social.x = e.target.value.trim(); });
+  });
+  list.querySelectorAll('.repo-social-sn').forEach(t => {
+    t.addEventListener('input', e => { State.repoPackages[+t.dataset.i].social.snapchat = e.target.value.trim(); });
+  });
+  list.querySelectorAll('.repo-social-tg').forEach(t => {
+    t.addEventListener('input', e => { State.repoPackages[+t.dataset.i].social.telegram = e.target.value.trim(); });
+  });
+  list.querySelectorAll('.repo-social-ig').forEach(t => {
+    t.addEventListener('input', e => { State.repoPackages[+t.dataset.i].social.instagram = e.target.value.trim(); });
+  });
+  list.querySelectorAll('.repo-social-tt').forEach(t => {
+    t.addEventListener('input', e => { State.repoPackages[+t.dataset.i].social.tiktok = e.target.value.trim(); });
+  });
+
+  list.querySelectorAll('.repo-add-shots').forEach(b => {
+    b.addEventListener('click', () => {
+      list.querySelector(`.repo-shots-input[data-i="${b.dataset.i}"]`).click();
+    });
+  });
+  list.querySelectorAll('.repo-shots-input').forEach(inp => {
+    inp.addEventListener('change', async e => {
+      const i = +inp.dataset.i;
+      const pkg = State.repoPackages[i];
+      const maxN = Math.max(0, ...pkg.shots.map(s => parseInt(s.name) || 0));
+      let n = maxN;
+      for (const f of e.target.files) {
+        n++;
+        const ext = extFromName(f.name);
+        pkg.shots.push({
+          name: `${n}.${ext}`,
+          ext,
+          path: `assets/screenshots/${pkg.package}/${n}.${ext}`,
+          data: new Uint8Array(await f.arrayBuffer()),
+          _isNew: true,
+          _preview: URL.createObjectURL(f)
+        });
+      }
+      renderRepoPackages();
+      e.target.value = '';
+    });
+  });
+  list.querySelectorAll('.repo-remove-shot').forEach(b => {
+    b.addEventListener('click', () => {
+      const i = +b.dataset.i, j = +b.dataset.j;
+      const pkg = State.repoPackages[i];
+      const shot = pkg.shots[j];
+      if (shot._preview) try { URL.revokeObjectURL(shot._preview); } catch (e) {}
+      pkg.shots.splice(j, 1);
+      renderRepoPackages();
+    });
+  });
+  list.querySelectorAll('.repo-save').forEach(b => {
+    b.addEventListener('click', () => saveRepoPackage(+b.dataset.i));
+  });
+  list.querySelectorAll('.repo-cancel').forEach(b => {
+    b.addEventListener('click', () => cancelRepoPackageEdit(+b.dataset.i));
+  });
+}
+
+function renderRepoEditForm(pkg, i) {
+  const { owner, repo, branch } = getCfg();
+  const shotsHtml = pkg.shots.map((s, j) => {
+    const src = s._preview || `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${s.path}`;
+    return `
+      <div class="shot-thumb">
+        <img src="${src}" alt="" onerror="this.style.opacity='0.2'">
+        <button class="remove-shot repo-remove-shot" data-i="${i}" data-j="${j}">✕</button>
+      </div>
+    `;
+  }).join('');
+
+  return `
+    <div class="pkg-details">
+      <div class="field">
+        <label><span class="icon">🇸🇦</span> وصف عربي (يظهر في صفحة الحزمة)</label>
+        <textarea class="repo-desc-ar" data-i="${i}" placeholder="${escapeHtml(pkg.descClean)}">${escapeHtml(pkg.descAr)}</textarea>
+      </div>
+      <div class="field">
+        <label><span class="icon">🇬🇧</span> وصف إنجليزي</label>
+        <textarea class="repo-desc-en" data-i="${i}">${escapeHtml(pkg.descEn)}</textarea>
+      </div>
+      <div class="field">
+        <label><span class="icon">🌐</span> روابط التواصل (اختياري)</label>
+        <div class="social-grid">
+          <input class="repo-social-x"  data-i="${i}" placeholder="X: B6_7E" value="${escapeHtml(pkg.social.x || '')}">
+          <input class="repo-social-sn" data-i="${i}" placeholder="سناب شات" value="${escapeHtml(pkg.social.snapchat || '')}">
+          <input class="repo-social-tg" data-i="${i}" placeholder="تيليجرام" value="${escapeHtml(pkg.social.telegram || '')}">
+          <input class="repo-social-ig" data-i="${i}" placeholder="إنستغرام" value="${escapeHtml(pkg.social.instagram || '')}">
+          <input class="repo-social-tt" data-i="${i}" placeholder="تيك توك" value="${escapeHtml(pkg.social.tiktok || '')}">
+        </div>
+      </div>
+      <div class="field">
+        <label><span class="icon">📷</span> لقطات الشاشة (${pkg.shots.length})</label>
+        <div class="shots-strip">
+          ${shotsHtml}
+          <button class="shot-add-btn repo-add-shots" data-i="${i}" type="button">
+            <span class="plus">＋</span>
+            <span>إضافة</span>
+          </button>
+          <input type="file" accept="image/*" multiple class="repo-shots-input" data-i="${i}" hidden>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-primary repo-save" data-i="${i}" style="flex:1;min-width:180px">
+          💾 حفظ التعديلات
+        </button>
+        <button class="btn btn-secondary repo-cancel" data-i="${i}">إلغاء</button>
+      </div>
+    </div>
+  `;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   TOGGLE EDIT
+   ═══════════════════════════════════════════════════════════ */
+async function toggleEditRepoPackage(index) {
+  const pkg = State.repoPackages[index];
+  if (pkg._editing) {
+    pkg._editing = false;
+    renderRepoPackages();
+    return;
+  }
+
+  if (!pkg._loaded) {
+    const { owner, repo, branch } = getCfg();
+    try {
+      const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/assets/descriptions/${pkg.package}.json?${Date.now()}`);
+      if (res.ok) {
+        const j = await res.json();
+        pkg.descAr = j.ar || '';
+        pkg.descEn = j.en || '';
+      }
+    } catch (e) {}
+    try {
+      const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/assets/social/${pkg.package}.json?${Date.now()}`);
+      if (res.ok) pkg.social = await res.json();
+    } catch (e) {}
+
+    pkg._originalDescs = { ar: pkg.descAr, en: pkg.descEn };
+    pkg._originalSocial = { ...pkg.social };
+    pkg._loaded = true;
+  }
+
+  pkg._editing = true;
+  renderRepoPackages();
+}
+
+function cancelRepoPackageEdit(index) {
+  const pkg = State.repoPackages[index];
+  pkg.shots.forEach(s => { if (s._preview) try { URL.revokeObjectURL(s._preview); } catch (e) {} });
+  pkg.shots = pkg._originalShots.map(s => ({ ...s }));
+  if (pkg._originalDescs) {
+    pkg.descAr = pkg._originalDescs.ar;
+    pkg.descEn = pkg._originalDescs.en;
+  }
+  if (pkg._originalSocial) pkg.social = { ...pkg._originalSocial };
+  pkg._editing = false;
+  renderRepoPackages();
+}
+
+/* ═══════════════════════════════════════════════════════════
+   SAVE REPO PACKAGE EDITS
+   ═══════════════════════════════════════════════════════════ */
+async function saveRepoPackage(index) {
+  const pkg = State.repoPackages[index];
+  const { token, owner, repo, branch } = getCfg();
+  if (!token || !owner || !repo) { setStatus('❌ أدخل إعدادات GitHub أولاً', 'error'); return; }
+
+  const baseUrl = getBaseUrl(owner, repo);
+  const cfg = getDepCfg();
+
+  try {
+    setStatus('💾 جاري حفظ التعديلات...', 'info');
+    clearLog();
+    logLine(`> حفظ تعديلات ${pkg.package}`, 'info');
+
+    const snapshot = await getBranchSnapshot(token, owner, repo, branch);
+    if (!snapshot) throw new Error('الفرع غير موجود');
+
+    const desiredFiles = new Map();
+
+    for (const shot of pkg.shots) {
+      if (shot._isNew && shot.data) {
+        desiredFiles.set(`assets/screenshots/${pkg.package}/${shot.name}`, shot.data);
+      }
+    }
+
+    if (pkg.descAr || pkg.descEn) {
+      desiredFiles.set(
+        `assets/descriptions/${pkg.package}.json`,
+        new TextEncoder().encode(JSON.stringify({ ar: pkg.descAr || '', en: pkg.descEn || '' }, null, 2))
+      );
+    }
+
+    const ov = {};
+    for (const k of ['x', 'snapchat', 'telegram', 'instagram', 'tiktok']) {
+      if (pkg.social[k]) ov[k] = pkg.social[k];
+    }
+    if (Object.keys(ov).length) {
+      desiredFiles.set(
+        `assets/social/${pkg.package}.json`,
+        new TextEncoder().encode(JSON.stringify(ov, null, 2))
+      );
+    }
+
+    const pkgForDep = {
+      package: pkg.package,
+      name: pkg.name,
+      version: pkg.version,
+      size: pkg.size,
+      section: pkg.section,
+      arch: pkg.arch,
+      author: pkg.author,
+      descFinal: pkg.descAr || pkg.descEn || pkg.descClean || 'لا يوجد وصف.',
+      shots: pkg.shots.map(s => ({ ext: s.ext })),
+      social: pkg.social
+    };
+    desiredFiles.set(
+      `depictions/${pkg.package}/depiction.json`,
+      new TextEncoder().encode(JSON.stringify(buildDepictionJson(pkgForDep, baseUrl, cfg), null, 2))
+    );
+    desiredFiles.set(
+      `depictions/${pkg.package}/index.html`,
+      new TextEncoder().encode(buildIndexHtml(pkgForDep, baseUrl, cfg))
+    );
+
+    const toDelete = [];
+    const currentPaths = new Set(pkg.shots.filter(s => !s._isNew).map(s => s.path));
+    for (const orig of pkg._originalShots) {
+      if (!currentPaths.has(orig.path)) toDelete.push(orig.path);
+    }
+    if (!pkg.descAr && !pkg.descEn) {
+      const p = `assets/descriptions/${pkg.package}.json`;
+      if (snapshot.fileMap[p]) toDelete.push(p);
+    }
+    if (Object.keys(ov).length === 0) {
+      const p = `assets/social/${pkg.package}.json`;
+      if (snapshot.fileMap[p]) toDelete.push(p);
+    }
+
+    logLine(`  ✓ ${desiredFiles.size} ملف، ${toDelete.length} للحذف`, 'info');
+
+    const toUpload = [];
+    const unchanged = [];
+    for (const [path, data] of desiredFiles.entries()) {
+      const sha = await computeGitBlobSha(data);
+      if (snapshot.fileMap[path] === sha) unchanged.push(path);
+      else toUpload.push({ path, data, sha });
+    }
+    logLine(`  ✓ ${toUpload.length} للرفع، ${unchanged.length} بدون تغيير`, 'ok');
+
+    if (toUpload.length === 0 && toDelete.length === 0) {
+      setStatus('ℹ️ لا توجد تغييرات', 'info');
+      pkg._editing = false;
+      renderRepoPackages();
+      return;
+    }
+
+    const uploaded = await uploadBlobsParallel(toUpload, token, owner, repo, (done, total) => {
+      if (done % 10 === 0 || done === total) logLine(`  · ${done}/${total}`, 'info');
+    });
+
+    const treeEntries = [];
+    for (const u of uploaded) treeEntries.push({ path: u.path, mode: '100644', type: 'blob', sha: u.sha });
+    for (const p of toDelete) treeEntries.push({ path: p, mode: '100644', type: 'blob', sha: null });
+
+    logLine(`> إنشاء الشجرة...`, 'info');
+    const newTree = await gh(token, 'POST', `/repos/${owner}/${repo}/git/trees`, {
+      base_tree: snapshot.treeSha,
+      tree: treeEntries
+    });
+
+    logLine(`> إنشاء commit...`, 'info');
+    const commit = await gh(token, 'POST', `/repos/${owner}/${repo}/git/commits`, {
+      message: `تحديث: ${pkg.package}`,
+      tree: newTree.sha,
+      parents: [snapshot.commitSha]
+    });
+
+    logLine(`> تحديث الفرع...`, 'info');
+    await gh(token, 'PATCH', `/repos/${owner}/${repo}/git/refs/heads/${branch}`, {
+      sha: commit.sha, force: true
+    });
+
+    logLine(`  ✓ تم الحفظ بنجاح!`, 'ok');
+    setStatus(`✅ <strong>تم حفظ التعديلات!</strong><br>📦 ${escapeHtml(pkg.package)}`, 'success');
+
+    await loadRepoPackages();
+
+  } catch (err) {
+    console.error(err);
+    logLine(`✗ خطأ: ${err.message}`, 'err');
+    setStatus(`❌ <strong>فشل الحفظ</strong><br>${escapeHtml(err.message)}`, 'error');
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   DELETE REPO PACKAGE
+   ═══════════════════════════════════════════════════════════ */
+async function deleteRepoPackage(index) {
+  const pkg = State.repoPackages[index];
+  const { token, owner, repo, branch } = getCfg();
+  if (!token || !owner || !repo) { setStatus('❌ أدخل إعدادات GitHub أولاً', 'error'); return; }
+
+  const debPathDisplay = getDebPath(pkg);
+  const confirmMsg = `⚠️ حذف الأداة "${pkg.name}"؟\n\nسيتم حذف:\n• من ملف Packages\n• ${debPathDisplay}\n• depictions/${pkg.package}/ (كل الملفات)\n• assets/screenshots/${pkg.package}/ (${pkg.shots.length} لقطة)\n• assets/descriptions/${pkg.package}.json\n• assets/social/${pkg.package}.json\n\nهل أنت متأكد؟`;
+  if (!confirm(confirmMsg)) return;
+
+  try {
+    setStatus('🗑️ جاري الحذف...', 'info');
+    clearLog();
+    logLine(`> حذف ${pkg.package}`, 'info');
+
+    const snapshot = await getBranchSnapshot(token, owner, repo, branch);
+    if (!snapshot) throw new Error('الفرع غير موجود');
+
+    let packagesText = '';
+    try {
+      const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/Packages?${Date.now()}`);
+      if (res.ok) packagesText = await res.text();
+    } catch (e) {}
+
+    const entries = parsePackagesFile(packagesText);
+    const filtered = entries.filter(e => findField(e, 'Package') !== pkg.package);
+
+    const filteredWithSection = filtered.map(fs => forceSectionTweaks(fs));
+    const newPackagesText = filteredWithSection
+      .map(fs => fs.map(([k, v]) => `${k}: ${v}`).join('\n'))
+      .join('\n\n') + (filteredWithSection.length ? '\n' : '');
+
+    const toDelete = [];
+
+    // حذف الـ .deb — نحاول كل المسارات المحتملة (المجلد الجديد + القديم)
+    if (pkg.filename) {
+      const debCandidates = [];
+      const folder = pkg.archFolder || 'rootless';
+      debCandidates.push(`debs/${folder}/${pkg.filename}`);
+      debCandidates.push(`debs/${pkg.filename}`);
+      // fallbacks احتياطية
+      for (const f of ARCH_FOLDERS) debCandidates.push(`debs/${f}/${pkg.filename}`);
+      for (const p of debCandidates) {
+        if (snapshot.fileMap[p]) toDelete.push(p);
+      }
+    }
+
+    toDelete.push(`assets/descriptions/${pkg.package}.json`);
+    toDelete.push(`assets/social/${pkg.package}.json`);
+
+    const prefixes = [`depictions/${pkg.package}/`, `assets/screenshots/${pkg.package}/`];
+    for (const path in snapshot.fileMap) {
+      if (prefixes.some(p => path.startsWith(p))) toDelete.push(path);
+    }
+    const actualToDelete = [...new Set(toDelete)].filter(p => snapshot.fileMap[p]);
+
+    logLine(`  ✓ سيتم حذف ${actualToDelete.length} ملف`, 'ok');
+
+    const packagesData = new TextEncoder().encode(newPackagesText);
+    const packagesSha = await createBlob(token, owner, repo, packagesData);
+
+    const treeEntries = [
+      ...actualToDelete.map(p => ({ path: p, mode: '100644', type: 'blob', sha: null })),
+      { path: 'Packages', mode: '100644', type: 'blob', sha: packagesSha }
+    ];
+
+    logLine(`> إنشاء الشجرة...`, 'info');
+    const newTree = await gh(token, 'POST', `/repos/${owner}/${repo}/git/trees`, {
+      base_tree: snapshot.treeSha,
+      tree: treeEntries
+    });
+
+    logLine(`> إنشاء commit...`, 'info');
+    const commit = await gh(token, 'POST', `/repos/${owner}/${repo}/git/commits`, {
+      message: `حذف: ${pkg.package}`,
+      tree: newTree.sha,
+      parents: [snapshot.commitSha]
+    });
+
+    logLine(`> تحديث الفرع...`, 'info');
+    await gh(token, 'PATCH', `/repos/${owner}/${repo}/git/refs/heads/${branch}`, {
+      sha: commit.sha, force: true
+    });
+
+    logLine(`  ✓ تم الحذف بنجاح!`, 'ok');
+    setStatus(`✅ <strong>تم حذف ${escapeHtml(pkg.name)}</strong>`, 'success');
+
+    await loadRepoPackages();
+
+  } catch (err) {
+    console.error(err);
+    logLine(`✗ خطأ: ${err.message}`, 'err');
+    setStatus(`❌ <strong>فشل الحذف</strong><br>${escapeHtml(err.message)}`, 'error');
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   UPLOAD LOCAL PACKAGES
+   ═══════════════════════════════════════════════════════════ */
+async function uploadAll() {
+  if (State.uploading) return;
+  if (State.packages.length === 0) { setStatus('⚠️ أضف حزمة واحدة على الأقل', 'warn'); return; }
+
+  const { token, owner, repo, branch } = getCfg();
+  if (!token || !owner || !repo) { setStatus('❌ أدخل الرمز واسم المستخدم والمستودع', 'error'); return; }
+
+  State.uploading = true;
+  $('uploadBtn').disabled = true;
+  clearLog();
+
+  const cfg = getDepCfg();
+  const baseUrl = getBaseUrl(owner, repo);
+
+  try {
+    setStatus('🔍 التحقق من المستودع...', 'info');
+    logLine(`> التحقق من ${owner}/${repo}`, 'info');
+    await getRepoInfo(token, owner, repo);
+
+    logLine(`> جلب حالة الفرع الحالية...`, 'info');
+    const snapshot = await getBranchSnapshot(token, owner, repo, branch);
+    if (snapshot) logLine(`  ✓ الفرع '${branch}' — ${Object.keys(snapshot.fileMap).length} ملف`, 'ok');
+    else logLine(`  ℹ الفرع '${branch}' غير موجود — سيتم إنشاء commit ابتدائي`, 'info');
+
+    let existingEntries = [];
+    try {
+      const rawRes = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/Packages?${Date.now()}`);
+      if (rawRes.ok) {
+        const text = await rawRes.text();
+        existingEntries = parsePackagesFile(text);
+        logLine(`  ✓ تم تحميل Packages (${existingEntries.length} عنصر)`, 'ok');
+      }
+    } catch (e) {}
+
+    logLine(`> تجهيز الملفات...`, 'info');
+    const files = [];
+    const newPkgs = [];
+
+    for (const raw of State.packages) {
+      const pkg = { ...raw, descFinal: raw.descAr || raw.descEn || raw.descClean || 'لا يوجد وصف.' };
+      // ضمان وجود archFolder/debPath
+      if (!pkg.archFolder) {
+        pkg.archFolder = detectArchFolder(
+          (pkg.fields.find(([k]) => k === 'Architecture') || [,''])[1],
+          pkg.fields.map(([k, v]) => k + ': ' + v).join('\n')
+        );
+      }
+      if (!pkg.debPath) {
+        pkg.debPath = `debs/${pkg.archFolder}/${pkg.filename}`;
+      }
+      newPkgs.push(pkg);
+
+      // ⬇️ رفع الـ .deb في المجلد الصحيح
+      files.push({ path: pkg.debPath, data: pkg.debData });
+      logLine(`  📦 ${pkg.package} → ${pkg.debPath}`, 'info');
+
+      files.push({
+        path: `depictions/${pkg.package}/depiction.json`,
+        data: new TextEncoder().encode(JSON.stringify(buildDepictionJson(pkg, baseUrl, cfg), null, 2))
+      });
+      files.push({
+        path: `depictions/${pkg.package}/index.html`,
+        data: new TextEncoder().encode(buildIndexHtml(pkg, baseUrl, cfg))
+      });
+
+      for (let i = 0; i < pkg.shots.length; i++) {
+        const s = pkg.shots[i];
+        files.push({ path: `assets/screenshots/${pkg.package}/${i + 1}.${s.ext}`, data: s.data });
+      }
+
+      if (pkg.descAr || pkg.descEn) {
+        files.push({
+          path: `assets/descriptions/${pkg.package}.json`,
+          data: new TextEncoder().encode(JSON.stringify({ ar: pkg.descAr || '', en: pkg.descEn || '' }, null, 2))
+        });
+      }
+
+      const ov = {};
+      for (const k of ['x', 'snapchat', 'telegram', 'instagram', 'tiktok']) {
+        if (pkg.social[k]) ov[k] = pkg.social[k];
+      }
+      if (Object.keys(ov).length) {
+        files.push({
+          path: `assets/social/${pkg.package}.json`,
+          data: new TextEncoder().encode(JSON.stringify(ov, null, 2))
+        });
+      }
+    }
+
+    const packagesText = buildPackagesText(existingEntries, newPkgs, baseUrl);
+    files.push({ path: 'Packages', data: new TextEncoder().encode(packagesText) });
+
+    logLine(`  ✓ ${files.length} ملف جاهز`, 'ok');
+
+    logLine(`> حساب البصمات (تجاهل المكرر)...`, 'info');
+    const fileMap = snapshot ? snapshot.fileMap : {};
+    const toUpload = [];
+    const unchanged = [];
+    for (const f of files) {
+      const sha = await computeGitBlobSha(f.data);
+      if (fileMap[f.path] === sha) unchanged.push(f.path);
+      else toUpload.push({ ...f, sha });
+    }
+    logLine(`  ✓ ${toUpload.length} للرفع، ${unchanged.length} بدون تغيير`, 'ok');
+
+    const uploaded = await uploadBlobsParallel(toUpload, token, owner, repo, (done, total) => {
+      if (done % 10 === 0 || done === total) logLine(`  · ${done}/${total}`, 'info');
+    });
+
+    const treeEntries = uploaded.map(u => ({ path: u.path, mode: '100644', type: 'blob', sha: u.sha }));
+
+    logLine(`> إنشاء الشجرة (${treeEntries.length} عنصر)...`, 'info');
+    const treeData = { tree: treeEntries };
+    if (snapshot) treeData.base_tree = snapshot.treeSha;
+    const newTree = await gh(token, 'POST', `/repos/${owner}/${repo}/git/trees`, treeData);
+
+    logLine(`> إنشاء commit...`, 'info');
+    const commit = await gh(token, 'POST', `/repos/${owner}/${repo}/git/commits`, {
+      message: `Build: ${newPkgs.length} حزمة — ${toUpload.length} ملف`,
+      tree: newTree.sha,
+      parents: snapshot ? [snapshot.commitSha] : []
+    });
+
+    logLine(`> تحديث الفرع...`, 'info');
+    if (snapshot) {
+      await gh(token, 'PATCH', `/repos/${owner}/${repo}/git/refs/heads/${branch}`, {
+        sha: commit.sha, force: true
+      });
+    } else {
+      await gh(token, 'POST', `/repos/${owner}/${repo}/git/refs`, {
+        ref: `refs/heads/${branch}`, sha: commit.sha
+      });
+    }
+
+    logLine(`  ✓ تم بنجاح!`, 'ok');
+    logLine(`  → ${baseUrl}`, 'ok');
+
+    setStatus(
+      `✅ <strong>تم الرفع بنجاح!</strong><br><br>
+       📦 <strong>${newPkgs.length}</strong> حزمة<br>
+       📤 <strong>${uploaded.length}</strong> ملف تم رفعه<br>
+       ⏭️ <strong>${unchanged.length}</strong> ملف لم يتغير<br>
+       🌐 <strong><a href="${baseUrl}" target="_blank">${baseUrl}</a></strong><br><br>
+       <a href="sileo://source/${baseUrl}/">→ إضافة المستودع إلى Sileo</a>`,
+      'success'
+    );
+
+    if (State.repoLoaded) await loadRepoPackages();
+
+  } catch (err) {
+    console.error(err);
+    logLine(`✗ خطأ: ${err.message}`, 'err');
+    setStatus(`❌ <strong>فشل الرفع</strong><br>${escapeHtml(err.message)}`, 'error');
+  } finally {
+    State.uploading = false;
+    $('uploadBtn').disabled = State.packages.length === 0;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   LOCAL PACKAGE MANAGEMENT
+   ═══════════════════════════════════════════════════════════ */
+async function addDebFile(file) {
+  try {
+    logLine(`تحليل ${file.name}...`, 'info');
+    const { fields, controlText, rawData } = await parseDeb(file);
+    const get = (k, def = '') => { for (const [key, v] of fields) if (key === k) return v; return def; };
+    const packageId = get('Package');
+    if (!packageId) throw new Error('لا يوجد حقل Package في control');
+
+    // ─── اكتشاف مجلد المعمارية تلقائياً ───
+    const archValue = get('Architecture', '');
+    const archFolder = detectArchFolder(archValue, controlText);
+
+    const pkg = {
+      filename: file.name,
+      package: packageId,
+      name: get('Name', packageId),
+      version: get('Version', '1.0'),
+      author: get('Author') || get('Maintainer') || 'بيكاس',
+      descRaw: get('Description', 'لا يوجد وصف.'),
+      descClean: get('Description', 'لا يوجد وصف.').replace(/\n /g, '\n').trim(),
+      section: get('Section', 'Tweaks'),
+      arch: archValue || 'iphoneos-arm64',
+      archFolder,
+      debPath: `debs/${archFolder}/${file.name}`,
+      fields,
+      debData: rawData,
+      size: rawData.length,
+      hashes: null,
+      shots: [],
+      descAr: '',
+      descEn: '',
+      social: {}
+    };
+    pkg.hashes = await computeHashes(rawData);
+
+    const existingIdx = State.packages.findIndex(p => p.package === packageId);
+    if (existingIdx >= 0) {
+      State.packages[existingIdx] = pkg;
+      logLine(`  ↻ استبدال ${packageId} v${pkg.version} → 📁 ${archFolder}`, 'ok');
+    } else {
+      State.packages.push(pkg);
+      logLine(`  ✓ ${packageId} v${pkg.version} → 📁 ${archFolder}`, 'ok');
+    }
+    renderPackages();
+  } catch (err) {
+    console.error(err);
+    logLine(`✗ فشل ${file.name}: ${err.message}`, 'err');
+  }
+}
+
+function removePackage(i) {
+  const p = State.packages[i];
+  if (p) p.shots.forEach(s => { try { URL.revokeObjectURL(s.preview); } catch (e) {} });
+  State.packages.splice(i, 1);
+  renderPackages();
+}
+
+function renderPackages() {
+  const list = $('pkgList');
+  list.innerHTML = '';
+  $('pkgEmpty').style.display = State.packages.length ? 'none' : 'block';
+  $('uploadBtn').disabled = State.packages.length === 0;
+
+  State.packages.forEach((pkg, i) => {
+    const folder = pkg.archFolder || 'rootless';
+    const folderColor = ARCH_COLORS[folder] || '#06b6d4';
+    const card = document.createElement('div');
+    card.className = 'pkg-card';
+    card.innerHTML = `
+      <div class="pkg-head">
+        <div class="pkg-info">
+          <div class="pkg-name">${escapeHtml(pkg.name)}</div>
+          <div class="pkg-meta">${escapeHtml(pkg.package)} · v${escapeHtml(pkg.version)} · ${formatSize(pkg.size)} · ${escapeHtml(pkg.arch)} · <span style="color:${folderColor};font-weight:700">📁 ${escapeHtml(folder)}</span></div>
+        </div>
+        <button class="btn btn-danger btn-sm remove-btn" data-i="${i}">✕</button>
+      </div>
+      <div class="pkg-actions">
+        <button class="btn btn-secondary btn-sm toggle-details" data-i="${i}">📋 التفاصيل</button>
+        <button class="btn btn-secondary btn-sm add-shots" data-i="${i}">📷 لقطات</button>
+        <input type="file" accept="image/*" multiple class="shots-input" data-i="${i}" hidden>
+      </div>
+      <div class="pkg-details" data-i="${i}" hidden>
+        <div class="field">
+          <label><span class="icon">🇸🇦</span> وصف عربي (اختياري)</label>
+          <textarea class="desc-ar" data-i="${i}" placeholder="${escapeHtml(pkg.descClean)}">${escapeHtml(pkg.descAr)}</textarea>
+        </div>
+        <div class="field">
+          <label><span class="icon">🇬🇧</span> وصف إنجليزي</label>
+          <textarea class="desc-en" data-i="${i}">${escapeHtml(pkg.descEn)}</textarea>
+        </div>
+        <div class="field">
+          <label><span class="icon">🌐</span> روابط التواصل</label>
+          <div class="social-grid">
+            <input class="social-x"  data-i="${i}" placeholder="X: B6_7E" value="${escapeHtml(pkg.social.x || '')}">
+            <input class="social-sn" data-i="${i}" placeholder="سناب شات" value="${escapeHtml(pkg.social.snapchat || '')}">
+            <input class="social-tg" data-i="${i}" placeholder="تيليجرام" value="${escapeHtml(pkg.social.telegram || '')}">
+            <input class="social-ig" data-i="${i}" placeholder="إنستغرام" value="${escapeHtml(pkg.social.instagram || '')}">
+            <input class="social-tt" data-i="${i}" placeholder="تيك توك" value="${escapeHtml(pkg.social.tiktok || '')}">
+          </div>
+        </div>
+        <div class="field">
+          <label><span class="icon">📷</span> لقطات الشاشة (${pkg.shots.length})</label>
+          <div class="shots-strip">
+            ${pkg.shots.map((s, j) => `
+              <div class="shot-thumb">
+                <img src="${s.preview}" alt="">
+                <button class="remove-shot" data-i="${i}" data-j="${j}">✕</button>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+    `;
+    list.appendChild(card);
+  });
+
+  list.querySelectorAll('.remove-btn').forEach(b => b.addEventListener('click', () => removePackage(+b.dataset.i)));
+  list.querySelectorAll('.toggle-details').forEach(b => {
+    b.addEventListener('click', () => {
+      const d = list.querySelector(`.pkg-details[data-i="${b.dataset.i}"]`);
+      d.hidden = !d.hidden;
+    });
+  });
+  list.querySelectorAll('.add-shots').forEach(b => {
+    b.addEventListener('click', () => list.querySelector(`.shots-input[data-i="${b.dataset.i}"]`).click());
+  });
+  list.querySelectorAll('.shots-input').forEach(inp => {
+    inp.addEventListener('change', e => {
+      const i = +inp.dataset.i;
+      const pkg = State.packages[i];
+      for (const f of e.target.files) {
+        pkg.shots.push({
+          name: f.name, ext: extFromName(f.name), file: f,
+          preview: URL.createObjectURL(f)
+        });
+      }
+      (async () => {
+        for (let j = 0; j < pkg.shots.length; j++) {
+          if (!pkg.shots[j].data) pkg.shots[j].data = new Uint8Array(await pkg.shots[j].file.arrayBuffer());
+        }
+        renderPackages();
+      })();
+      e.target.value = '';
+    });
+  });
+  list.querySelectorAll('.remove-shot').forEach(b => {
+    b.addEventListener('click', () => {
+      const i = +b.dataset.i, j = +b.dataset.j;
+      try { URL.revokeObjectURL(State.packages[i].shots[j].preview); } catch (e) {}
+      State.packages[i].shots.splice(j, 1);
+      renderPackages();
+    });
+  });
+  list.querySelectorAll('.desc-ar').forEach(t => t.addEventListener('input', e => { State.packages[+t.dataset.i].descAr = e.target.value; }));
+  list.querySelectorAll('.desc-en').forEach(t => t.addEventListener('input', e => { State.packages[+t.dataset.i].descEn = e.target.value; }));
+  list.querySelectorAll('.social-x').forEach(t => t.addEventListener('input', e => { State.packages[+t.dataset.i].social.x = e.target.value.trim(); }));
+  list.querySelectorAll('.social-sn').forEach(t => t.addEventListener('input', e => { State.packages[+t.dataset.i].social.snapchat = e.target.value.trim(); }));
+  list.querySelectorAll('.social-tg').forEach(t => t.addEventListener('input', e => { State.packages[+t.dataset.i].social.telegram = e.target.value.trim(); }));
+  list.querySelectorAll('.social-ig').forEach(t => t.addEventListener('input', e => { State.packages[+t.dataset.i].social.instagram = e.target.value.trim(); }));
+  list.querySelectorAll('.social-tt').forEach(t => t.addEventListener('input', e => { State.packages[+t.dataset.i].social.tiktok = e.target.value.trim(); }));
+}
+
+/* ═══════════════════════════════════════════════════════════
+   EVENTS
+   ═══════════════════════════════════════════════════════════ */
+$('debInput').addEventListener('change', async e => {
+  for (const f of Array.from(e.target.files)) await addDebFile(f);
+  e.target.value = '';
+});
+$('dropzone').addEventListener('click', () => $('debInput').click());
+['dragenter', 'dragover'].forEach(ev => {
+  $('dropzone').addEventListener(ev, e => { e.preventDefault(); $('dropzone').classList.add('dragover'); });
+});
+['dragleave', 'drop'].forEach(ev => {
+  $('dropzone').addEventListener(ev, e => { e.preventDefault(); $('dropzone').classList.remove('dragover'); });
+});
+$('dropzone').addEventListener('drop', async e => {
+  for (const f of Array.from(e.dataTransfer.files).filter(f => f.name.endsWith('.deb'))) await addDebFile(f);
+});
+
+$('uploadBtn').addEventListener('click', uploadAll);
+$('loadRepoBtn').addEventListener('click', loadRepoPackages);
+
+$('clearBtn').addEventListener('click', () => {
+  if (State.packages.length && !confirm('هل تريد مسح كل الحزم المحلية؟')) return;
+  State.packages.forEach(p => p.shots.forEach(s => { try { URL.revokeObjectURL(s.preview); } catch (e) {} }));
+  State.packages = [];
+  renderPackages();
+  hideStatus();
+  clearLog();
+});
+
+['token', 'owner', 'repo', 'branch'].forEach(id => {
+  const el = $(id);
+  const key = 'rek_persist_' + id;
+  try {
+    const saved = localStorage.getItem(key);
+    if (saved !== null && saved !== '') el.value = saved;
+  } catch (e) {}
+  const save = () => { try { localStorage.setItem(key, el.value); } catch (e) {} };
+  el.addEventListener('input', save);
+  el.addEventListener('change', save);
+  el.addEventListener('blur', save);
+});
+
+window.addEventListener('beforeunload', () => {
+  ['token', 'owner', 'repo', 'branch'].forEach(id => {
+    try { localStorage.setItem('rek_persist_' + id, $(id).value); } catch (e) {}
+  });
+});
+
+renderPackages();
+</script>
+
+</body>
+</html>
