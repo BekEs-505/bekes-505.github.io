@@ -1366,7 +1366,7 @@ Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 1.15-1+debug
 Installed-Size: 1932
-Filename: ./debs/com.den.twigalaxy_1.15_iphoneos-arm64.deb
+Filename: ./debs/rootless/com.den.twigalaxy_1.15_iphoneos-arm64.deb
 Size: 326092
 MD5sum: 35d1d070691b85f7cfb9817d607715cc
 SHA1: 4c6414103ccfe1c5236122709d87eb7e40022d20
@@ -2232,7 +2232,7 @@ Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.nets
 Architecture: iphoneos-arm64
 Version: 7.5.0-1+debug
 Installed-Size: 14632
-Filename: ./debs/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm64.deb
+Filename: ./debs/rootless/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm64.deb
 Size: 4957556
 MD5sum: 24d8df7731cb2319e5026901197ac39b
 SHA1: 393ab3d96d2418b1aa9f9f2a0d96af978f95adbe
@@ -2645,7 +2645,7 @@ Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 2.0.6
 Installed-Size: 4092
-Filename: ./debs/com.spark.snowboard_2.0.6_iphoneos-arm64.deb
+Filename: ./debs/rootless/com.spark.snowboard_2.0.6_iphoneos-arm64.deb
 Size: 1424260
 MD5sum: d1fd6c152b13a21b3ec2545297f1b47b
 SHA1: 450ac0a6edf2d1cf2dca2181a22561287e05d9f1
@@ -4731,7 +4731,7 @@ Depends: mobilesubstrate
 Architecture: iphoneos-arm64
 Version: 0.1.38
 Installed-Size: 1236
-Filename: ./debs/com.level3tjg.twitchadblock_0.1.38_iphoneos-arm64.deb
+Filename: ./debs/rootless/com.level3tjg.twitchadblock_0.1.38_iphoneos-arm64.deb
 Size: 376894
 MD5sum: 840f8648ac03d02145edb4e882e10edf
 SHA1: 8d126b2c9249f2d38222b614810942da9d8228e9
