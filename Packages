@@ -705,7 +705,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.bekes-505.github.io.s
 Package: com.blatant.adguard
 Architecture: iphoneos-arm64
 Version: 2.1
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6484
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -725,7 +725,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.adguard/index
 Package: com.blatant.documents
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 29488
 Filename: ./debs/com.blatant.documents_1.0_iphoneos-arm64.deb
@@ -744,7 +744,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.documents/ind
 Package: com.blatant.evertag
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 3860
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -764,7 +764,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.evertag/index
 Package: com.blatant.inshot
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 4736
 Filename: ./debs/com.blatant.inshot_1.0_iphoneos-arm64.deb
@@ -783,7 +783,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.inshot/index.
 Package: com.blatant.kinemaster
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5884
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -803,7 +803,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.kinemaster/in
 Package: com.blatant.lightleap
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5676
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -823,7 +823,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.lightleap/ind
 Package: com.blatant.lightroom
 Architecture: iphoneos-arm64
 Version: 2.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6160
 Filename: ./debs/com.blatant.lightroom_2.0_iphoneos-arm64.deb
@@ -842,7 +842,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.lightroom/ind
 Package: com.blatant.motionleap
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6016
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -862,7 +862,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.motionleap/in
 Package: com.blatant.photoleap
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5464
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -882,7 +882,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.photoleap/ind
 Package: com.blatant.picsart
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 7264
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -902,7 +902,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.picsart/index
 Package: com.blatant.radarbot
 Architecture: iphoneos-arm64
 Version: 2.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6892
 Filename: ./debs/com.blatant.radarbot_2.0_iphoneos-arm64.deb
@@ -921,7 +921,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.radarbot/inde
 Package: com.blatant.textastic
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5300
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -941,7 +941,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.textastic/ind
 Package: com.blatant.videoleap
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5316
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -961,7 +961,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.videoleap/ind
 Package: com.blatant.vivacut
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6840
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -981,7 +981,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.blatant.vivacut/index
 Package: com.blatant.wallcraft
 Architecture: iphoneos-arm64
 Version: 1.1
-Section: Cracks
+Section: Tweaks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5916
 Filename: ./debs/com.blatant.wallcraft_1.1_iphoneos-arm64.deb
@@ -1237,7 +1237,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.cysxl.morecomplicatio
 Package: com.dave1482.powerapp
 Architecture: iphoneos-arm64
 Version: 7.0
-Section: Utilities
+Section: Tweaks
 Maintainer: Teddible (aka Dave1482) <dave1482@dave1482.com>
 Installed-Size: 1024
 Pre-Depends: firmware (>= 8.0), system-cmds, shell-cmds, coreutils
@@ -1339,7 +1339,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.den.msgplusx/index.ht
 Package: com.den.power
 Architecture: iphoneos-arm64
 Version: 1.0-65+debug
-Section: Control Center (Modules)
+Section: Tweaks
 Maintainer: MrDeNsor
 Installed-Size: 752
 Depends: com.opa334.ccsupport
@@ -1356,25 +1356,24 @@ SileoDepiction: https://bekes-505.github.io/plus/depictions/com.den.power/depict
 Depiction: https://bekes-505.github.io/plus/depictions/com.den.power/index.html
 
 Package: com.den.twigalaxy
-Architecture: iphoneos-arm64
-Version: 1.14-1+debug
-Section: Tweaks
-Maintainer: DeNsor
-Installed-Size: 1836
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.den.twigalaxy_1.14_iphoneos-arm64.deb
-Size: 309038
-MD5sum: 5662b805781e647b6f4c7058fd241ebf
-SHA1: 16c7fa8bf038cd2a5f15487b0953d0a4d7f661a2
-SHA256: 03bb5b46ef5fdc8152d428666d03f1c10ef497625605e4093950793bc62c11f9
-SHA512: bdf9726e4e1fafd4a5b9a5c0e9881ecbf8a891f349c25a0eaa73e7fe470ac87c74f60e23f7ee15a0228ce2101f87d614ba4c3f800e0bb2d8fb7e22aa6a1d46da
-Description: Make Twitter Better!
 Name: TWIGalaxy
+Description: Make Twitter Better!
+Maintainer: DeNsor
 Author: DeNsor
-Icon: https://raw.githubusercontent.com/6gr8/IGFormat/main/twigal_logo.png
+Section: Tweaks
 Header: https://raw.githubusercontent.com/6gr8/IGFormat/main/twigal_header.png
-SileoDepiction: https://bekes-505.github.io/plus/depictions/com.den.twigalaxy/depiction.json
-Depiction: https://bekes-505.github.io/plus/depictions/com.den.twigalaxy/index.html
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 1.15-1+debug
+Installed-Size: 1932
+Filename: ./debs/com.den.twigalaxy_1.15_iphoneos-arm64.deb
+Size: 326092
+MD5sum: 35d1d070691b85f7cfb9817d607715cc
+SHA1: 4c6414103ccfe1c5236122709d87eb7e40022d20
+SHA256: 05c79f2bbbe17d25d134ec2ee44884fdc39353e50a8b7acbb7a8f98ccf45cf98
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.den.twigalaxy/depiction.json
+Depiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.den.twigalaxy/index.html
 
 Package: com.den.vibett
 Architecture: iphoneos-arm64
@@ -1736,7 +1735,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.h4x.threadspulse/inde
 Package: com.ichitaso.powerselector11
 Architecture: iphoneos-arm64
 Version: 1.5.1
-Section: Utilities
+Section: Tweaks
 Maintainer: ichitaso <willfeeltips+ps11@gmail.com>
 Installed-Size: 2080
 Pre-Depends: firmware (>= 11.0)
@@ -1801,7 +1800,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.iosdump.neofont/index
 Package: com.ipapplus.instarab
 Architecture: iphoneos-arm64
 Version: 4.1.2
-Section: Localizations
+Section: Tweaks
 Maintainer: @ipapplus
 Depends: mobilesubstrate
 Filename: ./debs/com.ipapplus.instarab_4.1.2_iphoneos-arm64.deb
@@ -1863,7 +1862,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.itzzace.ytkace/index.
 Package: com.jrisvn.lana
 Architecture: iphoneos-arm64
 Version: 1.3
-Section: Themes
+Section: Tweaks
 Maintainer: Narf
 Depends: com.m4fn3.mikkyy | com.spark.snowboard, firmware (>= 15.0)
 Filename: ./debs/com.jrisvn.lana_1.3_iphoneos-arm64.deb
@@ -1944,7 +1943,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.kernelrw.adytum/index
 Package: com.kingpuffdaddi.control-center.ccvibration
 Architecture: iphoneos-arm64
 Version: 1.0.4
-Section: Addons (ControlCenter)
+Section: Tweaks
 Maintainer: BigBoss <bigboss@thebigboss.org>
 Installed-Size: 150
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.opa334.ccsupport
@@ -1967,7 +1966,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.kingpuffdaddi.control
 Package: com.kitsud.clean
 Architecture: iphoneos-arm64
 Version: 5.2.0-14
-Section: Applications
+Section: Tweaks
 Maintainer: Kitsudo
 Installed-Size: 356
 Depends: firmware (>= 15.0)
@@ -1987,7 +1986,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.kitsud.clean/index.ht
 Package: com.kitsudo.kinewall
 Architecture: iphoneos-arm64
 Version: 1.1.1
-Section: Applications
+Section: Tweaks
 Maintainer: Kitsudo
 Installed-Size: 628
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -2008,7 +2007,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.kitsudo.kinewall/inde
 Package: com.korboy.sileo
 Architecture: iphoneos-arm64
 Version: 2.5.7
-Section: Packaging
+Section: Tweaks
 Maintainer: Korboy <korboybeats@gmail.com>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
 Filename: ./debs/com.korboy.sileo_2.5.7_iphoneos-arm64.deb
@@ -2068,7 +2067,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.lizynz.folderx.rootle
 Package: com.m1337.varclean
 Architecture: iphoneos-arm64
 Version: 1.1
-Section: System
+Section: Tweaks
 Maintainer: m1337
 Installed-Size: 876
 Depends: firmware (>= 15.0)
@@ -2089,7 +2088,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.m1337.varclean/index.
 Package: com.mrgcgamer.libgcuniversal
 Architecture: iphoneos-arm64
 Version: 1.7.0
-Section: Development
+Section: Tweaks
 Maintainer: MrGcGamer
 Installed-Size: 380
 Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
@@ -2223,24 +2222,24 @@ SileoDepiction: https://bekes-505.github.io/plus/depictions/com.nahtedetihw.floa
 Depiction: https://bekes-505.github.io/plus/depictions/com.nahtedetihw.floatingdockxvi/index.html
 
 Package: com.nfb.tweak
-Architecture: iphoneos-arm64
-Version: 7.4.1-1+debug
-Section: Tweaks
+Name: NeoFreeBird
+Description: A tweak which brings back the old Twitter experience, with the features of X.
 Maintainer: NeoFreeBird
-Installed-Size: 14548
+Author: NeoFreeBird
+Section: Tweaks
 Depends: mobilesubstrate
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
-Filename: ./debs/com.nfb.tweak_7.4.1-1+debug_iphoneos-arm64.deb
-Size: 4939756
-MD5sum: c79d548528f28940a22c90b030532798
-SHA1: 0e0488820c30f9a2816c86ebb2dddefd1a953873
-SHA256: 9d7441b6f1d5d9b04d87815eb5b3837446888d8f0a64867f9a3dee5db4456b1f
-SHA512: 56153a8fa318e7d2cd6d8505ef28f7ee7ad39a9eac95c632a1c3987a5e4e090213860955238b38bf961e2524e604c3118a75eab205dae181224d9083320f65b7
-Description: A tweak which brings back the old Twitter experience, with the features of X.
-Name: NeoFreeBird
-Author: NeoFreeBird
-SileoDepiction: https://bekes-505.github.io/plus/depictions/com.nfb.tweak/depiction.json
-Depiction: https://bekes-505.github.io/plus/depictions/com.nfb.tweak/index.html
+Architecture: iphoneos-arm64
+Version: 7.5.0-1+debug
+Installed-Size: 14632
+Filename: ./debs/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm64.deb
+Size: 4957556
+MD5sum: 24d8df7731cb2319e5026901197ac39b
+SHA1: 393ab3d96d2418b1aa9f9f2a0d96af978f95adbe
+SHA256: 25ac60fd046c72b5e38abc411bd302ef294a45c9083afd5bc3c98b447de22b40
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.nfb.tweak/depiction.json
+Depiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.nfb.tweak/index.html
 
 Package: com.noisyflake.velvet2
 Architecture: iphoneos-arm64
@@ -2433,7 +2432,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.qiop1379.swipeextende
 Package: com.randy420.taidependsother
 Architecture: iphoneos-arm64
 Version: 0.6
-Section: System
+Section: Tweaks
 Maintainer: Randy420 <randy.skinner@hotmail.com>
 Installed-Size: 0
 Depends: ca-certificates, clang, coreutils, curl, dpkg, git, grep, ldid, make, odcctools, perl, com.bingner.plutil, rsync, xz
@@ -2456,7 +2455,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.randy420.taidependsot
 Package: com.randy420.tools
 Architecture: iphoneos-arm64
 Version: 2.3.9
-Section: System
+Section: Tweaks
 Maintainer: Randy420 <randy.skinner@hotmail.com>
 Installed-Size: 2392
 Depends: firmware (<= 15.0) | cy+cpu.arm64v8 | oldabi-xina | oldabi
@@ -2479,7 +2478,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.randy420.tools/index.
 Package: com.rowandesign.morandi
 Architecture: iphoneos-arm64
 Version: 1.1.0
-Section: Themes
+Section: Tweaks
 Maintainer: Rowandesign
 Depends: com.anemonetheming.anemone | com.spark.snowboard
 Filename: ./debs/com.rowandesign.morandi_1.1.0_iphoneos-arm64.deb
@@ -2577,7 +2576,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.spark.laetus/index.ht
 Package: com.spark.libsparkapplist
 Architecture: iphoneos-arm64
 Version: 1.1.0~rootless
-Section: System
+Section: Tweaks
 Maintainer: Spark
 Installed-Size: 408
 Filename: ./debs/com.spark.libsparkapplist_1.1.0~rootless_iphoneos-arm64.deb
@@ -2596,7 +2595,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.spark.libsparkapplist
 Package: com.spark.libsparkcolourpicker
 Architecture: iphoneos-arm64
 Version: 1.0.3-rootless
-Section: System
+Section: Tweaks
 Maintainer: Spark
 Installed-Size: 424
 Depends: 
@@ -2616,7 +2615,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.spark.libsparkcolourp
 Package: com.spark.snowboard.masks
 Architecture: iphoneos-arm64
 Version: 1.2.2-Beta2-rootless
-Section: SnowBoard Extensions
+Section: Tweaks
 Maintainer: Spark
 Installed-Size: 340
 Depends: mobilesubstrate, com.spark.snowboard (>= 1.2.100)
@@ -2633,31 +2632,32 @@ SileoDepiction: https://bekes-505.github.io/plus/depictions/com.spark.snowboard.
 Depiction: https://bekes-505.github.io/plus/depictions/com.spark.snowboard.masks/index.html
 
 Package: com.spark.snowboard
-Architecture: iphoneos-arm64
-Version: 1.5.37-Beta4-rootless
-Section: Tweaks
-Maintainer: Spark
-Installed-Size: 3268
-Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
-Depends: mobilesubstrate, preferenceloader
-Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
-Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
-Filename: ./debs/com.spark.snowboard_1.5.37-Beta4-rootless_iphoneos-arm64.deb
-Size: 1128570
-MD5sum: a7239a85eee273dc2f297878702a97b8
-SHA1: 1b3e80eb10ea03f6ed54f23262789ef37aa02656
-SHA256: 21c4686ced56eede121bc91efcaae27dc2c553857b565351361cd1ae772929d0
-SHA512: 5e49fe7b35fde5b469e70ca27e8ccd383278548c685ab3c86814a28f87c8df245038a96ab3617e6bd8aa35a0ad0f524912657b7b133aef6689adb0433f11b660
-Description: Snowboard theming engine
 Name: SnowBoard
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Breaks: com.spark.snowboard.effects (<< 2.0.0)
+Description: Snowboard theming engine
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Maintainer: Spark
 Author: Spark & Dennis D. Bednarz
-SileoDepiction: https://bekes-505.github.io/plus/depictions/com.spark.snowboard/depiction.json
-Depiction: https://bekes-505.github.io/plus/depictions/com.spark.snowboard/index.html
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 4092
+Filename: ./debs/com.spark.snowboard_2.0.6_iphoneos-arm64.deb
+Size: 1424260
+MD5sum: d1fd6c152b13a21b3ec2545297f1b47b
+SHA1: 450ac0a6edf2d1cf2dca2181a22561287e05d9f1
+SHA256: c62dbcf81d41a5674e1e000096feeeb848b120c44d1e615a7cf67457e40c9f9b
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.spark.snowboard/depiction.json
+Depiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.spark.snowboard/index.html
 
 Package: com.sparklechan.swifty
 Architecture: iphoneos-arm64
 Version: 1.6
-Section: Utilities
+Section: Tweaks
 Maintainer: FCCT
 Depends: swift, clang, ldid
 Conflicts: com.sparklechan.sparkkit
@@ -2677,7 +2677,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.sparklechan.swifty/in
 Package: com.t4mag0.vidgrab
 Architecture: iphoneos-arm64
 Version: 1.3.6c
-Section: Applications
+Section: Tweaks
 Maintainer: T4MAG0
 Installed-Size: 95029
 Filename: ./debs/com.t4mag0.vidgrab_1.3.6c_iphoneos-arm64.deb
@@ -2696,7 +2696,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.t4mag0.vidgrab/index.
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64
 Version: 5.0.1-6
-Section: Utilities
+Section: Tweaks
 Maintainer: TIGI Software
 Installed-Size: 32472
 Depends: firmware (>= 15.0)
@@ -2823,7 +2823,7 @@ Package: com.yourepo.b4db1r3r3p0.reprovisionrebornagain
 Architecture: iphoneos-arm64
 Version: 0.8.5
 Priority: optional
-Section: Utilities
+Section: Tweaks
 Maintainer: Soh Satoh, b4db1r3
 Provides: jp.soh.reprovision
 Depends: firmware (>= 15.0), uikittools
@@ -3184,7 +3184,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/com.7md.iqtube/index.html
 Package: io.hsl.laetus3-rootless
 Architecture: iphoneos-arm64
 Version: 1.0.3
-Section: Themes (Laetus)
+Section: Tweaks
 Maintainer: happysolucki <happysolucki@outlook.com>
 Depends: firmware (>=13.0)
 Filename: ./debs/io.hsl.laetus3-rootless_1.0.3_iphoneos-arm64.deb
@@ -3225,7 +3225,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/ios.nqt1195.ccwifijoin/in
 Package: kr.xsf1re.vnodebypass
 Architecture: iphoneos-arm64
 Version: 0.4.6-Next
-Section: System
+Section: Tweaks
 Maintainer: alias20, LF, AD
 Depends: firmware (>= 15.0), firmware (<< 17.0), com.opa334.ccsupport, libkrw0-dopamine (>= 2.0)
 Filename: ./debs/kr.xsf1re.vnodebypass_0.4.6-Next_iphoneos-arm64.deb
@@ -3531,7 +3531,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/pro.ikghd.pmp/index.html
 Package: ru.rj.ftt
 Architecture: iphoneos-arm64
 Version: 1.4
-Section: Utilities
+Section: Tweaks
 Maintainer: Randy420 <randy.skinner@hotmail.com>
 Installed-Size: 1300
 Depends: mobilesubstrate, com.randy420.tools (>=2.3.7)
@@ -3550,7 +3550,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/ru.rj.ftt/index.html
 Package: sa.ipapplus.autorepomanager
 Architecture: iphoneos-arm64
 Version: 1.1
-Section: scripts
+Section: Tweaks
 Maintainer: ipapplus
 Depends: apt-utils
 Filename: ./debs/sa.ipapplus.autorepomanager_1.1_iphoneos-arm64.deb
@@ -3569,7 +3569,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/sa.ipapplus.autorepomanag
 Package: se.geometric.graphite
 Architecture: iphoneos-arm64
 Version: 2.0
-Section: Development
+Section: Tweaks
 Maintainer: CyPwn
 Installed-Size: 656
 Depends: firmware (>= 13.0), mobilesubstrate, firmware (<< 17.0)
@@ -3610,7 +3610,7 @@ Package: theos-dependencies
 Architecture: all
 Version: 0-1
 Priority: optional
-Section: Development
+Section: Tweaks
 Maintainer: Procursus Team <support@procurs.us>
 Installed-Size: 0
 Provides: org.theos.dependencies
@@ -3696,7 +3696,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/uk.invoxiplaygames.ahahah
 Package: ws.hbang.newterm3
 Architecture: iphoneos-arm64
 Version: 3.0~beta1
-Section: Terminal Support
+Section: Tweaks
 Maintainer: HASHBANG Productions <support@hbang.ws>
 Installed-Size: 14899
 Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
@@ -3855,7 +3855,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/xyz.cypwn.bigshotsnapper3
 Package: xyz.cypwn.campro
 Architecture: iphoneos-arm64
 Version: 0.3.2k
-Section: Utilities
+Section: Tweaks
 Maintainer: CyPwn
 Depends: firmware(>= 15.0), ellekit
 Conflicts: com.mohamedjj.campro
@@ -3875,7 +3875,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/xyz.cypwn.campro/index.ht
 Package: xyz.cypwn.camultra
 Architecture: iphoneos-arm64
 Version: 0.1.8k
-Section: Multimedia
+Section: Tweaks
 Maintainer: CyPwn
 Depends: firmware (>= 15.0), mobilesubstrate, uikittools
 Conflicts: com.mohamedjj.camultra
@@ -4114,7 +4114,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/xyz.cypwn.flexlist/index.
 Package: xyz.cypwn.ghostlocation
 Architecture: iphoneos-arm64
 Version: 0.3.1~securitypreview1k
-Section: Utilities
+Section: Tweaks
 Maintainer: CyPwn
 Depends: firmware (>= 15.0)
 Conflicts: com.mohamedjj.ghostlocation
@@ -4290,7 +4290,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/xyz.cypwn.lordvcam/index.
 Package: xyz.cypwn.MaskBlurBorder
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Themes
+Section: Tweaks
 Maintainer: CyPwn
 Filename: ./debs/xyz.cypwn.maskblurborder_1.0_iphoneos-arm64.deb
 Size: 82466
@@ -4582,7 +4582,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/xyz.cypwn.translux/index.
 Package: xyz.cypwn.trapp
 Architecture: iphoneos-arm64
 Version: 4.8.2-3712k
-Section: Applications
+Section: Tweaks
 Maintainer: CyPwn
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
 Conflicts: wiki.qaq.trapp.jb
@@ -4660,7 +4660,7 @@ Depiction: https://bekes-505.github.io/plus/depictions/xyz.cypwn.watusiunleashed
 Package: xyz.cypwn.xinam1ne
 Architecture: iphoneos-arm64
 Version: 2.6-8
-Section: Utilities
+Section: Tweaks
 Maintainer: CyPwn
 Provides: emt.paisseon.xinamine (= 99)
 Depends: mobilesubstrate, firmware (>= 15.0), gawk, gzip, libclang-cpp16, llvm-16, llvm-16-runtime, file, odcctools, ldid, plutil, com.tigisoftware.filza64bit (>= 4.0) | com.tigisoftware.filza (>= 4.0), cy+cpu.arm64v8 | oldabi-xina | oldabi
@@ -4719,3 +4719,23 @@ SHA1: f8e37bacfe214d9b9d99286abfd52fb06576ee41
 SHA256: 970560ec1854085d31a0c8aed141c5b5fe56046366adb4d3d8053c60d88b2218
 SileoDepiction: https://BekEs-505.github.io/plus/depictions/xyz.cypwn.alwayslit/depiction.json
 Depiction: https://BekEs-505.github.io/plus/depictions/xyz.cypwn.alwayslit/index.html
+
+Package: com.level3tjg.twitchadblock
+Name: TwitchAdBlock
+Description: Block Twitch video ads and add 7TV, BTTV and FFZ emotes. Built for Twitch 32.5; older versions are untested.
+Homepage: https://github.com/gunnerkidBT/TwitchAdBlock
+Maintainer: gunnerkidBT
+Author: gunnerkidBT, based on the original by level3tjg
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 0.1.38
+Installed-Size: 1236
+Filename: ./debs/com.level3tjg.twitchadblock_0.1.38_iphoneos-arm64.deb
+Size: 376894
+MD5sum: 840f8648ac03d02145edb4e882e10edf
+SHA1: 8d126b2c9249f2d38222b614810942da9d8228e9
+SHA256: d4217c4d00fd41f39705f0628329cb5f58234b2938818dc39e57ac89e39e372d
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.level3tjg.twitchadblock/depiction.json
+Depiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.level3tjg.twitchadblock/index.html
