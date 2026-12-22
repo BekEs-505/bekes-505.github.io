@@ -1,0 +1,218 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#5AC8FA",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*📷 No screenshots available*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Albrhi for YouTube (rootless)",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.51.3  •  565 KB  •  Tweaks",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📋  Information",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📦  Package",
+          "text": "com.albrhi.youtube"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🔢  Version",
+          "text": "1.51.3"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "💾  Size",
+          "text": "565 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🏗️  Architecture",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🗂️  Section",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "👨‍💻  Author",
+          "text": "Ibrahim Ismail AL-Rahn"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📱  Compatibility",
+          "text": "iOS 14.0 – iOS 18.x"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📝  Description",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Download videos, no ads, skip the sponsored parts, background playback — in Arabic or English.\n.\nNO ADS\nStopped at three points, because ads arrive by three routes and blocking one does\nnothing about the others: the app stops asking for ads at all, promoted rows are\ndropped from the feed by the identifier YouTube's own servers attach to them, and the\nplayer refuses ads before a video, mid-video, and the kind stitched into the stream.\n.\nSKIP THE SPONSORED PARTS\nPaid plugs, self-promotion and subscribe reminders are jumped over using segments\nother viewers submitted to SponsorBlock. A line names what was skipped and offers an\nundo, and each segment is coloured on the progress bar. Eight categories, each with\nits own switch. Your video is never sent: only four characters of its fingerprint,\nso the server cannot tell which video you are watching.\n.\nBACKGROUND PLAYBACK\nAudio keeps going when you leave the app or lock the screen.\n.\nQUIETER\nSilence the prompt to update, since updating removes this tweak. Optionally hide the\npaid-promotion banner — off by default, because it is a disclosure.\n.\nSETTINGS AND DIAGNOSTICS\nHold two fingers anywhere in YouTube. Arabic and English with right-to-left layout,\nand a card that says whether everything attached to your build. The report is also\nwritten to Documents/AlbrhiYT-report.txt.\n.\nTESTED ON YouTube 21.47.6. Nothing is pinned to a version number: every class is\nlooked up at runtime and skipped if it is not there.\n.\nDOWNLOADS\nOpen the panel over a video and save it to Photos, at the quality you pick, up to\n1080p60. Above 360p YouTube sends picture and sound separately; both are fetched and\njoined on the device. No button is added to YouTube itself — the row is in our own\npanel, so it cannot stop working when YouTube renames a view.\n.\nSegment data from SponsorBlock (sponsor.ajay.app), CC BY-NC-SA 4.0. The coloured\nmarkers are derived from iSponsorBlock by Galactic Dev, GPLv3.\n.\nDeveloped by Ibrahim Ismail AL-Rahn. Open source under the GNU GPL v3."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**❤️ Made with love by B6_7E | بيكاس**"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        }
+      ]
+    },
+    {
+      "tabname": "Social Media",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "🌐  Connect With Me",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "تواصل معي على منصاتي — Follow me on social media",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "> **🚀 Stay Updated!**\n>\n> تابعني للحصول على آخر التحديثات والدعم الفني\n>\n> *Follow me for the latest updates & support*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📱  Social Platforms",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "اضغط على أي منصة للتواصل — Tap any platform to connect",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "X (Twitter)",
+          "action": "https://twitter.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/x/1DA1F2",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Snapchat",
+          "action": "https://snapchat.com/add/B6_7E",
+          "icon": "https://cdn.simpleicons.org/snapchat/FFCC00",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Telegram",
+          "action": "https://t.me/B6_7E",
+          "icon": "https://cdn.simpleicons.org/telegram/26A5E4",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Instagram",
+          "action": "https://instagram.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/instagram/E4405F",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "TikTok",
+          "action": "https://tiktok.com/@B6_7E",
+          "icon": "https://cdn.simpleicons.org/tiktok/FE2C55",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**💬  Need help? Reach out on any platform above!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        }
+      ]
+    }
+  ],
+  "headerImage": "https://raw.githubusercontent.com/BekEs-505/plus/main/header.png"
+}

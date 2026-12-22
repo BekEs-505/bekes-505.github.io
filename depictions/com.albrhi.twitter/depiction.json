@@ -1,0 +1,218 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#5AC8FA",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*📷 No screenshots available*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Albrhi for Twitter (rootless)",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.23.1  •  111 KB  •  Tweaks",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📋  Information",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📦  Package",
+          "text": "com.albrhi.twitter"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🔢  Version",
+          "text": "0.23.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "💾  Size",
+          "text": "111 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🏗️  Architecture",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🗂️  Section",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "👨‍💻  Author",
+          "text": "Ibrahim Ismail AL-Rahn"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📱  Compatibility",
+          "text": "iOS 14.0 – iOS 18.x"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📝  Description",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Save any video, photo or GIF — no ads, no Grok, less tracking. Arabic or English.\n.\nX does not decide what to show you in the screens themselves. It asks one place —\nits own list of switches — and every part of the app obeys the answer. This tweak sits\nat that one place.\n.\n▍SAVE VIDEOS, PHOTOS AND GIFS\nA download button sits on the video itself, in the corner beside play and mute. Tap it and\nthe video is in Photos, at the best quality X offers. Photos save at the size they were\nuploaded — not the smaller one the timeline was showing you.\n.\nAnd a list under a two-finger hold holds everything X has shown you since you opened it,\nnewest first — the same save, from the model rather than a button, so it keeps working on\na build where X has renamed the video view.\n.\n▍WHAT IT SHOWS\nEvery switch the app asked about while you were using it, the answer it was given, and\nhow many times it asked. Nothing is guessed and nothing is written down in advance: the\nlist is whatever your copy of X actually looked up on your phone.\n.\n▍READY-MADE FEATURES\nTwenty-seven switches in plain language: hide ads, hide the Promote button, hide Grok, stop\nX translating by itself, hide Premium ads, send less about you, clean up the interface,\nhide view counts, hide Spaces, stop GIFs playing alone, pinch to zoom in the timeline,\nmore gestures, more tabs, keep your likes private, open faster, and more. Each one sets a\ngroup of X's own switches at once, and each says what it does before you turn it on.\n.\n▍OR ANSWER ANY SWITCH YOURSELF\nTap any switch in the list and set it on or off. Your own answer always beats a feature,\nand one button undoes everything.\n.\n▍HOW TO OPEN IT\nHold two fingers anywhere in X.\n.\n▍WHY THIS WAY\nOther tweaks change a screen at a time, and stop working the day X renames that screen.\nThis one sits where X makes the decision, so it keeps working when the screens change.\n.\nTESTED ON X 12.14 and 12.15. Nothing is pinned to a version number: every class is looked up at\nruntime and skipped if it is not there.\n.\nEvery switch a feature touches is one a real phone reported. What each one does is read\nfrom its name, so if something looks wrong, turn the feature off and X goes straight back\nto normal.\n.\nThe switch layer was found from the published work of BandarHL (BHTwitter) and\nTWIGalaxy, whose choice of where to hook this app is credited. No code is taken from\neither. The timeline section filter, the typing-indicator and screenshot switches, the\nnumber displays and the interface switches follow NeoFreeBird by orionblur, a GPLv3\nBHTwitter fork written against newer X builds, carried over under the same licence.\n.\nDeveloped by Ibrahim Ismail AL-Rahn. Open source under the GNU GPL v3."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**❤️ Made with love by B6_7E | بيكاس**"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        }
+      ]
+    },
+    {
+      "tabname": "Social Media",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "🌐  Connect With Me",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "تواصل معي على منصاتي — Follow me on social media",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "> **🚀 Stay Updated!**\n>\n> تابعني للحصول على آخر التحديثات والدعم الفني\n>\n> *Follow me for the latest updates & support*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📱  Social Platforms",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "اضغط على أي منصة للتواصل — Tap any platform to connect",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "X (Twitter)",
+          "action": "https://twitter.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/x/1DA1F2",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Snapchat",
+          "action": "https://snapchat.com/add/B6_7E",
+          "icon": "https://cdn.simpleicons.org/snapchat/FFCC00",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Telegram",
+          "action": "https://t.me/B6_7E",
+          "icon": "https://cdn.simpleicons.org/telegram/26A5E4",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Instagram",
+          "action": "https://instagram.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/instagram/E4405F",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "TikTok",
+          "action": "https://tiktok.com/@B6_7E",
+          "icon": "https://cdn.simpleicons.org/tiktok/FE2C55",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**💬  Need help? Reach out on any platform above!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        }
+      ]
+    }
+  ],
+  "headerImage": "https://raw.githubusercontent.com/BekEs-505/plus/main/header.png"
+}

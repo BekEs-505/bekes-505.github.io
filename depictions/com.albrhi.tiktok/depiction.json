@@ -1,0 +1,218 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#5AC8FA",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*📷 No screenshots available*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Albrhi for TikTok (rootless)",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.33.0  •  190 KB  •  Tweaks",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📋  Information",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📦  Package",
+          "text": "com.albrhi.tiktok"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🔢  Version",
+          "text": "0.33.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "💾  Size",
+          "text": "190 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🏗️  Architecture",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🗂️  Section",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "👨‍💻  Author",
+          "text": "Ibrahim Ismail AL-Rahn"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📱  Compatibility",
+          "text": "iOS 14.0 – iOS 18.x"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📝  Description",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "No ads, downloads, privacy, and TikTok's own checks answered the way an\nunmodified phone would.\n.\n▍NO ADS\nA feed item TikTok's own server marked as an ad never becomes an object at all — refused\nat the model itself, the moment it is built, rather than a view hidden after the fact.\nA separate splash-ad surface is suppressed too.\n.\n▍DOWNLOAD\nOne button, right beside like, comment and share, on the video actually on screen.\nSaved straight into Photos — no list to open, no second place to look.\n.\n▍PRIVACY\nThree separate switches, not one — a story's seen mark, a message's read receipt and a\nprofile view report to three different places, so turning one off never touches the\nother two. Never touches what this device's own screen shows.\n.\n▍HIDES THE JAILBREAK\nTikTok asks many places whether the device is modified: a direct jailbreak check, its\nsigning information, whether the app looks like a genuine App Store build, whether an\nembedded provisioning profile exists, and more. Each is answered the way it would be on\nan unmodified phone. Nothing here touches a purchase, a receipt or a subscription —\ndeliberately, even where a reference tweak names a jailbreak check living inside that\nsurface.\n.\n▍SEE WHAT IT CAUGHT\nHold two fingers anywhere in TikTok for a real settings screen: a switch and an\nexplanation for every feature, and live numbers behind each hook. Arabic and English.\n.\nTESTED ON TikTok 47.8.0. Nothing is pinned to a version number: every class is looked up\nat runtime and skipped if it is not there.\n.\nArchitecture was read from BandarHL's and al3raQe's published BHTikTok source\n(github.com/BandarHL/BHTikTok, github.com/al3raQe/BHTikTok) and from two further\ncompiled references, NA9 For TikTok and VibeTok — none carry a LICENSE file, so all are\nread for where TikTok is hookable only, the same cautious way this project treats every\nunlicensed reference. No code is taken from any of them; every class named here was\nindependently confirmed present in TikTok's own binary before being hooked.\n.\nDeveloped by Ibrahim Ismail AL-Rahn. Open source under the GNU GPL v3."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**❤️ Made with love by B6_7E | بيكاس**"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        }
+      ]
+    },
+    {
+      "tabname": "Social Media",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "🌐  Connect With Me",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "تواصل معي على منصاتي — Follow me on social media",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "> **🚀 Stay Updated!**\n>\n> تابعني للحصول على آخر التحديثات والدعم الفني\n>\n> *Follow me for the latest updates & support*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📱  Social Platforms",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "اضغط على أي منصة للتواصل — Tap any platform to connect",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "X (Twitter)",
+          "action": "https://twitter.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/x/1DA1F2",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Snapchat",
+          "action": "https://snapchat.com/add/B6_7E",
+          "icon": "https://cdn.simpleicons.org/snapchat/FFCC00",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Telegram",
+          "action": "https://t.me/B6_7E",
+          "icon": "https://cdn.simpleicons.org/telegram/26A5E4",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Instagram",
+          "action": "https://instagram.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/instagram/E4405F",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "TikTok",
+          "action": "https://tiktok.com/@B6_7E",
+          "icon": "https://cdn.simpleicons.org/tiktok/FE2C55",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**💬  Need help? Reach out on any platform above!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        }
+      ]
+    }
+  ],
+  "headerImage": "https://raw.githubusercontent.com/BekEs-505/plus/main/header.png"
+}

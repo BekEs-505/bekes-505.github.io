@@ -1,0 +1,218 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#5AC8FA",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*📷 No screenshots available*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "NA9 For Snapchat",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.0  •  26 KB  •  Tweaks",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📋  Information",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📦  Package",
+          "text": "com.na9.snaptweak"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🔢  Version",
+          "text": "1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "💾  Size",
+          "text": "26 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🏗️  Architecture",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🗂️  Section",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "👨‍💻  Author",
+          "text": "Nasser | NoTimeToChill"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📱  Compatibility",
+          "text": "iOS 14.0 – iOS 18.x"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📝  Description",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "اداة خفيفة لتطبيق سناب شات\nالمميزات: (رفع الوسائط / حفظ الوسائط)\nA lightweight Snapchat Tweak\nFeatures: (Upload Media / Save Media)\n.\n═══════════════════════════════════════\nخطوات التثبيت:\n═══════════════════════════════════════\n.\nقبل تثبيت الأداة قم بتسجيل الخروج من حسابك في تطبيق سناب شات أولاً ثم ثبت الأداة.\n.\n١- تثبيت اداة Shadow من سورس:\n   https://ios.jjolano.me/\n.\n٢- تثبيت اداة Choicy.\n.\n٣- التوجه لإعدادات Shadow ثم التطبيقات - سناب شات -\n   تشغيل جميع الخيارات بالصفحة مع اختيار مكتبة الخطافات fishhook.\n.\n٤- التوجه الى اداة Choicy - التطبيقات - سناب شات -\n   اعداد مخصص للأدوات.\n   ضع الخيار على قائمة سماح وتأكد من اغلاق جميع الأدوات\n   وتشغيل اداة NA9 واداة Shadow فقط.\n.\n٥- افتح تطبيق سناب شات وقم بتسجيل الدخول.\n.\nاعدادات الأداة ضغطة مطولة بإصبعين على شاشة الكاميرا.\n(تستطيع سحب الأزرار ووضعها بالمكان الذي يناسبك)\n.\n⚠ استعملها على مسؤوليتك الخاصة.\n.\n═══════════════════════════════════════\nInstallation Steps:\n═══════════════════════════════════════\n.\nBefore installing the tweak, sign out of your Snapchat account first,\nthen install the tweak.\n.\n1- Install Shadow tweak from source:\n   https://ios.jjolano.me/\n.\n2- Install Choicy tweak.\n.\n3- Go to Shadow settings - Applications - Snapchat -\n   Enable all options on the page and select fishhook as the hooking library.\n.\n4- Go to Choicy - Applications - Snapchat -\n   Custom tweak configuration.\n   Set the option to Allow list and make sure all tweaks are disabled,\n   then enable only NA9 and Shadow.\n.\n5- Open Snapchat and sign in.\n.\nTweak settings long-press with two fingers on Camera Screen.\n(You can drag the buttons and place them wherever you like)\n.\n⚠ Use at your own risk."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**❤️ Made with love by B6_7E | بيكاس**"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        }
+      ]
+    },
+    {
+      "tabname": "Social Media",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "🌐  Connect With Me",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "تواصل معي على منصاتي — Follow me on social media",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "> **🚀 Stay Updated!**\n>\n> تابعني للحصول على آخر التحديثات والدعم الفني\n>\n> *Follow me for the latest updates & support*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📱  Social Platforms",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "اضغط على أي منصة للتواصل — Tap any platform to connect",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "X (Twitter)",
+          "action": "https://twitter.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/x/1DA1F2",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Snapchat",
+          "action": "https://snapchat.com/add/B6_7E",
+          "icon": "https://cdn.simpleicons.org/snapchat/FFCC00",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Telegram",
+          "action": "https://t.me/B6_7E",
+          "icon": "https://cdn.simpleicons.org/telegram/26A5E4",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Instagram",
+          "action": "https://instagram.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/instagram/E4405F",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "TikTok",
+          "action": "https://tiktok.com/@B6_7E",
+          "icon": "https://cdn.simpleicons.org/tiktok/FE2C55",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**💬  Need help? Reach out on any platform above!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        }
+      ]
+    }
+  ],
+  "headerImage": "https://raw.githubusercontent.com/BekEs-505/plus/main/header.png"
+}
