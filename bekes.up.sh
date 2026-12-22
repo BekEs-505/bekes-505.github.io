@@ -37,8 +37,8 @@ echo ""
 # ═══════════════════════════════════════════════════════════════
 #  CONFIG
 # ═══════════════════════════════════════════════════════════════
-REPO_BASE="https://bekes-505.github.io/"
-HEADER_URL="https://raw.githubusercontent.com/BekEs-505/main/header.png"
+REPO_BASE="https://bekes-505.github.io"
+HEADER_URL="https://raw.githubusercontent.com/BekEs-505/bekes-505.github.io/refs/heads/main/header.png"
 
 DEBS_DIR="debs"
 OUTPUT_DIR="depictions"
