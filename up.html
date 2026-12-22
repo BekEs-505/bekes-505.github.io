@@ -378,25 +378,15 @@ function extFromName(name) {
 
 /* ═══════════════════════════════════════════════════════════
    ARCH FOLDER DETECTION
-   - iphoneos-arm          → rootful
-   - iphoneos-arm64        → rootless
-   - iphoneos-arm64e       → roothide
-   - "roothide" in control → roothide
    ═══════════════════════════════════════════════════════════ */
 function detectArchFolder(arch, controlText) {
   const a = String(arch || '').toLowerCase().trim();
   const t = String(controlText || '').toLowerCase();
 
-  // Roothide: explicit mention or arm64e
   if (t.includes('roothide') || a === 'iphoneos-arm64e') return 'roothide';
-
-  // Rootful: legacy arm
   if (a === 'iphoneos-arm') return 'rootful';
-
-  // Rootless: modern arm64
   if (a === 'iphoneos-arm64') return 'rootless';
 
-  // Partial matches
   if (a.includes('arm64e')) return 'roothide';
   if (a.includes('arm64'))  return 'rootless';
   if (a.includes('arm'))    return 'rootful';
@@ -404,10 +394,6 @@ function detectArchFolder(arch, controlText) {
   return 'rootless';
 }
 
-/**
- * الحصول على مسار الـ .deb الكامل داخل المستودع
- * rootless/roothide/rootful
- */
 function getDebPath(pkg) {
   if (pkg.debPath) return pkg.debPath;
   const folder = pkg.archFolder || 'rootless';
@@ -539,6 +525,25 @@ function setField(fields, key, value) {
   fields.push([key, value]);
 }
 
+/**
+ * يضمن وجود الحقول الثلاثة القياسية (Icon / Depiction / SileoDepiction)
+ * في أي stanza — يُضيف فقط في حال كانت مفقودة، ولا يُعدّل القيم الموجودة.
+ * بهذا نُحقّق الشرط: "بدون تخريب أو تغيير أي شيء آخر".
+ */
+function ensureStandardFields(fields, packageId, baseUrl) {
+  const out = fields.map(f => [...f]);
+  if (!findField(out, 'Icon')) {
+    setField(out, 'Icon', SOURCE_ICON);
+  }
+  if (!findField(out, 'Depiction')) {
+    setField(out, 'Depiction', `${baseUrl}/depictions/${packageId}/index.html`);
+  }
+  if (!findField(out, 'SileoDepiction')) {
+    setField(out, 'SileoDepiction', `${baseUrl}/depictions/${packageId}/depiction.json`);
+  }
+  return out;
+}
+
 function forceSectionTweaks(fields) {
   const out = fields.map(f => [...f]);
   let hasSection = false;
@@ -563,7 +568,7 @@ function forceSectionTweaks(fields) {
 
 /**
  * بناء stanza حزمة جديدة — يفرض Section: Tweaks
- * ويستخدم pkg.debPath (debs/<folder>/<filename>) في Filename
+ * + Icon + Depiction + SileoDepiction + Filename داخل مجلد المعمارية
  */
 function buildPackageStanza(pkg, baseUrl) {
   const skipKeys = new Set([
@@ -604,14 +609,14 @@ function buildPackagesText(existing, newPkgs, baseUrl) {
   const parts = [];
   for (const [name, entry] of map.entries()) {
     if (entry.source === 'new') {
+      // الحزم الجديدة: buildPackageStanza يضمن الحقول الثلاثة
       parts.push(buildPackageStanza(entry.pkg, baseUrl));
     } else {
+      // الحزم الموجودة: نضمن Section + Icon + Depiction + SileoDepiction
+      // دون تعديل أي حقل موجود مسبقاً
       const fs = forceSectionTweaks(entry.fields);
-      if (!findField(fs, 'SileoDepiction'))
-        setField(fs, 'SileoDepiction', `${baseUrl}/depictions/${name}/depiction.json`);
-      if (!findField(fs, 'Depiction'))
-        setField(fs, 'Depiction', `${baseUrl}/depictions/${name}/index.html`);
-      parts.push(fs.map(([k, v]) => `${k}: ${v}`).join('\n'));
+      const withMeta = ensureStandardFields(fs, name, baseUrl);
+      parts.push(withMeta.map(([k, v]) => `${k}: ${v}`).join('\n'));
     }
   }
   return parts.join('\n\n') + '\n';
@@ -905,18 +910,15 @@ async function loadRepoPackages() {
       const get = k => findField(fields, k) || '';
       const packageId = get('Package');
 
-      // ─── استخراج مسار الـ .deb ومعمارية المجلد ───
       const rawFilename = get('Filename') || '';
-      // إزالة البادئة ./ إن وجدت
-      const debPath = rawFilename.replace(/^\.\//, ''); // e.g. "debs/rootless/foo.deb"
+      const debPath = rawFilename.replace(/^\.\//, '');
       let archFolder = 'rootless';
-      let filename = debPath.replace(/^debs\//, ''); // e.g. "rootless/foo.deb" أو "foo.deb"
+      let filename = debPath.replace(/^debs\//, '');
       const m = filename.match(/^(rootless|roothide|rootful)\/(.+)$/);
       if (m) {
         archFolder = m[1];
         filename = m[2];
       } else {
-        // صيغة قديمة بدون مجلد — نعتمد على Architecture
         archFolder = detectArchFolder(get('Architecture'), '');
         filename = filename.replace(/^debs\//, '');
       }
@@ -1321,6 +1323,8 @@ async function deleteRepoPackage(index) {
   const { token, owner, repo, branch } = getCfg();
   if (!token || !owner || !repo) { setStatus('❌ أدخل إعدادات GitHub أولاً', 'error'); return; }
 
+  const baseUrl = getBaseUrl(owner, repo);
+
   const debPathDisplay = getDebPath(pkg);
   const confirmMsg = `⚠️ حذف الأداة "${pkg.name}"؟\n\nسيتم حذف:\n• من ملف Packages\n• ${debPathDisplay}\n• depictions/${pkg.package}/ (كل الملفات)\n• assets/screenshots/${pkg.package}/ (${pkg.shots.length} لقطة)\n• assets/descriptions/${pkg.package}.json\n• assets/social/${pkg.package}.json\n\nهل أنت متأكد؟`;
   if (!confirm(confirmMsg)) return;
@@ -1342,20 +1346,23 @@ async function deleteRepoPackage(index) {
     const entries = parsePackagesFile(packagesText);
     const filtered = entries.filter(e => findField(e, 'Package') !== pkg.package);
 
-    const filteredWithSection = filtered.map(fs => forceSectionTweaks(fs));
-    const newPackagesText = filteredWithSection
+    // إعادة بناء Packages: نضمن Section + Icon + Depiction + SileoDepiction لكل الحزم المتبقية
+    const rebuilt = filtered.map(fs => {
+      const pkgName = findField(fs, 'Package') || '';
+      const withSection = forceSectionTweaks(fs);
+      return ensureStandardFields(withSection, pkgName, baseUrl);
+    });
+    const newPackagesText = rebuilt
       .map(fs => fs.map(([k, v]) => `${k}: ${v}`).join('\n'))
-      .join('\n\n') + (filteredWithSection.length ? '\n' : '');
+      .join('\n\n') + (rebuilt.length ? '\n' : '');
 
     const toDelete = [];
 
-    // حذف الـ .deb — نحاول كل المسارات المحتملة (المجلد الجديد + القديم)
     if (pkg.filename) {
       const debCandidates = [];
       const folder = pkg.archFolder || 'rootless';
       debCandidates.push(`debs/${folder}/${pkg.filename}`);
       debCandidates.push(`debs/${pkg.filename}`);
-      // fallbacks احتياطية
       for (const f of ARCH_FOLDERS) debCandidates.push(`debs/${f}/${pkg.filename}`);
       for (const p of debCandidates) {
         if (snapshot.fileMap[p]) toDelete.push(p);
@@ -1454,7 +1461,6 @@ async function uploadAll() {
 
     for (const raw of State.packages) {
       const pkg = { ...raw, descFinal: raw.descAr || raw.descEn || raw.descClean || 'لا يوجد وصف.' };
-      // ضمان وجود archFolder/debPath
       if (!pkg.archFolder) {
         pkg.archFolder = detectArchFolder(
           (pkg.fields.find(([k]) => k === 'Architecture') || [,''])[1],
@@ -1466,7 +1472,6 @@ async function uploadAll() {
       }
       newPkgs.push(pkg);
 
-      // ⬇️ رفع الـ .deb في المجلد الصحيح
       files.push({ path: pkg.debPath, data: pkg.debData });
       logLine(`  📦 ${pkg.package} → ${pkg.debPath}`, 'info');
 
@@ -1584,7 +1589,6 @@ async function addDebFile(file) {
     const packageId = get('Package');
     if (!packageId) throw new Error('لا يوجد حقل Package في control');
 
-    // ─── اكتشاف مجلد المعمارية تلقائياً ───
     const archValue = get('Architecture', '');
     const archFolder = detectArchFolder(archValue, controlText);
 
