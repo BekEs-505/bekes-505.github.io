@@ -1,0 +1,101 @@
+Package: com.level3tjg.twitchadblock
+Name: TwitchAdBlock
+Description: Block Twitch video ads and add 7TV, BTTV and FFZ emotes. Built for Twitch 32.5; older versions are untested.
+Homepage: https://github.com/gunnerkidBT/TwitchAdBlock
+Maintainer: gunnerkidBT
+Author: gunnerkidBT, based on the original by level3tjg
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 0.1.38
+Installed-Size: 1236
+Filename: ./debs/com.level3tjg.twitchadblock_0.1.38_iphoneos-arm64.deb
+Size: 376894
+MD5sum: 840f8648ac03d02145edb4e882e10edf
+SHA1: 8d126b2c9249f2d38222b614810942da9d8228e9
+SHA256: d4217c4d00fd41f39705f0628329cb5f58234b2938818dc39e57ac89e39e372d
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.level3tjg.twitchadblock/depiction.json
+Depiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.level3tjg.twitchadblock/index.html
+
+Package: com.spark.snowboard
+Name: SnowBoard
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Breaks: com.spark.snowboard.effects (<< 2.0.0)
+Description: Snowboard theming engine
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Maintainer: Spark
+Author: Spark & Dennis D. Bednarz
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 4092
+Filename: ./debs/com.spark.snowboard_2.0.6_iphoneos-arm64.deb
+Size: 1424260
+MD5sum: d1fd6c152b13a21b3ec2545297f1b47b
+SHA1: 450ac0a6edf2d1cf2dca2181a22561287e05d9f1
+SHA256: c62dbcf81d41a5674e1e000096feeeb848b120c44d1e615a7cf67457e40c9f9b
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.spark.snowboard/depiction.json
+Depiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.spark.snowboard/index.html
+
+Package: com.den.twigalaxy
+Name: TWIGalaxy
+Description: Make Twitter Better!
+Maintainer: DeNsor
+Author: DeNsor
+Section: Tweaks
+Header: https://raw.githubusercontent.com/6gr8/IGFormat/main/twigal_header.png
+Depends: mobilesubstrate (>= 0.9.5000)
+Architecture: iphoneos-arm64
+Version: 1.15-1+debug
+Installed-Size: 1932
+Filename: ./debs/com.den.twigalaxy_1.15_iphoneos-arm64.deb
+Size: 326092
+MD5sum: 35d1d070691b85f7cfb9817d607715cc
+SHA1: 4c6414103ccfe1c5236122709d87eb7e40022d20
+SHA256: 05c79f2bbbe17d25d134ec2ee44884fdc39353e50a8b7acbb7a8f98ccf45cf98
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.den.twigalaxy/depiction.json
+Depiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.den.twigalaxy/index.html
+
+Package: com.spark.snowboard.ui
+Name: SnowBoard UI Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: UI Extension for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 760
+Filename: ./debs/com.spark.snowboard.ui_2.0.6_iphoneos-arm64.deb
+Size: 85452
+MD5sum: 542b996aa42746cd9efd255685091b1a
+SHA1: 0b5e55ac2c91bb4f30eb6cf80e93645c6508a4a0
+SHA256: 2d7ea3a4566a677736cef29e4ff3a67471ad14db47142cbd905f3b458f093c95
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.spark.snowboard.ui/depiction.json
+Depiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.spark.snowboard.ui/index.html
+
+Package: com.nfb.tweak
+Name: NeoFreeBird
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Maintainer: NeoFreeBird
+Author: NeoFreeBird
+Section: Tweaks
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Architecture: iphoneos-arm64
+Version: 7.5.0-1+debug
+Installed-Size: 14632
+Filename: ./debs/com.nfb.tweak_7.5.0-1+debug_iphoneos-arm64.deb
+Size: 4957556
+MD5sum: 24d8df7731cb2319e5026901197ac39b
+SHA1: 393ab3d96d2418b1aa9f9f2a0d96af978f95adbe
+SHA256: 25ac60fd046c72b5e38abc411bd302ef294a45c9083afd5bc3c98b447de22b40
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.nfb.tweak/depiction.json
+Depiction: https://BekEs-505.github.io/bekes-505.github.io/depictions/com.nfb.tweak/index.html
