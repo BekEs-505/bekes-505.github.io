@@ -519,7 +519,7 @@ function forceSectionTweaks(fields) {
 }
 
 /**
- * بناء stanza حزمة جديدة — يفرض Section: Tweaks.
+ * بناء stanza حزمة جديدة — يفرض Section: Tweaks ويضيف Depiction و SileoDepiction دائماً.
  */
 function buildPackageStanza(pkg, baseUrl) {
   const skipKeys = new Set([
@@ -542,7 +542,7 @@ function buildPackageStanza(pkg, baseUrl) {
 }
 
 /**
- * دمج الحزم الجديدة مع القائمة الموجودة — يفرض Section: Tweaks على الجميع.
+ * دمج الحزم الجديدة مع القائمة الموجودة — يفرض Section: Tweaks ويضمن وجود Depiction و SileoDepiction دائماً.
  */
 function buildPackagesText(existing, newPkgs, baseUrl) {
   const map = new Map();
@@ -564,12 +564,10 @@ function buildPackagesText(existing, newPkgs, baseUrl) {
     if (entry.source === 'new') {
       parts.push(buildPackageStanza(entry.pkg, baseUrl));
     } else {
-      // فرض Section: Tweaks على الحزم الموجودة أيضاً
+      // فرض Section: Tweaks على الحزم الموجودة + ضمان وجود Depiction و SileoDepiction دائماً
       const fs = forceSectionTweaks(entry.fields);
-      if (!findField(fs, 'SileoDepiction'))
-        setField(fs, 'SileoDepiction', `${baseUrl}/depictions/${name}/depiction.json`);
-      if (!findField(fs, 'Depiction'))
-        setField(fs, 'Depiction', `${baseUrl}/depictions/${name}/index.html`);
+      setField(fs, 'SileoDepiction', `${baseUrl}/depictions/${name}/depiction.json`);
+      setField(fs, 'Depiction', `${baseUrl}/depictions/${name}/index.html`);
       parts.push(fs.map(([k, v]) => `${k}: ${v}`).join('\n'));
     }
   }
@@ -811,7 +809,15 @@ function getCfg() {
     branch: $('branch').value.trim() || 'main'
   };
 }
-function getBaseUrl(owner, repo) { return `https://${owner}.github.io/${repo}`; }
+function getBaseUrl(owner, repo) {
+  // إصلاح رابط GitHub Pages لمستودعات username.github.io
+  const r = repo.toLowerCase();
+  const o = owner.toLowerCase();
+  if (r === o + '.github.io') {
+    return `https://${owner}.github.io`;
+  }
+  return `https://${owner}.github.io/${repo}`;
+}
 function getDepCfg() {
   return { headerUrl: FIXED_HEADER_URL, tintColor: FIXED_TINT_COLOR, social: FIXED_SOCIAL };
 }
