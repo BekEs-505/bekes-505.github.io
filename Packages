@@ -1633,44 +1633,42 @@ SileoDepiction: https://BekEs-505.github.io/depictions/com.fouadraheb.regram/dep
 Depiction: https://BekEs-505.github.io/depictions/com.fouadraheb.regram/index.html
 
 Package: com.fouadraheb.watusi
-Architecture: iphoneos-arm64
-Version: 1.2
+Name: Watusi for WhatsApp
+Description: The all-in-one tweak for WhatsApp Messenger
 Section: Tweaks
-Maintainer: Fouad Raheb <support@fouadraheb.com>
-Installed-Size: 26612
 Depends: firmware (>= 15.1), mobilesubstrate (>= 0.9.5000)
 Conflicts: com.fouadraheb.watusi3, com.f0u4d.watusi, com.f0u4d.stalky, com.f0u4d.onlinenotify, com.fouadraheb.contactsync, org.thebigboss.watusi
-Filename: ./debs/com.fouadraheb.watusi_1.2_iphoneos-arm64.deb
-Size: 6858072
-MD5sum: 37feaf9cac9b70cfedf5dca181f46889
-SHA1: fe8ffb12b973d429c0a1e051f770502b651fb254
-SHA256: f78c928f31d66dc6267896641d1680cd39d0684cf8047e964387d1d6d0ef06f9
-SHA512: 35deae4ac6e59d1bbf4734fdfda5f40a93333122688b888fa132351b47da3878df0baeb66e7122bdf6aaf376652263c2ec5f38d6520bf2694d0fc130a5d8b88f
-Description: The all-in-one tweak for WhatsApp Messenger
-Name: Watusi for WhatsApp
 Author: Fouad Raheb <support@fouadraheb.com>
-Icon: file:///Library/Application Support/Watusi/Resources.bundle/Settings.bundle/WatusiSettingsLogo@3x.png
+Maintainer: Fouad Raheb <support@fouadraheb.com>
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 32972
+Filename: ./debs/com.fouadraheb.watusi_2.0_iphoneos-arm64.deb
+Size: 11164080
+MD5sum: 24faebf8ce4fb90d41d095e4553fbbd6
+SHA1: 6ba937e120f5d2db207e66fed487b8f7bf05c3aa
+SHA256: 9869a192d5638a5161bebb0434627a5caef91843e65e0e0d901598c45ec5880c
+Icon: https://i.imgur.com/2wbjIOh.png
 SileoDepiction: https://BekEs-505.github.io/depictions/com.fouadraheb.watusi/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.fouadraheb.watusi/index.html
 
 Package: com.fpt.mousetrap
-Architecture: iphoneos-arm64
 Version: 1.1.1
+Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: Frozen Penguin <frozenpenguint@gmail.com>
+Author: Frozen Penguin <frozenpenguint@gmail.com>
 Installed-Size: 1391
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Name: Mousetrap
+Description: Show someone a photo. If they swipe past it, say cheese!
+Tag: compatible_min::ios12.0
 Filename: ./debs/com.fpt.mousetrap_1.1.1_iphoneos-arm64.deb
 Size: 596256
 MD5sum: 2ed6e854f253f4728edc35a62641e629
 SHA1: 9ded1011e364ca2706db1fa1473ffd3f9d5a9154
 SHA256: edc3d05b93c46329f4fff6dff84f9d15c8e101b470bce9dadcb3353c3f15969e
-SHA512: 066f5a6ae3a00774ec591db0e5d48d85696acc77a5ee7fffa9a35bb57b195572de17064b638b0a8ad3f21844c13e36687f674682839aa37a699277ad3e267ee8
-Description: Show someone a photo. If they swipe past it, say cheese!
-Tag: compatible_min::ios12.0
-Author: Frozen Penguin <frozenpenguint@gmail.com>
-Name: Mousetrap
-Icon: https://img.chariz.cloud/icon/mousetrap/icon@3x.png
+Icon: https://i.imgur.com/2wbjIOh.png
 SileoDepiction: https://BekEs-505.github.io/depictions/com.fpt.mousetrap/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.fpt.mousetrap/index.html
 
@@ -4661,22 +4659,21 @@ SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.translux/depict
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.translux/index.html
 
 Package: xyz.cypwn.trapp
-Architecture: iphoneos-arm64
-Version: 4.8.2-3712k
-Section: Tweaks
 Maintainer: CyPwn
+Version: 4.8.2-3712k
+Name: TrollRecorder JB
+Description: Record your phone calls like never before.
+Author: Lessica
+Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
 Conflicts: wiki.qaq.trapp.jb
+Architecture: iphoneos-arm64
 Filename: ./debs/xyz.cypwn.trapp_4.8.2-3712k_iphoneos-arm64.deb
 Size: 23376990
 MD5sum: 9e4852f6274d3adb56ae1698525a0690
 SHA1: 59529ca3377b9b1de2895dfe1f906bc02b0a1981
 SHA256: a5ae48f611ec653f6a633356c9aebf56ab60c9ab950737d16a7ce53c5a2574d1
-SHA512: 4cebf8b62648825a47b8c15ec1b6e609b971ee403e4467b6f35d0a6b48ab54e2eaf2fdcf2609fcc2602fb7abb4776ba2b9d89853d0931c121079285586374674
-Description: Record your phone calls like never before.
-Icon: https://repo.cypwn.xyz/packages/TrollRecorderJB-Rootless/icon.png
-Name: TrollRecorder JB
-Author: Lessica
+Icon: https://i.imgur.com/2wbjIOh.png
 SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.trapp/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.trapp/index.html
 
@@ -4720,21 +4717,20 @@ SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.vcam/depiction.
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.vcam/index.html
 
 Package: xyz.cypwn.watusiunleashed
-Architecture: iphoneos-arm64
-Version: 0.5.2k
-Section: Tweaks
 Maintainer: CyPwn
-Depends: firmware (>= 15.1), com.fouadraheb.watusi (= 1.2)
-Filename: ./debs/xyz.cypwn.watusiunleashed_0.5.2k_iphoneos-arm64.deb
-Size: 81456
-MD5sum: d62df15ecab4edc6e8a262bf3c2bf124
-SHA1: 19f7f1f5b7cd7d23f887b7029be39170903a6bde
-SHA256: 08829841f61cf3b7969e9c878c04f0e9a15c9d3a9982996057f1d9f52d8339d7
-SHA512: dc2b00a79b6a46a96ebd1cfbd417625384ee65012d46745b419abc66dcfceada655f2ecdb4c728f574c0bae86cfdb6ea25128675a13d8b613e11c733bc620d80
-Description: Watusi Unleashed for Watusi 1.2. Unlocked and ready to roll. Cracked by Billie.
-Icon: https://repo.cypwn.xyz/packages/WatusiUnleashed-Rootless/icon.png
 Name: Watusi Unleashed
-Author: Billie
+Depends: firmware (>= 15.0), com.fouadraheb.watusi (= 2.0)
+Description: Watusi Unleashed for Watusi 2.0. Unlocked and ready to roll. Cracked by Billie & Spy_G.
+Version: 0.6.1k
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: Billie-SpyG
+Filename: ./debs/xyz.cypwn.watusiunleashed_0.6.1k_iphoneos-arm64.deb
+Size: 125524
+MD5sum: f613a12ee6ea2027800e74af4ead56df
+SHA1: c90c206464aafa9eb27b3b86b8b1b6a5e97f71f3
+SHA256: 8be5f92dd5f085ccaaba68b54e32552dbca1b7c578f15868942fc3e67512ec79
+Icon: https://i.imgur.com/2wbjIOh.png
 SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.watusiunleashed/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.watusiunleashed/index.html
 
@@ -4778,3 +4774,23 @@ Icon: https://skitty.xyz/repo/icons/xyz.skitty.ersatz.png
 Author: Skitty
 SileoDepiction: https://BekEs-505.github.io/depictions/xyz.skitty.ersatz/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/xyz.skitty.ersatz/index.html
+
+Package: uk.551.wamsgfix
+Name: WAMsgFix
+Description: Fixes ordinary messages stuck on one tick in WhatsApp Messenger 25.1.80 by sending a current reporting token version.
+Maintainer: 551.UK
+Author: 551.UK
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 12.0)
+Conflicts: uk.551.watextcompat, uk.551.wareporttoken, uk.551.watokenfix
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 168
+Filename: ./debs/uk.551.wamsgfix_1.0.0_iphoneos-arm64.deb
+Size: 3720
+MD5sum: 69464ae700d0ff4510882713979ed30a
+SHA1: ae28203435c26bbb8c69a2a01ad1fd560bf863df
+SHA256: bf60d9f4bb4b5dfeaa79520448bd6ebddb5dfcd3949a2c6d2fe9c15c30ccb5b4
+Icon: https://i.imgur.com/2wbjIOh.png
+SileoDepiction: https://BekEs-505.github.io/depictions/uk.551.wamsgfix/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/uk.551.wamsgfix/index.html
