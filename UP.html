@@ -519,7 +519,15 @@ function forceSectionTweaks(fields) {
 }
 
 /**
+ * إزالة أي حقل Icon من مصفوفة الحقول (يمنع ظهور سطر Icon: في ملف Packages).
+ */
+function stripIconField(fields) {
+  return fields.filter(([k]) => k !== 'Icon');
+}
+
+/**
  * بناء stanza حزمة جديدة — يفرض Section: Tweaks ويضيف Depiction و SileoDepiction دائماً.
+ * ملاحظة: لا يُضاف أي سطر Icon هنا (تمت إزالته).
  */
 function buildPackageStanza(pkg, baseUrl) {
   const skipKeys = new Set([
@@ -535,7 +543,6 @@ function buildPackageStanza(pkg, baseUrl) {
   out.push(`MD5sum: ${pkg.hashes.md5}`);
   out.push(`SHA1: ${pkg.hashes.sha1}`);
   out.push(`SHA256: ${pkg.hashes.sha256}`);
-  out.push(`Icon: ${SOURCE_ICON}`);
   out.push(`SileoDepiction: ${baseUrl}/depictions/${pkg.package}/depiction.json`);
   out.push(`Depiction: ${baseUrl}/depictions/${pkg.package}/index.html`);
   return out.join('\n');
@@ -543,6 +550,7 @@ function buildPackageStanza(pkg, baseUrl) {
 
 /**
  * دمج الحزم الجديدة مع القائمة الموجودة — يفرض Section: Tweaks ويضمن وجود Depiction و SileoDepiction دائماً.
+ * ويُزيل أي حقل Icon من الحزم الجديدة والموجودة.
  */
 function buildPackagesText(existing, newPkgs, baseUrl) {
   const map = new Map();
@@ -565,7 +573,8 @@ function buildPackagesText(existing, newPkgs, baseUrl) {
       parts.push(buildPackageStanza(entry.pkg, baseUrl));
     } else {
       // فرض Section: Tweaks على الحزم الموجودة + ضمان وجود Depiction و SileoDepiction دائماً
-      const fs = forceSectionTweaks(entry.fields);
+      // إزالة أي سطر Icon: من الحزم الموجودة
+      const fs = stripIconField(forceSectionTweaks(entry.fields));
       setField(fs, 'SileoDepiction', `${baseUrl}/depictions/${name}/depiction.json`);
       setField(fs, 'Depiction', `${baseUrl}/depictions/${name}/index.html`);
       parts.push(fs.map(([k, v]) => `${k}: ${v}`).join('\n'));
@@ -1287,8 +1296,8 @@ async function deleteRepoPackage(index) {
     const entries = parsePackagesFile(packagesText);
     const filtered = entries.filter(e => findField(e, 'Package') !== pkg.package);
 
-    // عند إعادة بناء Packages، نُبقي باقي الحزم مع فرض Section: Tweaks
-    const filteredWithSection = filtered.map(fs => forceSectionTweaks(fs));
+    // عند إعادة بناء Packages، نُبقي باقي الحزم مع فرض Section: Tweaks وإزالة أي حقل Icon
+    const filteredWithSection = filtered.map(fs => stripIconField(forceSectionTweaks(fs)));
     const newPackagesText = filteredWithSection
       .map(fs => fs.map(([k, v]) => `${k}: ${v}`).join('\n'))
       .join('\n\n') + (filteredWithSection.length ? '\n' : '');
