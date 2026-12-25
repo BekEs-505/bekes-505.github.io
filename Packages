@@ -1716,21 +1716,20 @@ SileoDepiction: https://BekEs-505.github.io/depictions/com.gabrielsiu.stickynote
 Depiction: https://BekEs-505.github.io/depictions/com.gabrielsiu.stickynote/index.html
 
 Package: com.gilshahar7.raisetoanswer
+Name: RaiseToAnswer
+Description: Answer incoming calls by raising the phone to your ear.
+Maintainer: gilshahar7
+Author: gilshahar7
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.0.0
-Section: Tweaks
-Maintainer: gilshahar7
 Installed-Size: 480
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: ./debs/com.gilshahar7.raisetoanswer_1.0.0_iphoneos-arm64.deb
 Size: 51690
 MD5sum: 66a7d171bd202eea62a1bd7d0ee2066d
 SHA1: 9b7000311aae134e5c0fec6c44da73db653f9798
 SHA256: 754f5e68dd6c0413c67839d88bb33b4c6899b3321146da702ffb14c14b3276d8
-SHA512: 15189093f1972580428a4886087e3ed8a7e81507d043d5ebddf53044991a94170f0872b1bf4bbdc598921242bdae266b1202faea5ba144ae7adf0a121cb1a822
-Description: Answer incoming calls by raising the phone to your ear.
-Name: RaiseToAnswer
-Author: gilshahar7
 SileoDepiction: https://BekEs-505.github.io/depictions/com.gilshahar7.raisetoanswer/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.gilshahar7.raisetoanswer/index.html
 
