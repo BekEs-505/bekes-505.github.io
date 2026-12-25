@@ -347,6 +347,12 @@ function uint8ToBase64(u8) {
   }
   return btoa(bin);
 }
+function base64ToUint8(b64) {
+  const bin = atob(String(b64).replace(/\s/g, ''));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return bytes;
+}
 function bufToHex(buf) {
   return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
 }
@@ -520,7 +526,7 @@ function forceSectionTweaks(fields) {
 
 /**
  * بناء stanza حزمة جديدة — يفرض Section: Tweaks ويضيف Depiction و SileoDepiction دائماً.
- * (تم حذف سطر Icon من هنا فقط)
+ * (سطر Icon محذوف من هنا)
  */
 function buildPackageStanza(pkg, baseUrl) {
   const skipKeys = new Set([
@@ -543,7 +549,7 @@ function buildPackageStanza(pkg, baseUrl) {
 
 /**
  * دمج الحزم الجديدة مع القائمة الموجودة — يفرض Section: Tweaks ويضمن وجود Depiction و SileoDepiction دائماً.
- * (تم حذف حقل Icon من الحزم الموجودة أيضاً)
+ * (حقل Icon محذوف من الحزم الموجودة أيضاً)
  */
 function buildPackagesText(existing, newPkgs, baseUrl) {
   const map = new Map();
@@ -565,7 +571,6 @@ function buildPackagesText(existing, newPkgs, baseUrl) {
     if (entry.source === 'new') {
       parts.push(buildPackageStanza(entry.pkg, baseUrl));
     } else {
-      // فرض Section: Tweaks على الحزم الموجودة + حذف حقل Icon + ضمان وجود Depiction و SileoDepiction
       const fs = forceSectionTweaks(entry.fields.filter(([k]) => k !== 'Icon'));
       setField(fs, 'SileoDepiction', `${baseUrl}/depictions/${name}/depiction.json`);
       setField(fs, 'Depiction', `${baseUrl}/depictions/${name}/index.html`);
@@ -759,6 +764,44 @@ async function getBranchSnapshot(token, owner, repo, branch) {
     throw e;
   }
 }
+
+/**
+ * قراءة نص ملف من المستودع بشكل موثوق:
+ *  1) GitHub Blob API عبر sha الموجود في snapshot (يعمل مع المستودعات الخاصة ولا يتأثر بكاش raw)
+ *  2) Contents API (للملفات خارج snapshot مثل ملفات الأوصاف/التواصل)
+ *  3) raw.githubusercontent كاحتياط أخير
+ * يرجع النص، أو null إذا كان الملف غير موجود أو تعذّرت قراءته.
+ */
+async function fetchRepoFileText(token, owner, repo, branch, path, snapshot) {
+  // 1) Blob API من snapshot
+  if (snapshot && snapshot.fileMap && snapshot.fileMap[path]) {
+    try {
+      const blob = await gh(token, 'GET', `/repos/${owner}/${repo}/git/blobs/${snapshot.fileMap[path]}`);
+      if (blob && typeof blob.content === 'string') {
+        if (blob.encoding === 'base64') {
+          return new TextDecoder().decode(base64ToUint8(blob.content));
+        }
+        return blob.content;
+      }
+    } catch (e) {
+      logLine(`  ⚠ تعذر قراءة ${path} عبر GitHub API: ${e.message}`, 'info');
+    }
+  }
+  // 2) Contents API
+  try {
+    const j = await gh(token, 'GET', `/repos/${owner}/${repo}/contents/${encodeURI(path)}?ref=${encodeURIComponent(branch)}`);
+    if (j && typeof j.content === 'string' && j.content) {
+      return new TextDecoder().decode(base64ToUint8(j.content));
+    }
+  } catch (e) {}
+  // 3) raw fallback
+  try {
+    const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${path}?${Date.now()}`);
+    if (res.ok) return await res.text();
+  } catch (e) {}
+  return null;
+}
+
 async function createBlob(token, owner, repo, u8) {
   const content = uint8ToBase64(u8);
   const r = await gh(token, 'POST', `/repos/${owner}/${repo}/git/blobs`, { content, encoding: 'base64' });
@@ -850,18 +893,20 @@ async function loadRepoPackages() {
       return;
     }
 
-    let packagesText = '';
-    try {
-      const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/Packages?${Date.now()}`);
-      if (res.ok) packagesText = await res.text();
-    } catch (e) {}
+    const packagesTextRaw = await fetchRepoFileText(token, owner, repo, branch, 'Packages', snapshot);
+    const packagesText = packagesTextRaw || '';
 
     if (!packagesText.trim()) {
       State.repoPackages = [];
       State.repoLoaded = true;
       renderRepoPackages();
-      infoEl.innerHTML = '<strong>لا توجد حزم</strong> — المستودع جاهز لكنه فارغ';
-      setStatus('ℹ️ لا توجد حزم في المستودع بعد', 'info');
+      if (snapshot.fileMap['Packages']) {
+        infoEl.innerHTML = '<strong>تعذّرت قراءة ملف Packages</strong>';
+        setStatus('⚠️ ملف Packages موجود في المستودع لكن تعذّرت قراءته — أعد المحاولة', 'warn');
+      } else {
+        infoEl.innerHTML = '<strong>لا توجد حزم</strong> — المستودع جاهز لكنه فارغ';
+        setStatus('ℹ️ لا توجد حزم في المستودع بعد', 'info');
+      }
       return;
     }
 
@@ -1088,19 +1133,23 @@ async function toggleEditRepoPackage(index) {
   }
 
   if (!pkg._loaded) {
-    const { owner, repo, branch } = getCfg();
-    try {
-      const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/assets/descriptions/${pkg.package}.json?${Date.now()}`);
-      if (res.ok) {
-        const j = await res.json();
+    const { token, owner, repo, branch } = getCfg();
+    // قراءة موثوقة عبر GitHub API (تعمل مع المستودعات الخاصة) بدلاً من raw فقط
+    const descText = await fetchRepoFileText(token, owner, repo, branch, `assets/descriptions/${pkg.package}.json`, null);
+    if (descText) {
+      try {
+        const j = JSON.parse(descText);
         pkg.descAr = j.ar || '';
         pkg.descEn = j.en || '';
-      }
-    } catch (e) {}
-    try {
-      const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/assets/social/${pkg.package}.json?${Date.now()}`);
-      if (res.ok) pkg.social = await res.json();
-    } catch (e) {}
+      } catch (e) {}
+    }
+    const socialText = await fetchRepoFileText(token, owner, repo, branch, `assets/social/${pkg.package}.json`, null);
+    if (socialText) {
+      try {
+        const j = JSON.parse(socialText);
+        if (j && typeof j === 'object') pkg.social = j;
+      } catch (e) {}
+    }
 
     pkg._originalDescs = { ar: pkg.descAr, en: pkg.descEn };
     pkg._originalSocial = { ...pkg.social };
@@ -1279,11 +1328,12 @@ async function deleteRepoPackage(index) {
     const snapshot = await getBranchSnapshot(token, owner, repo, branch);
     if (!snapshot) throw new Error('الفرع غير موجود');
 
-    let packagesText = '';
-    try {
-      const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/Packages?${Date.now()}`);
-      if (res.ok) packagesText = await res.text();
-    } catch (e) {}
+    const packagesRaw = await fetchRepoFileText(token, owner, repo, branch, 'Packages', snapshot);
+    // حماية: إذا كان Packages موجوداً في المستودع لكن تعذّرت قراءته → إيقاف الحذف حتى لا تُفقد الأدوات الأخرى
+    if (packagesRaw === null && snapshot.fileMap && snapshot.fileMap['Packages']) {
+      throw new Error('تعذر قراءة ملف Packages الحالي — تم إيقاف الحذف لحماية الأدوات الأخرى');
+    }
+    const packagesText = packagesRaw || '';
 
     const entries = parsePackagesFile(packagesText);
     const filtered = entries.filter(e => findField(e, 'Package') !== pkg.package);
@@ -1372,15 +1422,16 @@ async function uploadAll() {
     if (snapshot) logLine(`  ✓ الفرع '${branch}' — ${Object.keys(snapshot.fileMap).length} ملف`, 'ok');
     else logLine(`  ℹ الفرع '${branch}' غير موجود — سيتم إنشاء commit ابتدائي`, 'info');
 
+    // قراءة موثوقة لملف Packages الحالي عبر GitHub API (تعمل مع المستودعات الخاصة ولا تتأثر بكاش raw)
     let existingEntries = [];
-    try {
-      const rawRes = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/Packages?${Date.now()}`);
-      if (rawRes.ok) {
-        const text = await rawRes.text();
-        existingEntries = parsePackagesFile(text);
-        logLine(`  ✓ تم تحميل Packages (${existingEntries.length} عنصر)`, 'ok');
-      }
-    } catch (e) {}
+    const packagesRaw = await fetchRepoFileText(token, owner, repo, branch, 'Packages', snapshot);
+    if (packagesRaw !== null) {
+      existingEntries = parsePackagesFile(packagesRaw);
+      logLine(`  ✓ تم تحميل Packages (${existingEntries.length} عنصر)`, 'ok');
+    } else if (snapshot && snapshot.fileMap && snapshot.fileMap['Packages']) {
+      // حماية: الملف موجود لكن تعذّرت قراءته → إيقاف الرفع حتى لا تُحذف الأدوات القديمة
+      throw new Error('تعذر قراءة ملف Packages الحالي — تم إيقاف الرفع لحماية الأدوات القديمة');
+    }
 
     logLine(`> تجهيز الملفات...`, 'info');
     const files = [];
