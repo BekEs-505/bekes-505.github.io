@@ -327,7 +327,7 @@ const $ = id => document.getElementById(id);
 /* ═══════════════════════════════════════════════════════════
    FIXED CONFIG
    ═══════════════════════════════════════════════════════════ */
-const FIXED_HEADER_URL = 'https://raw.githubusercontent.com/BekEs-505/bekes-505.github.io/refs/heads/main/header.png';
+const FIXED_HEADER_URL = 'https://raw.githubusercontent.com/BekEs-505/bekes-505.github.io/main/header.png';
 const FIXED_TINT_COLOR = '#5AC8FA';
 const SOURCE_ICON      = 'https://i.imgur.com/2wbjIOh.png';
 const FORCED_SECTION   = 'Tweaks';
@@ -649,13 +649,15 @@ function buildDepictionJson(pkg, baseUrl, cfg) {
     { class: 'DepictionSpacerView', spacing: 24 }
   ];
   const dep = {
-    minVersion: '0.1', class: 'DepictionTabView', tintColor: cfg.tintColor,
+    minVersion: '0.1',
+    class: 'DepictionTabView',
+    tintColor: cfg.tintColor,
+    ...(cfg.headerUrl ? { headerImage: cfg.headerUrl } : {}),
     tabs: [
       { tabname: 'التفاصيل', class: 'DepictionStackView', views: detailsViews },
       { tabname: 'التواصل', class: 'DepictionStackView', views: socialViews }
     ]
   };
-  if (cfg.headerUrl) dep.headerImage = cfg.headerUrl;
   return dep;
 }
 
@@ -773,7 +775,6 @@ async function getBranchSnapshot(token, owner, repo, branch) {
  * يرجع النص، أو null إذا كان الملف غير موجود أو تعذّرت قراءته.
  */
 async function fetchRepoFileText(token, owner, repo, branch, path, snapshot) {
-  // 1) Blob API من snapshot
   if (snapshot && snapshot.fileMap && snapshot.fileMap[path]) {
     try {
       const blob = await gh(token, 'GET', `/repos/${owner}/${repo}/git/blobs/${snapshot.fileMap[path]}`);
@@ -787,14 +788,12 @@ async function fetchRepoFileText(token, owner, repo, branch, path, snapshot) {
       logLine(`  ⚠ تعذر قراءة ${path} عبر GitHub API: ${e.message}`, 'info');
     }
   }
-  // 2) Contents API
   try {
     const j = await gh(token, 'GET', `/repos/${owner}/${repo}/contents/${encodeURI(path)}?ref=${encodeURIComponent(branch)}`);
     if (j && typeof j.content === 'string' && j.content) {
       return new TextDecoder().decode(base64ToUint8(j.content));
     }
   } catch (e) {}
-  // 3) raw fallback
   try {
     const res = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${path}?${Date.now()}`);
     if (res.ok) return await res.text();
@@ -854,7 +853,6 @@ function getCfg() {
   };
 }
 function getBaseUrl(owner, repo) {
-  // إصلاح رابط GitHub Pages لمستودعات username.github.io
   const r = repo.toLowerCase();
   const o = owner.toLowerCase();
   if (r === o + '.github.io') {
@@ -1134,7 +1132,6 @@ async function toggleEditRepoPackage(index) {
 
   if (!pkg._loaded) {
     const { token, owner, repo, branch } = getCfg();
-    // قراءة موثوقة عبر GitHub API (تعمل مع المستودعات الخاصة) بدلاً من raw فقط
     const descText = await fetchRepoFileText(token, owner, repo, branch, `assets/descriptions/${pkg.package}.json`, null);
     if (descText) {
       try {
@@ -1329,7 +1326,6 @@ async function deleteRepoPackage(index) {
     if (!snapshot) throw new Error('الفرع غير موجود');
 
     const packagesRaw = await fetchRepoFileText(token, owner, repo, branch, 'Packages', snapshot);
-    // حماية: إذا كان Packages موجوداً في المستودع لكن تعذّرت قراءته → إيقاف الحذف حتى لا تُفقد الأدوات الأخرى
     if (packagesRaw === null && snapshot.fileMap && snapshot.fileMap['Packages']) {
       throw new Error('تعذر قراءة ملف Packages الحالي — تم إيقاف الحذف لحماية الأدوات الأخرى');
     }
@@ -1338,7 +1334,6 @@ async function deleteRepoPackage(index) {
     const entries = parsePackagesFile(packagesText);
     const filtered = entries.filter(e => findField(e, 'Package') !== pkg.package);
 
-    // عند إعادة بناء Packages، نُبقي باقي الحزم مع فرض Section: Tweaks وحذف حقل Icon
     const filteredWithSection = filtered.map(fs => forceSectionTweaks(fs.filter(([k]) => k !== 'Icon')));
     const newPackagesText = filteredWithSection
       .map(fs => fs.map(([k, v]) => `${k}: ${v}`).join('\n'))
@@ -1422,14 +1417,12 @@ async function uploadAll() {
     if (snapshot) logLine(`  ✓ الفرع '${branch}' — ${Object.keys(snapshot.fileMap).length} ملف`, 'ok');
     else logLine(`  ℹ الفرع '${branch}' غير موجود — سيتم إنشاء commit ابتدائي`, 'info');
 
-    // قراءة موثوقة لملف Packages الحالي عبر GitHub API (تعمل مع المستودعات الخاصة ولا تتأثر بكاش raw)
     let existingEntries = [];
     const packagesRaw = await fetchRepoFileText(token, owner, repo, branch, 'Packages', snapshot);
     if (packagesRaw !== null) {
       existingEntries = parsePackagesFile(packagesRaw);
       logLine(`  ✓ تم تحميل Packages (${existingEntries.length} عنصر)`, 'ok');
     } else if (snapshot && snapshot.fileMap && snapshot.fileMap['Packages']) {
-      // حماية: الملف موجود لكن تعذّرت قراءته → إيقاف الرفع حتى لا تُحذف الأدوات القديمة
       throw new Error('تعذر قراءة ملف Packages الحالي — تم إيقاف الرفع لحماية الأدوات القديمة');
     }
 
