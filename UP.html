@@ -492,9 +492,6 @@ function setField(fields, key, value) {
 
 /**
  * فرض Section: Tweaks على مصفوفة حقول.
- * - إذا وُجد حقل Section → يُغيَّر إلى Tweaks
- * - إذا لم يوجد → يُضاف بعد Version (أو في النهاية)
- * يرجع مصفوفة جديدة بدون تعديل الأصلية.
  */
 function forceSectionTweaks(fields) {
   const out = fields.map(f => [...f]);
@@ -519,15 +516,17 @@ function forceSectionTweaks(fields) {
 }
 
 /**
- * إزالة أي حقل Icon من مصفوفة الحقول (يمنع ظهور سطر Icon: في ملف Packages).
+ * إزالة أي حقل اسمه بالضبط "Icon" من مصفوفة الحقول.
+ * لا يمسّ أي حقل آخر (SileoDepiction, Depiction, Icon-URI, إلخ).
+ * الهدف الوحيد: منع ظهور سطر Icon: في ملف Packages.
  */
 function stripIconField(fields) {
   return fields.filter(([k]) => k !== 'Icon');
 }
 
 /**
- * بناء stanza حزمة جديدة — يفرض Section: Tweaks ويضيف Depiction و SileoDepiction دائماً.
- * ملاحظة: لا يُضاف أي سطر Icon هنا (تمت إزالته).
+ * بناء stanza حزمة جديدة.
+ * ملاحظة: لم يُعد يُضاف سطر Icon: هنا (بناءً على طلبك).
  */
 function buildPackageStanza(pkg, baseUrl) {
   const skipKeys = new Set([
@@ -549,8 +548,10 @@ function buildPackageStanza(pkg, baseUrl) {
 }
 
 /**
- * دمج الحزم الجديدة مع القائمة الموجودة — يفرض Section: Tweaks ويضمن وجود Depiction و SileoDepiction دائماً.
- * ويُزيل أي حقل Icon من الحزم الجديدة والموجودة.
+ * دمج الحزم الجديدة مع القائمة الموجودة.
+ * - الحزم الجديدة: بدون سطر Icon:
+ * - الحزم الموجودة: يُزال منها سطر Icon: فقط
+ * - SileoDepiction و Depiction تُضاف/تُحدَّث لكل الحزم
  */
 function buildPackagesText(existing, newPkgs, baseUrl) {
   const map = new Map();
@@ -572,8 +573,7 @@ function buildPackagesText(existing, newPkgs, baseUrl) {
     if (entry.source === 'new') {
       parts.push(buildPackageStanza(entry.pkg, baseUrl));
     } else {
-      // فرض Section: Tweaks على الحزم الموجودة + ضمان وجود Depiction و SileoDepiction دائماً
-      // إزالة أي سطر Icon: من الحزم الموجودة
+      // الحزم الموجودة: إزالة Icon: فقط + فرض Section + إضافة/تحديث Depiction و SileoDepiction
       const fs = stripIconField(forceSectionTweaks(entry.fields));
       setField(fs, 'SileoDepiction', `${baseUrl}/depictions/${name}/depiction.json`);
       setField(fs, 'Depiction', `${baseUrl}/depictions/${name}/index.html`);
@@ -819,7 +819,6 @@ function getCfg() {
   };
 }
 function getBaseUrl(owner, repo) {
-  // إصلاح رابط GitHub Pages لمستودعات username.github.io
   const r = repo.toLowerCase();
   const o = owner.toLowerCase();
   if (r === o + '.github.io') {
@@ -1296,7 +1295,7 @@ async function deleteRepoPackage(index) {
     const entries = parsePackagesFile(packagesText);
     const filtered = entries.filter(e => findField(e, 'Package') !== pkg.package);
 
-    // عند إعادة بناء Packages، نُبقي باقي الحزم مع فرض Section: Tweaks وإزالة أي حقل Icon
+    // إعادة بناء Packages للحزم المتبقية: إزالة Icon: فقط + فرض Section
     const filteredWithSection = filtered.map(fs => stripIconField(forceSectionTweaks(fs)));
     const newPackagesText = filteredWithSection
       .map(fs => fs.map(([k, v]) => `${k}: ${v}`).join('\n'))
