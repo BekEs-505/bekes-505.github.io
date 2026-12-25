@@ -1,0 +1,218 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#5AC8FA",
+  "tabs": [
+    {
+      "tabname": "التفاصيل",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "*📷 لا توجد لقطات شاشة*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Albrhi (rootless)",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v1.135.0  •  2.7 MB  •  Tweaks",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📋  المعلومات",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📦  الحزمة",
+          "text": "com.albrhi"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🔢  الإصدار",
+          "text": "1.135.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "💾  الحجم",
+          "text": "2.7 MB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🏗️  المعمارية",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "🗂️  القسم",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "👨‍💻  المؤلف",
+          "text": "Ibrahim Ismail AL-Rahn"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "📱  التوافق",
+          "text": "iOS 14.0 – iOS 18.x"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📝  الوصف",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "One tweak for Instagram, YouTube, X and TikTok, switched per app from Settings.\n.\nEverything Albrhi makes for social apps, in a single package. Install this and you have\nthe Instagram tweak, the YouTube tweak, the X tweak and the TikTok tweak; there is\nnothing else to download and one thing to update.\n.\n▍CHOOSE FROM SETTINGS\nSettings › Albrhi lists every app Albrhi patches, with a switch each. Turn one off and\nAlbrhi does nothing inside that app — no uninstalling, and your settings are kept for\nwhen you turn it back on. Close and reopen the app for a change to take effect.\n.\n▍INSTAGRAM\nA download button in every post and reel, a Download Center with a real queue, a feed\nwithout ads or suggestions, watching stories without telling anyone, and confirmations\nbefore a mis-tap becomes a notification.\n.\n▍YOUTUBE\nDownloads with their own player and Download Centre tab, no ads, SponsorBlock, playback\nthat keeps going in the background, and a quality ceiling per connection.\n.\n▍X\nSave any video, photo or GIF to Photos — a download button on the video itself, at the\nbest quality X offers, plus a list of everything it has shown you. Plus no ads, no Promote button, no Grok, no Premium nags,\nless tracking, no view counts and a faster launch. Hold two fingers anywhere in X.\n.\n▍TIKTOK\nNo ads — including the launch splash ad — and a download button right in the feed,\nbeside like, comment and share, for the video actually on screen, at the best quality\nTikTok offers — and photo posts save as photos, every image in the post. A seek bar\nthat stays under the video instead of appearing only while you drag. Three separate\nprivacy switches: no story-seen mark, no read receipt sent for a message, no\nprofile-view report — turn off just the one you want. Plus the jailbreak hidden from\nevery check TikTok asks. Hold two fingers anywhere in TikTok for a real settings\nscreen — a switch and an explanation for each feature, what has been resolved for\ndownload, and live numbers behind every hook.\n.\n▍GROWING\nNew Albrhi tweaks arrive in this same package and appear in the same list, so there is\nnever a second thing to install.\n.\nArabic and English throughout.\n.\nDeveloped by Ibrahim Ismail AL-Rahn. Open source under the GNU GPL v3. Where a tweak\ncarries code from another open-source project, that project is credited in Settings,\nAlbrhi, About and in NOTICE.md; the Instagram tweak began from SCInsta by SoCuul and\nhas since grown far beyond it."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**❤️ Made with love by B6_7E | بيكاس**"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        }
+      ]
+    },
+    {
+      "tabname": "التواصل",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "🌐  تواصل معي",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "تابعني على منصات التواصل الاجتماعي",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "> **🚀 ابقَ على اطلاع!**\n>\n> تابعني للحصول على آخر التحديثات والدعم الفني"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "📱  المنصات",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "اضغط على أي منصة للتواصل",
+          "useBoldText": false
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "X (تويتر)",
+          "action": "https://twitter.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/x/1DA1F2",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "سناب شات",
+          "action": "https://snapchat.com/add/B6_7E",
+          "icon": "https://cdn.simpleicons.org/snapchat/FFCC00",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "تيليجرام",
+          "action": "https://t.me/B6_7E",
+          "icon": "https://cdn.simpleicons.org/telegram/26A5E4",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "إنستغرام",
+          "action": "https://instagram.com/B6_7E",
+          "icon": "https://cdn.simpleicons.org/instagram/E4405F",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "تيك توك",
+          "action": "https://tiktok.com/@B6_7E",
+          "icon": "https://cdn.simpleicons.org/tiktok/FE2C55",
+          "iconCornerRadius": 10,
+          "chevron": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 16
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**💬  تحتاج مساعدة؟ تواصل معي!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 24
+        }
+      ]
+    }
+  ],
+  "headerImage": "https://raw.githubusercontent.com/BekEs-505/bekes-505.github.io/refs/heads/main/header.png"
+}
