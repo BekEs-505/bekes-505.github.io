@@ -492,6 +492,9 @@ function setField(fields, key, value) {
 
 /**
  * فرض Section: Tweaks على مصفوفة حقول.
+ * - إذا وُجد حقل Section → يُغيَّر إلى Tweaks
+ * - إذا لم يوجد → يُضاف بعد Version (أو في النهاية)
+ * يرجع مصفوفة جديدة بدون تعديل الأصلية.
  */
 function forceSectionTweaks(fields) {
   const out = fields.map(f => [...f]);
@@ -517,7 +520,7 @@ function forceSectionTweaks(fields) {
 
 /**
  * بناء stanza حزمة جديدة — يفرض Section: Tweaks ويضيف Depiction و SileoDepiction دائماً.
- * (تم حذف سطر Icon هنا فقط بناءً على طلبك)
+ * (تم حذف سطر Icon من هنا فقط)
  */
 function buildPackageStanza(pkg, baseUrl) {
   const skipKeys = new Set([
@@ -540,6 +543,7 @@ function buildPackageStanza(pkg, baseUrl) {
 
 /**
  * دمج الحزم الجديدة مع القائمة الموجودة — يفرض Section: Tweaks ويضمن وجود Depiction و SileoDepiction دائماً.
+ * (تم حذف حقل Icon من الحزم الموجودة أيضاً)
  */
 function buildPackagesText(existing, newPkgs, baseUrl) {
   const map = new Map();
@@ -561,9 +565,8 @@ function buildPackagesText(existing, newPkgs, baseUrl) {
     if (entry.source === 'new') {
       parts.push(buildPackageStanza(entry.pkg, baseUrl));
     } else {
-      // فرض Section: Tweaks على الحزم الموجودة + ضمان وجود Depiction و SileoDepiction دائماً
-      // + حذف سطر Icon إن وُجد
-      const fs = forceSectionTweaks(entry.fields).filter(([k]) => k !== 'Icon');
+      // فرض Section: Tweaks على الحزم الموجودة + حذف حقل Icon + ضمان وجود Depiction و SileoDepiction
+      const fs = forceSectionTweaks(entry.fields.filter(([k]) => k !== 'Icon'));
       setField(fs, 'SileoDepiction', `${baseUrl}/depictions/${name}/depiction.json`);
       setField(fs, 'Depiction', `${baseUrl}/depictions/${name}/index.html`);
       parts.push(fs.map(([k, v]) => `${k}: ${v}`).join('\n'));
@@ -808,6 +811,7 @@ function getCfg() {
   };
 }
 function getBaseUrl(owner, repo) {
+  // إصلاح رابط GitHub Pages لمستودعات username.github.io
   const r = repo.toLowerCase();
   const o = owner.toLowerCase();
   if (r === o + '.github.io') {
@@ -1284,8 +1288,8 @@ async function deleteRepoPackage(index) {
     const entries = parsePackagesFile(packagesText);
     const filtered = entries.filter(e => findField(e, 'Package') !== pkg.package);
 
-    // عند إعادة بناء Packages، نُبقي باقي الحزم مع فرض Section: Tweaks وحذف Icon إن وُجد
-    const filteredWithSection = filtered.map(fs => forceSectionTweaks(fs).filter(([k]) => k !== 'Icon'));
+    // عند إعادة بناء Packages، نُبقي باقي الحزم مع فرض Section: Tweaks وحذف حقل Icon
+    const filteredWithSection = filtered.map(fs => forceSectionTweaks(fs.filter(([k]) => k !== 'Icon')));
     const newPackagesText = filteredWithSection
       .map(fs => fs.map(([k, v]) => `${k}: ${v}`).join('\n'))
       .join('\n\n') + (filteredWithSection.length ? '\n' : '');
