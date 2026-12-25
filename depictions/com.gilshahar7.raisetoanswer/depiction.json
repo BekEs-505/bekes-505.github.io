@@ -2,15 +2,18 @@
   "minVersion": "0.1",
   "class": "DepictionTabView",
   "tintColor": "#5AC8FA",
+<<<<<<< HEAD
   "headerImage": "https://up6.cc/2026/12/179822901581641.png",
+=======
+>>>>>>> 22984bb (Init)
   "tabs": [
     {
-      "tabname": "التفاصيل",
+      "tabname": "Details",
       "class": "DepictionStackView",
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "*📷 لا توجد لقطات شاشة*"
+          "markdown": "*📷 No screenshots available*"
         },
         {
           "class": "DepictionSpacerView",
@@ -35,42 +38,42 @@
         },
         {
           "class": "DepictionHeaderView",
-          "title": "📋  المعلومات",
+          "title": "📋  Information",
           "useBoldText": true
         },
         {
           "class": "DepictionTableTextView",
-          "title": "📦  الحزمة",
+          "title": "📦  Package",
           "text": "com.gilshahar7.raisetoanswer"
         },
         {
           "class": "DepictionTableTextView",
-          "title": "🔢  الإصدار",
+          "title": "🔢  Version",
           "text": "1.0.0"
         },
         {
           "class": "DepictionTableTextView",
-          "title": "💾  الحجم",
+          "title": "💾  Size",
           "text": "50 KB"
         },
         {
           "class": "DepictionTableTextView",
-          "title": "🏗️  المعمارية",
+          "title": "🏗️  Architecture",
           "text": "iphoneos-arm64"
         },
         {
           "class": "DepictionTableTextView",
-          "title": "🗂️  القسم",
+          "title": "🗂️  Section",
           "text": "Tweaks"
         },
         {
           "class": "DepictionTableTextView",
-          "title": "👨‍💻  المؤلف",
+          "title": "👨‍💻  Author",
           "text": "gilshahar7"
         },
         {
           "class": "DepictionTableTextView",
-          "title": "📱  التوافق",
+          "title": "📱  Compatibility",
           "text": "iOS 14.0 – iOS 18.x"
         },
         {
@@ -78,7 +81,7 @@
         },
         {
           "class": "DepictionHeaderView",
-          "title": "📝  الوصف",
+          "title": "📝  Description",
           "useBoldText": true
         },
         {
@@ -103,7 +106,7 @@
       ]
     },
     {
-      "tabname": "التواصل",
+      "tabname": "Social Media",
       "class": "DepictionStackView",
       "views": [
         {
@@ -112,12 +115,12 @@
         },
         {
           "class": "DepictionHeaderView",
-          "title": "🌐  تواصل معي",
+          "title": "🌐  Connect With Me",
           "useBoldText": true
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "تابعني على منصات التواصل الاجتماعي",
+          "title": "تواصل معي على منصاتي — Follow me on social media",
           "useBoldText": false
         },
         {
@@ -126,7 +129,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "> **🚀 ابقَ على اطلاع!**\n>\n> تابعني للحصول على آخر التحديثات والدعم الفني"
+          "markdown": "> **🚀 Stay Updated!**\n>\n> تابعني للحصول على آخر التحديثات والدعم الفني\n>\n> *Follow me for the latest updates & support*"
         },
         {
           "class": "DepictionSpacerView",
@@ -141,12 +144,12 @@
         },
         {
           "class": "DepictionHeaderView",
-          "title": "📱  المنصات",
+          "title": "📱  Social Platforms",
           "useBoldText": true
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "اضغط على أي منصة للتواصل",
+          "title": "اضغط على أي منصة للتواصل — Tap any platform to connect",
           "useBoldText": false
         },
         {
@@ -155,7 +158,7 @@
         },
         {
           "class": "DepictionTableButtonView",
-          "title": "X (تويتر)",
+          "title": "X (Twitter)",
           "action": "https://twitter.com/B6_7E",
           "icon": "https://cdn.simpleicons.org/x/1DA1F2",
           "iconCornerRadius": 10,
@@ -163,7 +166,7 @@
         },
         {
           "class": "DepictionTableButtonView",
-          "title": "سناب شات",
+          "title": "Snapchat",
           "action": "https://snapchat.com/add/B6_7E",
           "icon": "https://cdn.simpleicons.org/snapchat/FFCC00",
           "iconCornerRadius": 10,
@@ -171,7 +174,7 @@
         },
         {
           "class": "DepictionTableButtonView",
-          "title": "تيليجرام",
+          "title": "Telegram",
           "action": "https://t.me/B6_7E",
           "icon": "https://cdn.simpleicons.org/telegram/26A5E4",
           "iconCornerRadius": 10,
@@ -179,7 +182,7 @@
         },
         {
           "class": "DepictionTableButtonView",
-          "title": "إنستغرام",
+          "title": "Instagram",
           "action": "https://instagram.com/B6_7E",
           "icon": "https://cdn.simpleicons.org/instagram/E4405F",
           "iconCornerRadius": 10,
@@ -187,7 +190,7 @@
         },
         {
           "class": "DepictionTableButtonView",
-          "title": "تيك توك",
+          "title": "TikTok",
           "action": "https://tiktok.com/@B6_7E",
           "icon": "https://cdn.simpleicons.org/tiktok/FE2C55",
           "iconCornerRadius": 10,
@@ -206,7 +209,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**💬  تحتاج مساعدة؟ تواصل معي!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"
+          "markdown": "**💬  Need help? Reach out on any platform above!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"
         },
         {
           "class": "DepictionSpacerView",
@@ -214,5 +217,6 @@
         }
       ]
     }
-  ]
+  ],
+  "headerImage": "https://raw.githubusercontent.com/BekEs-505/bekes-505.github.io/refs/heads/main/header.png"
 }

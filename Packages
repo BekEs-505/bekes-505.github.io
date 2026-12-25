@@ -13,8 +13,8 @@ SHA512: 4f2cdd9a22d6ad6715d5548bcafe7e4789be73abb63cdc271b06f5e2b0b32efe43c08a99
 Description: The best Tweak For Telegram iOS
 Name: Lead
 Author: w3ltyyy
-SileoDepiction: https://BekEs-505.github.io/depictions/com.w3ltyyy.lead/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.w3ltyyy.lead/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.w3ltyyy.lead/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.w3ltyyy.lead/index.html
 
 Package: com.na9.tiktok
 Architecture: iphoneos-arm64
@@ -32,8 +32,9 @@ SHA512: c065be149c48db8249fdeb600fc016a48bd4edf8247e3b2872676c65c0d7dbc0f5a069ca
 Description: An advanced tweak for TikTok by N+Store. Nasser iPA Sideload Store https://na9.me. Tweak preferences can be found in the TikTok settings
 Name: NA9 For TikTok
 Author: Nasser | NoTimeToChill
-SileoDepiction: https://BekEs-505.github.io/depictions/com.na9.tiktok/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.na9.tiktok/index.html
+Icon: https://raw.githubusercontent.com/nowesr1/NA9TikTok/refs/heads/main/Resources/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.na9.tiktok/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.na9.tiktok/index.html
 
 Package: com.0xkuj.3dappversionspoofer
 Architecture: iphoneos-arm64
@@ -51,8 +52,8 @@ SHA512: b1201723fd6d788b7f7aed5c9014bc01a8a5e7e197ac4daaa50610ecb70654a874c41c9f
 Description: A tweak to add app spoofing capabilities right from your 3D menu and prefs
 Name: 3DAppVersionSpoofer
 Author: 0xkuj
-SileoDepiction: https://BekEs-505.github.io/depictions/com.0xkuj.3dappversionspoofer/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.0xkuj.3dappversionspoofer/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.0xkuj.3dappversionspoofer/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.0xkuj.3dappversionspoofer/index.html
 
 Package: com.0xkuj.backgrounderaction15autostate
 Architecture: iphoneos-arm64
@@ -70,8 +71,8 @@ SHA512: c56ed590bc2d3a1136a804ac3bc529fe31ba0ef5def3143193e711303d9c15b83cadf250
 Description: Save Action state for BackgrounderAction15 CC Toggle
 Name: BackgrounderAction15AutoState
 Author: 0xkuj
-SileoDepiction: https://BekEs-505.github.io/depictions/com.0xkuj.backgrounderaction15autostate/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.0xkuj.backgrounderaction15autostate/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.0xkuj.backgrounderaction15autostate/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.0xkuj.backgrounderaction15autostate/index.html
 
 Package: com.0xkuj.nopastealerts16
 Architecture: iphoneos-arm64
@@ -89,8 +90,8 @@ SHA512: 1f1663f8154dda27c0ee909859affd4bf57346e9e122b2282a2089d308eb66808e293f7e
 Description: Remove the annoying paste confirmation added on iOS 16
 Name: NoPasteAlerts16
 Author: 0xkuj
-SileoDepiction: https://BekEs-505.github.io/depictions/com.0xkuj.nopastealerts16/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.0xkuj.nopastealerts16/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.0xkuj.nopastealerts16/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.0xkuj.nopastealerts16/index.html
 
 Package: com.ahmad.asjtiktok
 Architecture: iphoneos-arm64
@@ -108,9 +109,10 @@ SHA512: 25138b1972ecd0081b60bf5eb0ed37eca1f92b308ae879874140f1c93bab2c97e478ed1a
 Description: Privacy, download and playback options for TikTok
 Tag: role::enduser
 Name: ASJTok
+Icon: https://ahmadrashed.com/icons/apps/asjtiktok.png
 Author: Ahmad Rashed <support@ahmadrashed.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.ahmad.asjtiktok/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.ahmad.asjtiktok/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.ahmad.asjtiktok/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.ahmad.asjtiktok/index.html
 
 Package: com.ahmad.asjtube
 Architecture: iphoneos-arm64
@@ -128,9 +130,10 @@ SHA512: 8b6032eec55480a5888e0ccd5e65005758083ae4249cdf904ac735ab9eed6470f73d91ce
 Description: Ad-free playback, background audio and downloads for YouTube
 Tag: role::enduser
 Name: ASJTube
+Icon: https://ahmadrashed.com/icons/apps/asjtube.png
 Author: Ahmad Rashed <support@ahmadrashed.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.ahmad.asjtube/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.ahmad.asjtube/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.ahmad.asjtube/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.ahmad.asjtube/index.html
 
 Package: com.ahmad.asjwa
 Architecture: iphoneos-arm64
@@ -148,9 +151,10 @@ SHA512: 9990a3378fa7531b74b7670c87ef937e9e72e30cf2c2c98a5f7b85163c5ab8a0b12a3a40
 Description: Privacy, statuses, backup and chat options for WhatsApp
 Tag: role::enduser
 Name: ASJWhats
+Icon: https://ahmadrashed.com/icons/apps/asjwhats.png
 Author: Ahmad Rashed <support@ahmadrashed.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.ahmad.asjwa/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.ahmad.asjwa/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.ahmad.asjwa/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.ahmad.asjwa/index.html
 
 Package: com.albrhi.tiktok
 Architecture: iphoneos-arm64
@@ -211,8 +215,9 @@ Description: No ads, downloads, privacy, and TikTok's own checks answered the wa
 Tag: role::enduser
 Name: Albrhi for TikTok (rootless)
 Author: Ibrahim Ismail AL-Rahn
-SileoDepiction: https://BekEs-505.github.io/depictions/com.albrhi.tiktok/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.albrhi.tiktok/index.html
+Icon: https://ibrahim2100.github.io/albrhi-repo/CydiaIcon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.albrhi.tiktok/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.albrhi.tiktok/index.html
 
 Package: com.albrhi.tweak
 Architecture: iphoneos-arm64
@@ -284,8 +289,9 @@ Description: Download anything, hide the noise, browse invisibly — in Arabic o
 Tag: role::enduser
 Name: Albrhi for Instagram (rootless)
 Author: Ibrahim Ismail AL-Rahn
-SileoDepiction: https://BekEs-505.github.io/depictions/com.albrhi.tweak/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.albrhi.tweak/index.html
+Icon: https://ibrahim2100.github.io/albrhi-repo/CydiaIcon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.albrhi.tweak/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.albrhi.tweak/index.html
 
 Package: com.albrhi.twitter
 Architecture: iphoneos-arm64
@@ -358,8 +364,9 @@ Description: Save any video, photo or GIF — no ads, no Grok, less tracking. Ar
 Tag: role::enduser
 Name: Albrhi for Twitter (rootless)
 Author: Ibrahim Ismail AL-Rahn
-SileoDepiction: https://BekEs-505.github.io/depictions/com.albrhi.twitter/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.albrhi.twitter/index.html
+Icon: https://ibrahim2100.github.io/albrhi-repo/CydiaIcon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.albrhi.twitter/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.albrhi.twitter/index.html
 
 Package: com.albrhi.whatsapp
 Architecture: iphoneos-arm64
@@ -395,8 +402,9 @@ Description: Privacy for WhatsApp, in your hands.
 Tag: role::enduser
 Name: Albrhi for WhatsApp (rootless)
 Author: Ibrahim Ismail AL-Rahn
-SileoDepiction: https://BekEs-505.github.io/depictions/com.albrhi.whatsapp/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.albrhi.whatsapp/index.html
+Icon: https://ibrahim2100.github.io/albrhi-repo/whatsapp/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.albrhi.whatsapp/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.albrhi.whatsapp/index.html
 
 Package: com.albrhi.youtube
 Architecture: iphoneos-arm64
@@ -457,12 +465,26 @@ Description: Download videos, no ads, skip the sponsored parts, background playb
 Tag: role::enduser
 Name: Albrhi for YouTube (rootless)
 Author: Ibrahim Ismail AL-Rahn
-SileoDepiction: https://BekEs-505.github.io/depictions/com.albrhi.youtube/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.albrhi.youtube/index.html
+Icon: https://ibrahim2100.github.io/albrhi-repo/CydiaIcon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.albrhi.youtube/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.albrhi.youtube/index.html
 
 Package: com.albrhi
-Name: Albrhi (rootless)
+Architecture: iphoneos-arm64
 Version: 1.135.0
+Section: Tweaks
+Maintainer: Ibrahim Ismail AL-Rahn <ibrahimalrahan01@gmail.com>
+Installed-Size: 1832
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.albrhi.roothide, com.albrhi.tweak, com.albrhi.tweak.roothide, com.albrhi.youtube, com.albrhi.youtube.roothide, com.albrhi.twitter, com.albrhi.twitter.roothide, com.albrhi.tiktok, com.albrhi.tiktok.roothide, com.albrhi.ytmusic, com.albrhi.ytmusic.roothide, com.albrhi.panel, com.albrhi.panel.roothide, com.dvntm.ytmultimate
+Replaces: com.albrhi.tweak, com.albrhi.tweak.roothide, com.albrhi.youtube, com.albrhi.youtube.roothide, com.albrhi.twitter, com.albrhi.twitter.roothide, com.albrhi.tiktok, com.albrhi.tiktok.roothide, com.albrhi.ytmusic, com.albrhi.ytmusic.roothide, com.albrhi.panel, com.albrhi.panel.roothide
+Filename: ./debs/com.albrhi_1.135.0_iphoneos-arm64.deb
+Size: 2832576
+MD5sum: 40df8c8cdb2691b552f2ca40071a058c
+SHA1: c8a010c93460c742ef73621366554a0fc0df8157
+SHA256: 85cb1774e2375808abef306c1879a714499a4f34294c00e409a2f511f63c9bfd
+SHA512: aab9c01e5e2807778c3975a75799f5d0961c632a1e0cf0c13c5ca6756a49a5b726173a2bc397cea0c8c94e0bb0c7111e00e896b7dee5a6a9517ea9f4db91999e
+Homepage: https://github.com/ibrahim2100/albrhi-repo
 Description: One tweak for Instagram, YouTube, X and TikTok, switched per app from Settings.
  .
  Everything Albrhi makes for social apps, in a single package. Install this and you have
@@ -509,23 +531,12 @@ Description: One tweak for Instagram, YouTube, X and TikTok, switched per app fr
  carries code from another open-source project, that project is credited in Settings,
  Albrhi, About and in NOTICE.md; the Instagram tweak began from SCInsta by SoCuul and
  has since grown far beyond it.
-Homepage: https://github.com/ibrahim2100/albrhi-repo
-Maintainer: Ibrahim Ismail AL-Rahn <ibrahimalrahan01@gmail.com>
-Author: Ibrahim Ismail AL-Rahn
-Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.albrhi.roothide, com.albrhi.tweak, com.albrhi.tweak.roothide, com.albrhi.youtube, com.albrhi.youtube.roothide, com.albrhi.twitter, com.albrhi.twitter.roothide, com.albrhi.tiktok, com.albrhi.tiktok.roothide, com.albrhi.ytmusic, com.albrhi.ytmusic.roothide, com.albrhi.panel, com.albrhi.panel.roothide, com.dvntm.ytmultimate
-Replaces: com.albrhi.tweak, com.albrhi.tweak.roothide, com.albrhi.youtube, com.albrhi.youtube.roothide, com.albrhi.twitter, com.albrhi.twitter.roothide, com.albrhi.tiktok, com.albrhi.tiktok.roothide, com.albrhi.ytmusic, com.albrhi.ytmusic.roothide, com.albrhi.panel, com.albrhi.panel.roothide
 Tag: role::enduser
-Architecture: iphoneos-arm64
-Installed-Size: 1832
-Filename: ./debs/com.albrhi_1.135.0_iphoneos-arm64.deb
-Size: 2832576
-MD5sum: 40df8c8cdb2691b552f2ca40071a058c
-SHA1: c8a010c93460c742ef73621366554a0fc0df8157
-SHA256: 85cb1774e2375808abef306c1879a714499a4f34294c00e409a2f511f63c9bfd
-SileoDepiction: https://BekEs-505.github.io/depictions/com.albrhi/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.albrhi/index.html
+Name: Albrhi (rootless)
+Author: Ibrahim Ismail AL-Rahn
+Icon: https://ibrahim2100.github.io/albrhi-repo/CydiaIcon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.albrhi/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.albrhi/index.html
 
 Package: com.alilatif.beegram
 Architecture: iphoneos-arm64
@@ -542,8 +553,9 @@ SHA512: d82b956d970dc196ce5c046c32193bdb66cc06a2ee9f5c9af91eb28793b89e700016d5c9
 Description: The ultimate Instagram tweak with deleted messages recovery and more.
 Name: Beegram For Instagram
 Author: Ali Latif
-SileoDepiction: https://BekEs-505.github.io/depictions/com.alilatif.beegram/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.alilatif.beegram/index.html
+Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/Beegram.png?raw=true
+SileoDepiction: https://bekes-505.github.io/depictions/com.alilatif.beegram/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.alilatif.beegram/index.html
 
 Package: com.alilatif.wgold
 Architecture: iphoneos-arm64
@@ -557,7 +569,7 @@ MD5sum: aafa4a34c97a7308cd74ed9f004b73b6
 SHA1: 6eb9ae58bfff291f9138787356ab8cef081f5420
 SHA256: b7f18bf82a3a36e71cf9edd562355332736fb43c4e5aad22f4b27ebe4d1afa4c
 SHA512: a1390c944516a14163570e01a96b95d7464bdc8612cd530b728727820e8cbd7c9ae6bdd3101a8d4954719a6f770192486c46c93eb80024dde201cbb5936cff50
-Description: WhatsApp Customisation
+Description: WhatsApp Customisation 
  * Incognito when viewing statuses
  * Local viewing of statuses
  * Ghosting messages
@@ -573,8 +585,9 @@ Description: WhatsApp Customisation
  * Multiple accounts
 Name: WGold For WhatsApp
 Author: WGold Team
-SileoDepiction: https://BekEs-505.github.io/depictions/com.alilatif.wgold/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.alilatif.wgold/index.html
+Icon: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCfg5vNe4hsKpTZHQqCIWrwF_xZfYT5-qUgF5jOmOXOA&s=10
+SileoDepiction: https://bekes-505.github.io/depictions/com.alilatif.wgold/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.alilatif.wgold/index.html
 
 Package: com.alilatif.youpro
 Architecture: iphoneos-arm64
@@ -591,8 +604,9 @@ SHA512: 90dc18b247eb97a6940721fd6ce19e80bcdc363ab0b7353031401ad4aa210e2fab129be9
 Description: YouTube Premium and more .
 Name: You Pro
 Author: Ali Latif
-SileoDepiction: https://BekEs-505.github.io/depictions/com.alilatif.youpro/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.alilatif.youpro/index.html
+Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/YouPro@1000x.png?raw=true
+SileoDepiction: https://bekes-505.github.io/depictions/com.alilatif.youpro/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.alilatif.youpro/index.html
 
 Package: com.b4db1r3.floatingdockextended
 Architecture: iphoneos-arm64
@@ -613,8 +627,8 @@ SHA512: 8cb5ea00bd80d76663bbc3b6f7f27c42a915a7702198f7b4b8d5bf6b320935a6b6d773db
 Description: Configurable native floating dock for iOS 15 through 18.
 Name: FloatingDockExtended
 Author: b4db1r3
-SileoDepiction: https://BekEs-505.github.io/depictions/com.b4db1r3.floatingdockextended/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.b4db1r3.floatingdockextended/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.b4db1r3.floatingdockextended/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.b4db1r3.floatingdockextended/index.html
 
 Package: com.bekes-505.github.io.6rbpatchrootless
 Architecture: iphoneos-arm64
@@ -630,10 +644,10 @@ SHA1: bdedf1422eff97f8b268b76c3b9a62190a6f6e53
 SHA256: 33a5d7e9f64a26c3a4d5c80f0b8ad26f8e47664020758742bebc7b4f94f0ad65
 SHA512: dc2b9a0ca36a51f89d07d18126f6e0be13daf85c160ca75d98925f3d969d7a56d5c19ecc9917fe4a8a0bf5c9c5fe92b9b013073ccb80e64a6721ac269d8c8c14
 Description: اداة وظيفتها : حذف الاعلانات من تطبيق طرب
-Name: Patch 6rb Rootless
+Name:  Patch 6rb Rootless
 Author: BekEs - بيكاس
-SileoDepiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.6rbpatchrootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.6rbpatchrootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.6rbpatchrootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.6rbpatchrootless/index.html
 
 Package: com.bekes-505.github.io.disablepastetipsrotles
 Architecture: iphoneos-arm64
@@ -651,8 +665,8 @@ SHA512: 9510162d9a9e4381d082052dea80ce3b33b1ef0b3058f9e8ac06ed4bbffaa96e8ab65f3c
 Description: اداة وظيفتها : الغاء خاصية إشعار لافتات النسخ للنصوص تعمل بدون اعدادات
 Name: DisablePasteTips Rootless
 Author: BekEs - بيكاس
-SileoDepiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.disablepastetipsrotles/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.disablepastetipsrotles/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.disablepastetipsrotles/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.disablepastetipsrotles/index.html
 
 Package: com.bekes-505.github.io.icleanerrootless
 Architecture: iphoneos-arm64
@@ -671,8 +685,8 @@ SHA512: 4cae624c73427172ca469e1f4fdab2286d6fdf738f18d68d3acfedd56e32104b26342841
 Description: اداة وظيفتها :  بعمل تنظيف للجهاز وحذف الملفات الكاش والملفات التالفة الاداة تحتوي على العديد من الخيارات ايقاف التحديث التلقائي ايقاف عمل بعض الادوات والعديد من الخيارات
 Name: iCleaner Pro Rootless
 Author: BekEs - بيكاس
-SileoDepiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.icleanerrootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.icleanerrootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.icleanerrootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.icleanerrootless/index.html
 
 Package: com.bekes-505.github.io.isnake
 Architecture: iphoneos-arm64
@@ -690,8 +704,8 @@ SHA512: 973148e14bcfa9f4d825dc124e410bb690635b6ac1e2f413e9d978a88a9a0a708e20cfe6
 Description: اداة وظيفتها : لعبة الثعبان في الشاشہ الرئسية اضغط مررتين على الشاشه وتشتغل معك
 author: BekEs - بيكاس
 name: iSnake
-SileoDepiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.isnake/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.isnake/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.isnake/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.isnake/index.html
 
 Package: com.bekes-505.github.io.jodelrootless
 Architecture: iphoneos-arm64
@@ -709,8 +723,8 @@ SHA512: ec9b7fc62885aa23d598a3057345fc86791f3bcee46eb3030e302039851c69bf9b41f840
 Description: اداة وظيفتها : يودل بلس و نسخ ولصق و رفع وتحميل الصور و تغيير الموقع و التخفي عند تصوير الشاشة
 Name: Jodel EMPROVED Rootless
 Author: BekEs - بيكاس
-SileoDepiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.jodelrootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.jodelrootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.jodelrootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.jodelrootless/index.html
 
 Package: com.bekes-505.github.io.pmprootless
 Architecture: iphoneos-arm64
@@ -731,8 +745,8 @@ Description: اداة وظيفتها : اخفاء جميع الصور في جم�
 Tag: purpose::extension, compatible_min::ios15.0, compatible_max::ios17.8
 Name: PMP Rootless
 Author: BekEs - بيكاس
-SileoDepiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.pmprootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.pmprootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.pmprootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.pmprootless/index.html
 
 Package: com.bekes-505.github.io.shufflerootless
 Architecture: iphoneos-arm64
@@ -754,13 +768,13 @@ Description: اداة وظيفتها : تمكنك من ترتيب اعدادات
 Tag: purpose::extension, compatible_min::ios10
 Name: Shuffle Rootless
 Author: CreatureSurvive <support@creaturecoding.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.shufflerootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.bekes-505.github.io.shufflerootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.shufflerootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.bekes-505.github.io.shufflerootless/index.html
 
 Package: com.blatant.adguard
 Architecture: iphoneos-arm64
 Version: 2.1
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6484
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -773,13 +787,14 @@ SHA512: 8cf9adb6114d6d15e5302db6e9af0c781181cda22222ea3d929dd8c7cfa40089a84790af
 Description: Cracked By Blatant
 Name: AdGuard
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.adguard/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.adguard/index.html
+Icon: https://i.postimg.cc/nzbcs1MZ/IMG-5783.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.adguard/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.adguard/index.html
 
 Package: com.blatant.documents
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 29488
 Filename: ./debs/com.blatant.documents_1.0_iphoneos-arm64.deb
@@ -791,13 +806,14 @@ SHA512: dd5fbf9d375be7059d279815cbf5a02be5b47b7f325d2d9a85345d48105b0bf153307b30
 Description: Cracked By Blatant
 Name: Documents
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.documents/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.documents/index.html
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/72/13/10721327-f7fd-72fa-2d33-db9b279ad701/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-0-85-220.png/512x512bb.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.documents/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.documents/index.html
 
 Package: com.blatant.evertag
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 3860
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -810,13 +826,14 @@ SHA512: dd02023d4897d36138c05f6814d38fe32c99e87a3a3b9afd905652fbaf996ef42542f79d
 Description: Cracked By Blatant
 Name: Evertag
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.evertag/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.evertag/index.html
+Icon: https://i.postimg.cc/NfwPWjt6/IMG-6741.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.evertag/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.evertag/index.html
 
 Package: com.blatant.inshot
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 4736
 Filename: ./debs/com.blatant.inshot_1.0_iphoneos-arm64.deb
@@ -828,13 +845,14 @@ SHA512: ec562e91eadd9f091f3679ed20687bf4032c9be7daa1fdb3aa806bf79ccaa6a2515c0508
 Description: Cracked By Blatant
 Name: InShot
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.inshot/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.inshot/index.html
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/52/3d/3d523dc5-f242-c1b2-fb25-8b4638e59566/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.inshot/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.inshot/index.html
 
 Package: com.blatant.kinemaster
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5884
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -847,13 +865,14 @@ SHA512: 32c811cce2a6eb98a75e535b07aa88dd1f647b422cb764c7ec5f7d3adcdfdf3cf7b8e05a
 Description: Cracked By Blatant
 Name: KineMaster
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.kinemaster/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.kinemaster/index.html
+Icon: https://i.ibb.co/hWDPTgH/IMG-7258.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.kinemaster/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.kinemaster/index.html
 
 Package: com.blatant.lightleap
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5676
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -866,13 +885,14 @@ SHA512: e36eddfe23625c3ddc8837369f0d702b6e622617fc2ce5f6cf0424bb2c32a982e4d916d1
 Description: Cracked By Blatant
 Name: Lightleap
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.lightleap/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.lightleap/index.html
+Icon: https://i.ibb.co/Y3RBp9c/IMG-7626.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.lightleap/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.lightleap/index.html
 
 Package: com.blatant.lightroom
 Architecture: iphoneos-arm64
 Version: 2.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6160
 Filename: ./debs/com.blatant.lightroom_2.0_iphoneos-arm64.deb
@@ -884,13 +904,14 @@ SHA512: 4904210bf8705a47d7d9a2243c2f39d525a46dc1529dcd62f90ed50fcda963a895bf3ee0
 Description: Cracked By Blatant
 Name: Lightroom
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.lightroom/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.lightroom/index.html
+Icon: https://i.ibb.co/Cp39KB0x/IMG-8765.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.lightroom/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.lightroom/index.html
 
 Package: com.blatant.motionleap
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6016
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -903,13 +924,14 @@ SHA512: 169f500670534cdea0a0de4dd2bd4bd3d7a3a82b37f26345a3c7fa154ed8190f5bf24e37
 Description: Cracked By Blatant
 Name: Motionleap
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.motionleap/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.motionleap/index.html
+Icon: https://i.ibb.co/py2T8pv/IMG-7640.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.motionleap/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.motionleap/index.html
 
 Package: com.blatant.photoleap
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5464
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -922,13 +944,14 @@ SHA512: d383559369284760a1edbd751df42472d5bdc2a8e9de4db248d29beb150e41148f5e43df
 Description: Cracked By Blatant
 Name: Photoleap
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.photoleap/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.photoleap/index.html
+Icon: https://i.ibb.co/VCP5KNm/IMG-7627.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.photoleap/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.photoleap/index.html
 
 Package: com.blatant.picsart
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 7264
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -941,13 +964,14 @@ SHA512: 37c9b0b718bc5a2413ec7c24920f96947eb73b578e60ee95457d33240fa1a1744c1e4447
 Description: Cracked By Blatant
 Name: Picsart
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.picsart/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.picsart/index.html
+Icon: https://i.postimg.cc/nLtwBw0d/IMG-6663.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.picsart/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.picsart/index.html
 
 Package: com.blatant.radarbot
 Architecture: iphoneos-arm64
 Version: 2.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6892
 Filename: ./debs/com.blatant.radarbot_2.0_iphoneos-arm64.deb
@@ -959,13 +983,14 @@ SHA512: 5d47d254f995108832e581283cf6b3d446f49575aa13856eb3b5cff036909ceee287b9e8
 Description: Cracked By Blatant
 Name: Radarbot
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.radarbot/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.radarbot/index.html
+Icon: https://i.ibb.co/prbBSCWg/IMG-8836.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.radarbot/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.radarbot/index.html
 
 Package: com.blatant.textastic
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5300
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -978,13 +1003,14 @@ SHA512: 4b9d70fcc60c1518b2979e9b7485dd30395c7a55651777d736950b49b80ea2a0ccef1eba
 Description: Cracked By Blatant
 Name: Textastic
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.textastic/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.textastic/index.html
+Icon: https://i.ibb.co/KCCv7d6/512x512bb.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.textastic/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.textastic/index.html
 
 Package: com.blatant.videoleap
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5316
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -997,13 +1023,14 @@ SHA512: b58a24110f4b18496d4822bfbbbfb9f9abea577f068b4f10f7764debd03f8fe2b7466b72
 Description: Cracked By Blatant
 Name: Videoleap
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.videoleap/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.videoleap/index.html
+Icon: https://i.ibb.co/DYMHXGM/IMG-7625.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.videoleap/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.videoleap/index.html
 
 Package: com.blatant.vivacut
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 6840
 Depends: mobilesubstrate (>= 0.9.5000)
@@ -1016,13 +1043,14 @@ SHA512: eadf71f71f5e3171b44c08edd936535000b873c7dfb3dca7a8d361a144617e767c0ed3c5
 Description: Cracked By Blatant
 Name: VivaCut
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.vivacut/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.vivacut/index.html
+Icon: https://i.ibb.co/nDYxS29/IMG-7254.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.vivacut/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.vivacut/index.html
 
 Package: com.blatant.wallcraft
 Architecture: iphoneos-arm64
 Version: 1.1
-Section: Tweaks
+Section: Cracks
 Maintainer: blatant <blatantzzz@protonmail.com>
 Installed-Size: 5916
 Filename: ./debs/com.blatant.wallcraft_1.1_iphoneos-arm64.deb
@@ -1034,8 +1062,9 @@ SHA512: 5be894690b81bacc8dec4075fbbc1008647e647da2701736f7b91696339d6f15fa105254
 Description: Cracked By Blatant
 Name: Wallcraft
 Author: blatant
-SileoDepiction: https://BekEs-505.github.io/depictions/com.blatant.wallcraft/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.blatant.wallcraft/index.html
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/7b/87/017b87fd-bc2f-7a0e-f936-2c5da9db9860/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.blatant.wallcraft/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.blatant.wallcraft/index.html
 
 Package: com.c1d3r.pulloverpro.ios17
 Architecture: iphoneos-arm64
@@ -1055,8 +1084,8 @@ Name: PullOver Pro iOS17
 sileodepiction: https://sugiuta.github.io/repo/depictions/pulloverpro.json
 icon: https://sugiuta.github.io/repo/images/icons/pulloverpro.png
 Author: Sugiuta
-SileoDepiction: https://BekEs-505.github.io/depictions/com.c1d3r.pulloverpro.ios17/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.c1d3r.pulloverpro.ios17/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.c1d3r.pulloverpro.ios17/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.c1d3r.pulloverpro.ios17/index.html
 
 Package: com.choco.tg
 Architecture: iphoneos-arm64
@@ -1073,8 +1102,8 @@ SHA512: a66ce4af6ccc2ba55e4f1eebb3032f703fe20766a09cc01cee1d9a139db2c1060ee970c5
 Description: An simple Tweak For Telegram iOS
 Name: TGExtra
 Author: choco
-SileoDepiction: https://BekEs-505.github.io/depictions/com.choco.tg/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.choco.tg/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.choco.tg/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.choco.tg/index.html
 
 Package: com.cm90.watranslator
 Architecture: iphoneos-arm64
@@ -1092,8 +1121,8 @@ SHA512: ff2219766291841646f69b322839b7752cac618a5dcf4af6df609f8a6872dfcc1ddbd3a5
 Description: WhatsApp Translator. Tweak's settings in WhatsApp settings.
 name: WATranslator
 author: @nowesr1
-SileoDepiction: https://BekEs-505.github.io/depictions/com.cm90.watranslator/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.cm90.watranslator/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.cm90.watranslator/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.cm90.watranslator/index.html
 
 Package: com.creatix.sugarcane
 Architecture: iphoneos-arm64
@@ -1110,8 +1139,8 @@ SHA512: 4879651001b61297e9198836c5009f6429cf8a685bc8caac1df0b9db3280ab03ae159de0
 Description: Percentages On CC Sliders .
 Name: SugarCane 16
 Author: iOS Creatix, kasiimh1, p2kdev
-SileoDepiction: https://BekEs-505.github.io/depictions/com.creatix.sugarcane/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.creatix.sugarcane/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.creatix.sugarcane/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.creatix.sugarcane/index.html
 
 Package: com.cydiageek.byehomebottombarx
 Architecture: iphoneos-arm64
@@ -1134,8 +1163,9 @@ Name: ByeHomeBottomBarX
 Sponsor: thebigboss.org <http://thebigboss.org>
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
-SileoDepiction: https://BekEs-505.github.io/depictions/com.cydiageek.byehomebottombarx/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.cydiageek.byehomebottombarx/index.html
+Icon: file:///Library/PreferenceBundles/ByeHomeBottomBarX.bundle/ByeHomeBottomBarX@2x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.cydiageek.byehomebottombarx/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.cydiageek.byehomebottombarx/index.html
 
 Package: com.cydiageek.morelinesnotifications
 Architecture: iphoneos-arm64
@@ -1158,8 +1188,8 @@ Name: MoreLinesNotifications
 Sponsor: thebigboss.org <http://thebigboss.org>
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
-SileoDepiction: https://BekEs-505.github.io/depictions/com.cydiageek.morelinesnotifications/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.cydiageek.morelinesnotifications/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.cydiageek.morelinesnotifications/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.cydiageek.morelinesnotifications/index.html
 
 Package: com.cydiageek.nomoredisabled
 Architecture: iphoneos-arm64
@@ -1182,8 +1212,8 @@ Name: NoMoreDisabled
 Sponsor: thebigboss.org <http://thebigboss.org>
 Author: CydiaGeek <lucaluca86@aol.com>
 dev: lucaluca86
-SileoDepiction: https://BekEs-505.github.io/depictions/com.cydiageek.nomoredisabled/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.cydiageek.nomoredisabled/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.cydiageek.nomoredisabled/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.cydiageek.nomoredisabled/index.html
 
 Package: com.cysxl.atria
 Architecture: iphoneos-arm64
@@ -1215,8 +1245,9 @@ Description: A fork of ren7995's Atria.
  * support roothide.
 Name: Atria
 Author: ren7995, CySxL
-SileoDepiction: https://BekEs-505.github.io/depictions/com.cysxl.atria/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.cysxl.atria/index.html
+Icon: https://cysxl.github.io/icons/com.cysxl.atria.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.cysxl.atria/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.cysxl.atria/index.html
 
 Package: com.cysxl.immortalizer
 Architecture: iphoneos-arm64
@@ -1242,8 +1273,9 @@ Description: A fork of sergy's Immortalizer.
  * toggle it from a Control Center module.
 Name: Immortalizer
 Author: sergy, CySxL
-SileoDepiction: https://BekEs-505.github.io/depictions/com.cysxl.immortalizer/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.cysxl.immortalizer/index.html
+Icon: https://media.havoc.app/672ab6f3a80bcf5e2e0abe8c?w=1920&q=75
+SileoDepiction: https://bekes-505.github.io/depictions/com.cysxl.immortalizer/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.cysxl.immortalizer/index.html
 
 Package: com.cysxl.morecomplications
 Architecture: iphoneos-arm64
@@ -1267,13 +1299,14 @@ Description: A fork of Skitty's MoreComplications.
  * set the spacing between rows & between complications.
 Name: MoreComplications
 Author: Skitty, CySxL
-SileoDepiction: https://BekEs-505.github.io/depictions/com.cysxl.morecomplications/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.cysxl.morecomplications/index.html
+Icon: https://cysxl.github.io/icons/com.cysxl.morecomplications.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.cysxl.morecomplications/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.cysxl.morecomplications/index.html
 
 Package: com.dave1482.powerapp
 Architecture: iphoneos-arm64
 Version: 7.0
-Section: Tweaks
+Section: Utilities
 Maintainer: Teddible (aka Dave1482) <dave1482@dave1482.com>
 Installed-Size: 1024
 Pre-Depends: firmware (>= 8.0), system-cmds, shell-cmds, coreutils
@@ -1288,8 +1321,9 @@ Description: Reboot, Shutdown, Respring, go into Safemode
 Tag: purpose::uikit, compatible::ios15, compatible::ios16, compatible::ios17, compatible::ios18, compatible_min::ios8.0
 Author: Teddible (aka Dave1482) <dave1482@dave1482.com>
 Name: PowerApp
-SileoDepiction: https://BekEs-505.github.io/depictions/com.dave1482.powerapp/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.dave1482.powerapp/index.html
+Icon: https://img.chariz.cloud/icon/powerapp/icon@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.dave1482.powerapp/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.dave1482.powerapp/index.html
 
 Package: com.den.icatch
 Architecture: iphoneos-arm64
@@ -1307,8 +1341,8 @@ SHA512: 3e1e4f5ab8427af1a2dead02450bbf47e918e3887dc50a3416e1a43673fd6b9c58fa961a
 Description: iCatch detects every .deb file you download from Sileo & Zebra
 Name: iCatch
 Author: DeNsor
-SileoDepiction: https://BekEs-505.github.io/depictions/com.den.icatch/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.den.icatch/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.den.icatch/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.den.icatch/index.html
 
 Package: com.den.igformat1
 Architecture: iphoneos-arm64
@@ -1326,9 +1360,10 @@ SHA512: d403b3fc4f3fe2b6a297c14644aee7d663aa62708bd9750859074e4de0e443fdf1d58b0f
 Description: Powerful Instagram Tweak
 Name: IGFormat
 Author: MrDeNsor
+Icon: https://github.com/6gr8/IGFormat/raw/main/IGFormatLogo.png
 Header: https://github.com/6gr8/IGFormat/raw/main/IGFormatLogo2.jpg
-SileoDepiction: https://BekEs-505.github.io/depictions/com.den.igformat1/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.den.igformat1/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.den.igformat1/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.den.igformat1/index.html
 
 Package: com.den.igformat
 Architecture: iphoneos-arm64
@@ -1346,9 +1381,10 @@ SHA512: 37cfaf3b951f239ea700ae20fa2bcbd9227501067410662a216106f2e1ee93f0a67668cc
 Description: Powerful Instagram Tweak
 Name: IGFormat
 Author: MrDeNsor
+Icon: https://github.com/6gr8/IGFormat/raw/main/IGFormatLogo.png
 Header: https://github.com/6gr8/IGFormat/raw/main/IGFormatLogo2.jpg
-SileoDepiction: https://BekEs-505.github.io/depictions/com.den.igformat/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.den.igformat/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.den.igformat/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.den.igformat/index.html
 
 Package: com.den.msgplusx
 Architecture: iphoneos-arm64
@@ -1366,13 +1402,13 @@ SHA512: 3dce219d37efd12d51fba7953b9c77d0506d28f4cd7e9f8e0780b1d33a7a9c9fd9a30dae
 Description: Make messenger better!
 Name: MSGPlusX
 Author: DeNsor
-SileoDepiction: https://BekEs-505.github.io/depictions/com.den.msgplusx/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.den.msgplusx/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.den.msgplusx/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.den.msgplusx/index.html
 
 Package: com.den.power
 Architecture: iphoneos-arm64
 Version: 1.0-65+debug
-Section: Tweaks
+Section: Control Center (Modules)
 Maintainer: MrDeNsor
 Installed-Size: 752
 Depends: com.opa334.ccsupport
@@ -1385,8 +1421,29 @@ SHA512: 95e9ecaeffe7744c56163d50b2e046f1e03caaff1ccddc0a63dc5cf41096b83bd827f989
 Description: Instantly launch Instagram from your Control Center with just one tap.
 Name: IGFormatCC
 Author: MrDeNsor
-SileoDepiction: https://BekEs-505.github.io/depictions/com.den.power/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.den.power/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.den.power/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.den.power/index.html
+
+Package: com.den.twigalaxy
+Architecture: iphoneos-arm64
+Version: 1.14-1+debug
+Section: Tweaks
+Maintainer: DeNsor
+Installed-Size: 1836
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/com.den.twigalaxy_1.14_iphoneos-arm64.deb
+Size: 309038
+MD5sum: 5662b805781e647b6f4c7058fd241ebf
+SHA1: 16c7fa8bf038cd2a5f15487b0953d0a4d7f661a2
+SHA256: 03bb5b46ef5fdc8152d428666d03f1c10ef497625605e4093950793bc62c11f9
+SHA512: bdf9726e4e1fafd4a5b9a5c0e9881ecbf8a891f349c25a0eaa73e7fe470ac87c74f60e23f7ee15a0228ce2101f87d614ba4c3f800e0bb2d8fb7e22aa6a1d46da
+Description: Make Twitter Better!
+Name: TWIGalaxy
+Author: DeNsor
+Icon: https://raw.githubusercontent.com/6gr8/IGFormat/main/twigal_logo.png
+Header: https://raw.githubusercontent.com/6gr8/IGFormat/main/twigal_header.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.den.twigalaxy/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.den.twigalaxy/index.html
 
 Package: com.den.twigalaxy
 Architecture: iphoneos-arm64
@@ -1404,9 +1461,10 @@ SHA512: 0cd8b04a6e8f56d7cd9ee29a3acbe1318be4d6486c387b0ee4e61a4da55b23b181c5826c
 Description: Make Twitter Better!
 Name: TWIGalaxy
 Author: DeNsor
+Icon: https://raw.githubusercontent.com/6gr8/IGFormat/main/twigal_logo.png
 Header: https://raw.githubusercontent.com/6gr8/IGFormat/main/twigal_header.png
-SileoDepiction: https://BekEs-505.github.io/depictions/com.den.twigalaxy/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.den.twigalaxy/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.den.twigalaxy/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.den.twigalaxy/index.html
 
 Package: com.den.vibett
 Architecture: iphoneos-arm64
@@ -1424,8 +1482,8 @@ SHA512: a6a5d68f598d7084f28c65ff1928911846776ba36de8013ac8be6ce595985b1b3d24846d
 Description: Make TikTok Better!
 Name: VibeTok
 Author: DeNsor
-SileoDepiction: https://BekEs-505.github.io/depictions/com.den.vibett/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.den.vibett/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.den.vibett/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.den.vibett/index.html
 
 Package: com.dvntm.flow
 Architecture: iphoneos-arm64
@@ -1443,8 +1501,9 @@ SHA512: e1e3279067780aca72200c0d12868d5020909e32ba0f5c149906df79a1984aa3cedd785e
 Description: A lightweight Messenger enhancer
 Name: Flow for Messenger
 Author: dvntm, nowesr1
-SileoDepiction: https://BekEs-505.github.io/depictions/com.dvntm.flow/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.dvntm.flow/index.html
+Icon: https://raw.githubusercontent.com/dayanch96/Flow/refs/heads/main/Sileo/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.dvntm.flow/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.dvntm.flow/index.html
 
 Package: com.dvntm.glow
 Architecture: iphoneos-arm64
@@ -1462,8 +1521,9 @@ SHA512: 3a4569f943f5fb95ecda89cc5b685e91ebdf0b9a0e6f194ae1d7e45606d90581000f30a5
 Description: Cleaner. Smarter. Yours.
 Name: Glow for Facebook
 Author: dvntm, nowesr1
-SileoDepiction: https://BekEs-505.github.io/depictions/com.dvntm.glow/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.dvntm.glow/index.html
+Icon: https://raw.githubusercontent.com/dayanch96/Glow/refs/heads/main/Sileo/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.dvntm.glow/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.dvntm.glow/index.html
 
 Package: com.dvntm.ovk
 Architecture: iphoneos-arm64
@@ -1481,8 +1541,9 @@ SHA512: d7fbc6e7173904789f60f4bae9a057f6f671796d97c1bb273f92d0e7309270114245eb47
 Description: A subtle shift from the familiar
 Name: OrwellVK
 Author: dvntm
-SileoDepiction: https://BekEs-505.github.io/depictions/com.dvntm.ovk/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.dvntm.ovk/index.html
+Icon: https://raw.githubusercontent.com/dayanch96/OrwellVK/refs/heads/main/Sileo/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.dvntm.ovk/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.dvntm.ovk/index.html
 
 Package: com.dvntm.tweach
 Architecture: iphoneos-arm64
@@ -1500,8 +1561,9 @@ SHA512: 5240ad659a279f060e1bab30e5bfe60547e83d71086e99d68dc028291b2dd6160cabf0d4
 Description: Download your favorite clips, VODs and Live Streams with Tweach!
 Name: Tweach
 Author: dvntm
-SileoDepiction: https://BekEs-505.github.io/depictions/com.dvntm.tweach/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.dvntm.tweach/index.html
+Icon: https://raw.githubusercontent.com/dayanch96/Tweach/refs/heads/main/sileo/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.dvntm.tweach/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.dvntm.tweach/index.html
 
 Package: com.dvntm.ytlite
 Architecture: iphoneos-arm64
@@ -1519,8 +1581,9 @@ SHA512: a7b4b313c1bcb0d6e051af93675fcc51ba4e433d2f2b5c50593df50e2efd9f0e669ea8cf
 Description: Lightweight YouTube Enhancer
 Name: YTLite
 Author: dvntm
-SileoDepiction: https://BekEs-505.github.io/depictions/com.dvntm.ytlite/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.dvntm.ytlite/index.html
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.dvntm.ytlite/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.dvntm.ytlite/index.html
 
 Package: com.fahd.fahdtelepremium
 Architecture: iphoneos-arm64
@@ -1538,8 +1601,8 @@ SHA512: 03c4393305733bca5eb9761f7dd29e49f6cbe45d88188cfbc6f5fa17b29b60d5119aec8c
 Description: تفعيل اشتراك تيليجرام بريميوم ونايس قرام بريميوم بلس (FahdTele Premium & Nicegram Pro+)
 Name: FahdTelePremium
 Author: Fahd
-SileoDepiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtelepremium/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtelepremium/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.fahd.fahdtelepremium/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fahd.fahdtelepremium/index.html
 
 Package: com.fahd.fahdtiktok
 Architecture: iphoneos-arm64
@@ -1556,9 +1619,50 @@ SHA256: ce2e2d80866bf9dd3c74c1e452addf7d4745dc64bbcac02f9dcc57b7c1897541
 SHA512: 2f5cefedab6164b786d094539c5a7654ee94601cca2af6695dc0b115b31c5f4ad46f5b84e4cdde8dee85e7247de52c01879d102ddd887b304ed777b3f85da78b
 Description: أداة FahdTikTok V3 لتطبيق تيك توك - حفظ الوسائط بدون علامة مائية، والتخفي الكامل، وإزالة الإعلانات والتمرير التلقائي.
 Name: FahdTikTok
+Icon: https://iili.io/oIovC8J.jpg
 Author: Fahd
-SileoDepiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtiktok/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtiktok/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.fahd.fahdtiktok/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fahd.fahdtiktok/index.html
+
+Package: com.fahd.fahdtwitter
+Architecture: iphoneos-arm64
+Version: 3.0.0
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 10736
+Depends: mobilesubstrate
+Filename: ./debs/com.fahd.fahdtwitter_3.0.0_iphoneos-arm64.deb
+Size: 2693824
+MD5sum: c1214712c6c0ecc5928dace0f0e352a4
+SHA1: c41cea7b304b7e7f4903475eb9eb1352cb4ca981
+SHA256: 1d49795003da0d96a3f3c64ebae43c770294e485ac752609e3020a509ceff2ef
+SHA512: 225d9550c6bb4cc322d43b7480eaf8983fdf804a48e14f3adfb9c3b1a36ff4a05d247b6c54a72a8bb7ab13ff266a54a87107d254f4ce78cf75c87e7b2da36ec4
+Description: FahdTwitter V3 لتطبيق X - تجربة فاخرة متكاملة، تصميم جديد بالكامل، حفظ الوسائط والصوتيات، وتخصيص شامل للواجهة.
+Name: FahdTwitter
+Icon: https://iili.io/oBDsq2j.png
+Author: Fahd
+SileoDepiction: https://bekes-505.github.io/depictions/com.fahd.fahdtwitter/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fahd.fahdtwitter/index.html
+
+Package: com.fahd.fahdtwitter
+Architecture: iphoneos-arm64
+Version: 3.0.1
+Section: Tweaks
+Maintainer: Fahd
+Installed-Size: 10836
+Depends: mobilesubstrate
+Filename: ./debs/com.fahd.fahdtwitter_3.0.1_iphoneos-arm64.deb
+Size: 2711462
+MD5sum: 6a9d86c02ec0d0f61debc044cf0db884
+SHA1: f8daeed03496f2b4c8c82f185a531a50c98a88d8
+SHA256: 51ad90a476fda93c96c95766ec658b03d13410f574f6852a557f99d9b6cd2b4f
+SHA512: 3597a602cda798418cd0dfb07053798d68c8ad4801a80b930f9cecb9bc73fb55f70a199304e37c11f38d67e6839d2a72a2533fa72be1faaa08442115b275fee9
+Description: FahdTwitter V3 لتطبيق X - تجربة فاخرة متكاملة، تصميم جديد بالكامل، حفظ الوسائط والصوتيات، وتخصيص شامل للواجهة.
+Name: FahdTwitter
+Icon: https://iili.io/oBDsq2j.png
+Author: Fahd
+SileoDepiction: https://bekes-505.github.io/depictions/com.fahd.fahdtwitter/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fahd.fahdtwitter/index.html
 
 Package: com.fahd.fahdtwitter
 Architecture: iphoneos-arm64
@@ -1575,9 +1679,10 @@ SHA256: 40a357906ebce725bf8ca6e0a80ab5d612e96a05cf1f705632b052da878680be
 SHA512: 18507687e27ae93fb9ddfc77f0e9509344dd45c93967a0089a6ac1f19aadcad9539bbb6f032940082f7400185466e575f4d9fc860bffa33ed91e1615e1dac27a
 Description: FahdTwitter V3 لتطبيق X - تجربة فاخرة متكاملة، تصميم جديد بالكامل، حفظ الوسائط والصوتيات، وتخصيص شامل للواجهة.
 Name: FahdTwitter
+Icon: https://iili.io/oBDsq2j.png
 Author: Fahd
-SileoDepiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtwitter/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtwitter/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.fahd.fahdtwitter/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fahd.fahdtwitter/index.html
 
 Package: com.fahd.fahdyout
 Architecture: iphoneos-arm64
@@ -1594,9 +1699,10 @@ SHA256: 553a99643acaead204acb284185603dc7170f60021d673d84b2a437bea6ab243
 SHA512: be4a90620aafb787cfcccaf6e47ea72b40caabf1fbf02394a87714b5bb98dff5efc2b904df8a55c4c0c58b5c12787c9b0c3871615aba215dc5e718af17f44a10
 Description: أداة FahdYouT V3 لتطبيق يوتيوب - تحميل مقاطع الفيديو والصوتيات، وحظر الإعلانات، والتشغيل في الخلفية وصورة داخل صورة PiP.
 Name: FahdYouT
+Icon: https://iili.io/oTChsiN.jpg
 Author: Fahd
-SileoDepiction: https://BekEs-505.github.io/depictions/com.fahd.fahdyout/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.fahd.fahdyout/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.fahd.fahdyout/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fahd.fahdyout/index.html
 
 Package: com.fiore.calculatorconverter
 Architecture: iphoneos-arm64
@@ -1614,8 +1720,8 @@ SHA512: f4e263e63cf01bd57cc38c7ae5d61cc7d778a1f51c860db4bdd09917be62d93f654521fe
 Description: Add iOS 18 unit conversion to the Calculator app.
 Name: CalculatorConverter
 Author: fiore
-SileoDepiction: https://BekEs-505.github.io/depictions/com.fiore.calculatorconverter/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.fiore.calculatorconverter/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.fiore.calculatorconverter/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fiore.calculatorconverter/index.html
 
 Package: com.fiore.calculatorhistory
 Architecture: iphoneos-arm64
@@ -1633,8 +1739,8 @@ SHA512: 67b43ac3bd361872fb3b20f6dfea259fd935c55c3a4f49fbdaa294d494012ded4e56cfd6
 Description: Calculator gains history!
 Name: CalculatorHistory
 Author: fiore
-SileoDepiction: https://BekEs-505.github.io/depictions/com.fiore.calculatorhistory/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.fiore.calculatorhistory/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.fiore.calculatorhistory/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fiore.calculatorhistory/index.html
 
 Package: com.fouadraheb.regram
 Architecture: iphoneos-arm64
@@ -1653,8 +1759,30 @@ SHA512: ec77566fa7bc14d6e7bf31cea3f53a977b133a98a2e731eff5a29b6eba626aa106981f66
 Description: The all-in-one tweak for Instagram
 Name: Regram for Instagram
 Author: Fouad Raheb <support@fouadraheb.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.fouadraheb.regram/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.fouadraheb.regram/index.html
+Icon: file:///Library/Application Support/Regram/Resources.bundle/logo_filled@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.fouadraheb.regram/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fouadraheb.regram/index.html
+
+Package: com.fouadraheb.watusi
+Architecture: iphoneos-arm64
+Version: 1.2
+Section: Tweaks
+Maintainer: Fouad Raheb <support@fouadraheb.com>
+Installed-Size: 26612
+Depends: firmware (>= 15.1), mobilesubstrate (>= 0.9.5000)
+Conflicts: com.fouadraheb.watusi3, com.f0u4d.watusi, com.f0u4d.stalky, com.f0u4d.onlinenotify, com.fouadraheb.contactsync, org.thebigboss.watusi
+Filename: ./debs/com.fouadraheb.watusi_1.2_iphoneos-arm64.deb
+Size: 6858072
+MD5sum: 37feaf9cac9b70cfedf5dca181f46889
+SHA1: fe8ffb12b973d429c0a1e051f770502b651fb254
+SHA256: f78c928f31d66dc6267896641d1680cd39d0684cf8047e964387d1d6d0ef06f9
+SHA512: 35deae4ac6e59d1bbf4734fdfda5f40a93333122688b888fa132351b47da3878df0baeb66e7122bdf6aaf376652263c2ec5f38d6520bf2694d0fc130a5d8b88f
+Description: The all-in-one tweak for WhatsApp Messenger
+Name: Watusi for WhatsApp
+Author: Fouad Raheb <support@fouadraheb.com>
+Icon: file:///Library/Application Support/Watusi/Resources.bundle/Settings.bundle/WatusiSettingsLogo@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.fouadraheb.watusi/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fouadraheb.watusi/index.html
 
 Package: com.fouadraheb.watusi
 Architecture: iphoneos-arm64
@@ -1673,8 +1801,9 @@ SHA512: 8fb81f1059e4242664a03bea8180aedaeba6acc62c9f58b3727af0882df0532df5b2c647
 Description: The all-in-one tweak for WhatsApp Messenger
 Name: Watusi for WhatsApp
 Author: Fouad Raheb <support@fouadraheb.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.fouadraheb.watusi/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.fouadraheb.watusi/index.html
+Icon: file:///Library/Application Support/Watusi/Resources.bundle/Settings.bundle/WatusiSettingsLogo@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.fouadraheb.watusi/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fouadraheb.watusi/index.html
 
 Package: com.fpt.mousetrap
 Architecture: iphoneos-arm64
@@ -1693,8 +1822,9 @@ Description: Show someone a photo. If they swipe past it, say cheese!
 Tag: compatible_min::ios12.0
 Author: Frozen Penguin <frozenpenguint@gmail.com>
 Name: Mousetrap
-SileoDepiction: https://BekEs-505.github.io/depictions/com.fpt.mousetrap/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.fpt.mousetrap/index.html
+Icon: https://img.chariz.cloud/icon/mousetrap/icon@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.fpt.mousetrap/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.fpt.mousetrap/index.html
 
 Package: com.gabrielsiu.stickynote
 Architecture: iphoneos-arm64
@@ -1712,26 +1842,27 @@ SHA512: c3340fd61e01157ec61e713d5f386022c4960066279edfb9eebadb086a752437e7e79c64
 Description: Add a handy sticky note to your device's lock screen
 name: StickyNote
 author: Gabriel Siu
-SileoDepiction: https://BekEs-505.github.io/depictions/com.gabrielsiu.stickynote/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.gabrielsiu.stickynote/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.gabrielsiu.stickynote/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.gabrielsiu.stickynote/index.html
 
 Package: com.gilshahar7.raisetoanswer
-Name: RaiseToAnswer
-Description: Answer incoming calls by raising the phone to your ear.
-Maintainer: gilshahar7
-Author: gilshahar7
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.0.0
+Section: Tweaks
+Maintainer: gilshahar7
 Installed-Size: 480
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: ./debs/com.gilshahar7.raisetoanswer_1.0.0_iphoneos-arm64.deb
 Size: 51690
 MD5sum: 66a7d171bd202eea62a1bd7d0ee2066d
 SHA1: 9b7000311aae134e5c0fec6c44da73db653f9798
 SHA256: 754f5e68dd6c0413c67839d88bb33b4c6899b3321146da702ffb14c14b3276d8
-SileoDepiction: https://BekEs-505.github.io/depictions/com.gilshahar7.raisetoanswer/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.gilshahar7.raisetoanswer/index.html
+SHA512: 15189093f1972580428a4886087e3ed8a7e81507d043d5ebddf53044991a94170f0872b1bf4bbdc598921242bdae266b1202faea5ba144ae7adf0a121cb1a822
+Description: Answer incoming calls by raising the phone to your ear.
+Name: RaiseToAnswer
+Author: gilshahar7
+SileoDepiction: https://bekes-505.github.io/depictions/com.gilshahar7.raisetoanswer/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.gilshahar7.raisetoanswer/index.html
 
 Package: com.ginsu.ytmusicultimate
 Architecture: iphoneos-arm64
@@ -1749,8 +1880,9 @@ SHA512: 7211f9dc889bb8a1ba40bb565e751243cd918060fe05a05cba9d5a98ec0900a0d70eea9e
 Description: YouTube Music Premium
 Name: YTMusicUltimate
 Author: dayanch96 & ginsu
-SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.ytmusicultimate/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.ginsu.ytmusicultimate/index.html
+Icon: https://raw.githubusercontent.com/dayanch96/YTMusicUltimate/refs/heads/main/Resources/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.ginsu.ytmusicultimate/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.ginsu.ytmusicultimate/index.html
 
 Package: com.h4x.threadspulse
 Architecture: iphoneos-arm64
@@ -1768,13 +1900,13 @@ SHA512: 1d56c1933a2b5e83db8a1d58e681dbecee9448a57c827bdbda2518b97174433011389fb3
 Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
 name: ThreadsPulse
 author: h4x_0x30vm
-SileoDepiction: https://BekEs-505.github.io/depictions/com.h4x.threadspulse/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.h4x.threadspulse/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.h4x.threadspulse/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.h4x.threadspulse/index.html
 
 Package: com.ichitaso.powerselector11
 Architecture: iphoneos-arm64
 Version: 1.5.1
-Section: Tweaks
+Section: Utilities
 Maintainer: ichitaso <willfeeltips+ps11@gmail.com>
 Installed-Size: 2080
 Pre-Depends: firmware (>= 11.0)
@@ -1793,8 +1925,9 @@ Tag: purpose::extension, compatible_min::ios11.0, compatible_max::ios26.0.1
 Author: ichitaso <willfeeltips+ps11@gmail.com>
 Name: PowerSelector
 dev: ichitaso
-SileoDepiction: https://BekEs-505.github.io/depictions/com.ichitaso.powerselector11/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.ichitaso.powerselector11/index.html
+Icon: https://raw.githubusercontent.com/ichitaso/file/refs/heads/main/images/PowerSelector/PowerSelector-icon-360.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.ichitaso.powerselector11/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.ichitaso.powerselector11/index.html
 
 Package: com.iosdump.appdata
 Architecture: iphoneos-arm64
@@ -1812,8 +1945,9 @@ SHA512: 60b113688816d9a6eb85ef7651efcc255b339fecfcb35576741f06ef50b38fb3e916c992
 Description: 在主屏幕查看应用数据与管理应用
 Name: AppData
 Author: iosdump
-SileoDepiction: https://BekEs-505.github.io/depictions/com.iosdump.appdata/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.iosdump.appdata/index.html
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.iosdump.appdata/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.iosdump.appdata/index.html
 
 Package: com.iosdump.neofont
 Architecture: iphoneos-arm64
@@ -1831,13 +1965,13 @@ SHA512: 94b3ff1c8f52f743643245f48c250f67c3f878051152d50f1d1ff95074a36e7e0f5dab01
 Description: iOS 14-17+ 免挂载修改系统字体
 Name: NeoFont
 Author: iosdump
-SileoDepiction: https://BekEs-505.github.io/depictions/com.iosdump.neofont/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.iosdump.neofont/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.iosdump.neofont/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.iosdump.neofont/index.html
 
 Package: com.ipapplus.instarab
 Architecture: iphoneos-arm64
 Version: 4.1.2
-Section: Tweaks
+Section: Localizations
 Maintainer: @ipapplus
 Depends: mobilesubstrate
 Filename: ./debs/com.ipapplus.instarab_4.1.2_iphoneos-arm64.deb
@@ -1849,9 +1983,10 @@ SHA512: 98b8fbf2d3f15050e11952b7be99f89e0dd4d7cb06e290e04d9a4108dc3c7125a03d6dc3
 Description: Arabic language for Instagram, translated with contribution from @r22i0.
 Name: Instagram (Arabic Localized)
 Author: @ipapplus
+Icon: https://i.imgur.com/4VA02fe.jpeg
 Header: https://i.imgur.com/XXNZHv4.jpeg
-SileoDepiction: https://BekEs-505.github.io/depictions/com.ipapplus.instarab/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.ipapplus.instarab/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.ipapplus.instarab/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.ipapplus.instarab/index.html
 
 Package: com.iris.kanjied
 Architecture: iphoneos-arm64
@@ -1871,8 +2006,8 @@ Name: Iris kanjied
 Username: kanji
 Password: isastupidnonce
 Author: kanji
-SileoDepiction: https://BekEs-505.github.io/depictions/com.iris.kanjied/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.iris.kanjied/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.iris.kanjied/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.iris.kanjied/index.html
 
 Package: com.itzzace.ytkace
 Architecture: iphoneos-arm64
@@ -1892,13 +2027,13 @@ Description: Open-source YouTube enhancement with downloads, SponsorBlock, backg
 Tag: role::enduser
 author: itzzace
 name: YTKACE
-SileoDepiction: https://BekEs-505.github.io/depictions/com.itzzace.ytkace/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.itzzace.ytkace/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.itzzace.ytkace/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.itzzace.ytkace/index.html
 
 Package: com.jrisvn.lana
 Architecture: iphoneos-arm64
 Version: 1.3
-Section: Tweaks
+Section: Themes
 Maintainer: Narf
 Depends: com.m4fn3.mikkyy | com.spark.snowboard, firmware (>= 15.0)
 Filename: ./debs/com.jrisvn.lana_1.3_iphoneos-arm64.deb
@@ -1910,8 +2045,9 @@ SHA512: 68e89fe019df72f52ae0587716738792ffc53f10ff24750a607499a1b3eaac81a25bdfa5
 Description: Chủ đề giao diện Lana dành cho iOS (Được bẻ khóa bởi Kim Jong Cracks Cargo Cult)
 Name: Lana
 Author: Narf
-SileoDepiction: https://BekEs-505.github.io/depictions/com.jrisvn.lana/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.jrisvn.lana/index.html
+Icon: https://jtisvn.github.io/sectionIcons/Lana.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.jrisvn.lana/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.jrisvn.lana/index.html
 
 Package: com.jtis.filzacrack
 Architecture: iphoneos-arm64
@@ -1929,8 +2065,9 @@ SHA512: 1f9e0cb73b0a1f66d4df5774cb326629f45ae0ceee48b0681e4274e8d4a815cd41c3d1bf
 Description: Mở khóa toàn bộ tính năng Filza. Vui lòng cài đặt Filza từ nguồn chính thức trước. Đây là bản cập nhật mới từ Netskao, được đăng tải để sao chép.
 Name: Filza Crack (Rootless)
 Author: Netskao
-SileoDepiction: https://BekEs-505.github.io/depictions/com.jtis.filzacrack/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.jtis.filzacrack/index.html
+Icon: https://jtisvn.github.io/sectionIcons/Caidat.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.jtis.filzacrack/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.jtis.filzacrack/index.html
 
 Package: com.jtisvn.zone
 Architecture: iphoneos-arm64
@@ -1948,8 +2085,9 @@ SHA512: e46f10c940d0d73538bb43c95e2159babb468b76d9339277ba19aaf9d808b5dfc0afc941
 Description: Zone là tinh chỉnh giúp cài đặt hình nền tương tác định dạng .tendies hình nền video. Hỗ trợ iOS 14 - 17.
 Name: Zone (Rootless)
 Author: iosdump
-SileoDepiction: https://BekEs-505.github.io/depictions/com.jtisvn.zone/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.jtisvn.zone/index.html
+Icon: https://k37ios.pages.dev/assets/Zone.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.jtisvn.zone/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.jtisvn.zone/index.html
 
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm64
@@ -1969,13 +2107,14 @@ Description: True application backgrounding management.
 Tag: compatible_min::ios15.0
 Author: Kernelrw <drtramadolmorphine@gmail.com>
 Name: Adytum
-SileoDepiction: https://BekEs-505.github.io/depictions/com.kernelrw.adytum/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.kernelrw.adytum/index.html
+Icon: https://img.chariz.cloud/icon/adytum/icon@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.kernelrw.adytum/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.kernelrw.adytum/index.html
 
 Package: com.kingpuffdaddi.control-center.ccvibration
 Architecture: iphoneos-arm64
 Version: 1.0.4
-Section: Tweaks
+Section: Addons (ControlCenter)
 Maintainer: BigBoss <bigboss@thebigboss.org>
 Installed-Size: 150
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 11.0), com.opa334.ccsupport
@@ -1991,13 +2130,14 @@ Tag: purpose::extension
 Author: KingPuffdaddi <kingpuffdaddi@icloud.com>
 Name: CCVibration
 dev: kingpuffdaddi
-SileoDepiction: https://BekEs-505.github.io/depictions/com.kingpuffdaddi.control-center.ccvibration/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.kingpuffdaddi.control-center.ccvibration/index.html
+Icon: file:///Library/ControlCenter/Bundles/CCVibration.bundle/Icon@2x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.kingpuffdaddi.control-center.ccvibration/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.kingpuffdaddi.control-center.ccvibration/index.html
 
 Package: com.kitsud.clean
 Architecture: iphoneos-arm64
 Version: 5.2.0-14
-Section: Tweaks
+Section: Applications
 Maintainer: Kitsudo
 Installed-Size: 356
 Depends: firmware (>= 15.0)
@@ -2010,13 +2150,14 @@ SHA512: d66e63fd6700e971052ab344e37e2518725d425f183212f7f386f3e1e79e6daa02e2dfb3
 Description: Công cụ dọn nhanh bộ nhớ đệm hệ thống.
 Name: KitsudoClean (Rootless)
 Author: Kitsudo
-SileoDepiction: https://BekEs-505.github.io/depictions/com.kitsud.clean/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.kitsud.clean/index.html
+Icon: https://jtisvn.github.io/sectionIcons/KitsudoClean.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.kitsud.clean/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.kitsud.clean/index.html
 
 Package: com.kitsudo.kinewall
 Architecture: iphoneos-arm64
 Version: 1.1.1
-Section: Tweaks
+Section: Applications
 Maintainer: Kitsudo
 Installed-Size: 628
 Depends: mobilesubstrate, firmware (>= 15.0)
@@ -2030,13 +2171,14 @@ Homepage: https://jtisvn.github.io
 Description: Nền video cho màn hình khoá và màn hình chính, Hỗ trợ iOS 15+
 Name: KineWall (Rootless)
 Author: Kitsudo
-SileoDepiction: https://BekEs-505.github.io/depictions/com.kitsudo.kinewall/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.kitsudo.kinewall/index.html
+Icon: https://jtisvn.github.io/sectionIcons/KineWall.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.kitsudo.kinewall/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.kitsudo.kinewall/index.html
 
 Package: com.korboy.sileo
 Architecture: iphoneos-arm64
 Version: 2.5.7
-Section: Tweaks
+Section: Packaging
 Maintainer: Korboy <korboybeats@gmail.com>
 Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
 Filename: ./debs/com.korboy.sileo_2.5.7_iphoneos-arm64.deb
@@ -2048,9 +2190,10 @@ SHA512: db73d8a0de11b3f3450a8b5be0f7e9767e625979cad40d4c1130e6dd398ef9d83146c485
 Description: A modern APT package manager frontend.
 Name: Sileo
 Author: Korboy <korboybeats@gmail.com>, Amy While, waruhachi
+Icon: https://korboybeats.github.io/sileo/icon.png
 X-Sileo-Fork: com.korboy.sileo
-SileoDepiction: https://BekEs-505.github.io/depictions/com.korboy.sileo/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.korboy.sileo/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.korboy.sileo/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.korboy.sileo/index.html
 
 Package: com.lclrc.hammerit
 Architecture: iphoneos-arm64
@@ -2068,8 +2211,9 @@ SHA512: ddab8f8090449858bfd5f681d37dbf1110402abbbd04cd9ebb48c78ef4c04df78f4d64c3
 Description: Control your text or translate as you wish.
 Name: Hammer It
 Author: lclrc(SquidForce)
-SileoDepiction: https://BekEs-505.github.io/depictions/com.lclrc.hammerit/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.lclrc.hammerit/index.html
+Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.lclrc.hammerit/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.lclrc.hammerit/index.html
 
 Package: com.level3tjg.twitchadblock
 Architecture: iphoneos-arm64
@@ -2088,8 +2232,8 @@ Homepage: https://github.com/gunnerkidBT/TwitchAdBlock
 Description: Block Twitch video ads and add 7TV, BTTV and FFZ emotes. Built for Twitch 32.5; older versions are untested.
 Name: TwitchAdBlock
 Author: gunnerkidBT, based on the original by level3tjg
-SileoDepiction: https://BekEs-505.github.io/depictions/com.level3tjg.twitchadblock/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.level3tjg.twitchadblock/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.level3tjg.twitchadblock/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.level3tjg.twitchadblock/index.html
 
 Package: com.lizynz.folderx.rootless
 Architecture: iphoneos-arm64
@@ -2108,13 +2252,13 @@ SHA512: 4f0f716ba1a170f21a0cc9065e56aba5291b89eea4a0fa1526658ae22ff74c74e89aadde
 Description: Allows you to configure folders
 Name: FolderX
 Author: Lizynz <lizynz@ya.ru>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.lizynz.folderx.rootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.lizynz.folderx.rootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.lizynz.folderx.rootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.lizynz.folderx.rootless/index.html
 
 Package: com.m1337.varclean
 Architecture: iphoneos-arm64
 Version: 1.1
-Section: Tweaks
+Section: System
 Maintainer: m1337
 Installed-Size: 876
 Depends: firmware (>= 15.0)
@@ -2127,14 +2271,15 @@ SHA512: 1ea551448c73a01741dd6a18d94ece7c0e0a3c92a21237a22bf117e730e7b9288fc7877d
 Description: varClean for Rootless
 Name: varClean
 Author: m1337
+Icon:
 Support: https://github.com/roothide/RootHideManagerApp
-SileoDepiction: https://BekEs-505.github.io/depictions/com.m1337.varclean/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.m1337.varclean/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.m1337.varclean/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.m1337.varclean/index.html
 
 Package: com.mrgcgamer.libgcuniversal
 Architecture: iphoneos-arm64
 Version: 1.7.0
-Section: Tweaks
+Section: Development
 Maintainer: MrGcGamer
 Installed-Size: 380
 Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
@@ -2149,8 +2294,8 @@ Description: An awesome library of some sort!!
 Tag: role::developer
 Name: LibGcUniversal
 Author: MrGcGamer
-SileoDepiction: https://BekEs-505.github.io/depictions/com.mrgcgamer.libgcuniversal/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.mrgcgamer.libgcuniversal/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.mrgcgamer.libgcuniversal/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.mrgcgamer.libgcuniversal/index.html
 
 Package: com.mystery.sanjeh
 Architecture: iphoneos-arm64
@@ -2168,8 +2313,9 @@ SHA512: 947e511d24d527e9aad06d3d4c95613cb14cf3ad632b74f84e1fdb8d5af32ef44504f108
 Description: Fancy battery popups
 Name: Sanjeh
 Author: Mysteryexe
-SileoDepiction: https://BekEs-505.github.io/depictions/com.mystery.sanjeh/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.mystery.sanjeh/index.html
+Icon: https://mysteryexe.xyz/repo/sanjehIcon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.mystery.sanjeh/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.mystery.sanjeh/index.html
 
 Package: com.na9.snaptweak
 Architecture: iphoneos-arm64
@@ -2243,8 +2389,9 @@ Description: اداة خفيفة لتطبيق سناب شات
  ⚠ Use at your own risk.
 Name: NA9 For Snapchat
 Author: Nasser | NoTimeToChill
-SileoDepiction: https://BekEs-505.github.io/depictions/com.na9.snaptweak/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.na9.snaptweak/index.html
+Icon: https://na9.me//public/uploads/images/site-img/ojRkdLuWbGXgZJQ.jpg
+SileoDepiction: https://bekes-505.github.io/depictions/com.na9.snaptweak/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.na9.snaptweak/index.html
 
 Package: com.nahtedetihw.floatingdockxvi
 Architecture: iphoneos-arm64
@@ -2262,8 +2409,28 @@ SHA512: 24f5438be7352e021036a7bfd21f8c2acc3958d3d7740e7d26eb8f3da77012ac1d91e341
 Description: Floating Dock on iOS 16
 Name: FloatingDockXVI
 Author: Ethan Whited
-SileoDepiction: https://BekEs-505.github.io/depictions/com.nahtedetihw.floatingdockxvi/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.nahtedetihw.floatingdockxvi/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.nahtedetihw.floatingdockxvi/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.nahtedetihw.floatingdockxvi/index.html
+
+Package: com.nfb.tweak
+Architecture: iphoneos-arm64
+Version: 7.4.1-1+debug
+Section: Tweaks
+Maintainer: NeoFreeBird
+Installed-Size: 14548
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter
+Filename: ./debs/com.nfb.tweak_7.4.1-1+debug_iphoneos-arm64.deb
+Size: 4939756
+MD5sum: c79d548528f28940a22c90b030532798
+SHA1: 0e0488820c30f9a2816c86ebb2dddefd1a953873
+SHA256: 9d7441b6f1d5d9b04d87815eb5b3837446888d8f0a64867f9a3dee5db4456b1f
+SHA512: 56153a8fa318e7d2cd6d8505ef28f7ee7ad39a9eac95c632a1c3987a5e4e090213860955238b38bf961e2524e604c3118a75eab205dae181224d9083320f65b7
+Description: A tweak which brings back the old Twitter experience, with the features of X.
+Name: NeoFreeBird
+Author: NeoFreeBird
+SileoDepiction: https://bekes-505.github.io/depictions/com.nfb.tweak/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.nfb.tweak/index.html
 
 Package: com.nfb.tweak
 Architecture: iphoneos-arm64
@@ -2282,8 +2449,8 @@ SHA512: f77344077c505e65d8d4cd785ac89f5711d92e0ed66d1c2cf0c28d7e944a2d4f75869517
 Description: A tweak which brings back the old Twitter experience, with the features of X.
 Name: NeoFreeBird
 Author: NeoFreeBird
-SileoDepiction: https://BekEs-505.github.io/depictions/com.nfb.tweak/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.nfb.tweak/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.nfb.tweak/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.nfb.tweak/index.html
 
 Package: com.noisyflake.velvet2
 Architecture: iphoneos-arm64
@@ -2302,8 +2469,8 @@ SHA512: 1ea54ada1498b4ebb3916ab551171e7235c6930a901fa9b48d9af2910cd24530c397bd3b
 Description: A fully customizable notification experience
 Name: Velvet 2
 Author: NoisyFlake
-SileoDepiction: https://BekEs-505.github.io/depictions/com.noisyflake.velvet2/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.noisyflake.velvet2/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.noisyflake.velvet2/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.noisyflake.velvet2/index.html
 
 Package: com.opa334.choicy
 Architecture: iphoneos-arm64
@@ -2325,8 +2492,9 @@ Author: opa334 <opa334@protonmail.com>
 Name: Choicy
 Sponsor: thebigboss.org <http://thebigboss.org>
 dev: opa334
-SileoDepiction: https://BekEs-505.github.io/depictions/com.opa334.choicy/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.opa334.choicy/index.html
+Icon: file:///Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.opa334.choicy/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.opa334.choicy/index.html
 
 Package: com.opa334.crane
 Architecture: iphoneos-arm64
@@ -2345,8 +2513,9 @@ SHA512: 708f89ec774635e607fa508246c7f635e88ccd505b83dc43b02ee8c71b64087393f86b18
 Description: Multiple containers for your applications!
 Name: Crane (Rootless)
 Author: opa334
-SileoDepiction: https://BekEs-505.github.io/depictions/com.opa334.crane/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.opa334.crane/index.html
+Icon: https://jtisvn.github.io/sectionIcons/Crane.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.opa334.crane/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.opa334.crane/index.html
 
 Package: com.p2kdev.deleteforeverxs
 Architecture: iphoneos-arm64
@@ -2363,8 +2532,9 @@ SHA512: 07598c9ca7feccdc82a02524de0526c907c11dbd55d148482a83147a2f8a5fada638bf69
 Description: Delete Media with moving to Recently Deleted!
 Name: DeleteForeverXS
 Author: P2KDev <p2kdev@gmail.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.p2kdev.deleteforeverxs/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.p2kdev.deleteforeverxs/index.html
+Icon: https://p2kdev.github.io/repo/api/packageinfo/com.p2kdev.deleteforeverxs/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.p2kdev.deleteforeverxs/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.p2kdev.deleteforeverxs/index.html
 
 Package: com.p2kdev.screenshotactions
 Architecture: iphoneos-arm64
@@ -2382,8 +2552,9 @@ SHA512: a0638c43fd67b6888fd12c4103ae2131fe9943869af673239ea9106138aa422c75dfb492
 Description: Add Quick Actions to the screenshot preview!
 Name: ScreenshotActions
 Author: P2KDev <p2kdev@gmail.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.p2kdev.screenshotactions/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.p2kdev.screenshotactions/index.html
+Icon: file:///Library/Application Support/ScreenshotActions/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.p2kdev.screenshotactions/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.p2kdev.screenshotactions/index.html
 
 Package: com.p2kdev.waqt
 Architecture: iphoneos-arm64
@@ -2404,8 +2575,8 @@ icon: https://p2kdev.github.io/repo/api/packageinfo/com.p2kdev.waqt/icon.png
 name: Waqt
 sileodepiction: https://p2kdev.github.io/repo/depictions/native/com.p2kdev.waqt.json
 author: P2KDev <p2kdev@gmail.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.p2kdev.waqt/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.p2kdev.waqt/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.p2kdev.waqt/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.p2kdev.waqt/index.html
 
 Package: com.pantsthief.flexing
 Architecture: iphoneos-arm64
@@ -2427,8 +2598,8 @@ sileodepiction: https://nscake.github.io/depictions/com.pantsthief.flexing.sileo
 depiction: https://nscake.github.io/package.html?package=com.pantsthief.flexing
 author: Tanner Bennett <thepantsthief@me.com>
 name: FLEXing
-SileoDepiction: https://BekEs-505.github.io/depictions/com.pantsthief.flexing/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.pantsthief.flexing/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.pantsthief.flexing/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.pantsthief.flexing/index.html
 
 Package: com.ps.amber
 Architecture: iphoneos-arm64
@@ -2446,8 +2617,8 @@ SHA512: 63a7a7f7229c516780f447aba34ffad3c6e18f3481b6d4b0ec298024ae410df2f32f802e
 Description: Amber-ifies your flashlight LEDs.
 Name: Amber
 Author: PoomSmart
-SileoDepiction: https://BekEs-505.github.io/depictions/com.ps.amber/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.ps.amber/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.ps.amber/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.ps.amber/index.html
 
 Package: com.pxcex.autoscroll
 Architecture: iphoneos-arm64
@@ -2465,8 +2636,9 @@ SHA512: 33ba135529d9d7c62148495556397a1b5f988e64d506e2087cdb2e9bb93d25f98f9defc8
 Description: Smart Auto Scroll & Faster Scrolling on all apps .
 Name: AutoScroll
 Author: pxcex
-SileoDepiction: https://BekEs-505.github.io/depictions/com.pxcex.autoscroll/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.pxcex.autoscroll/index.html
+Icon: https://github.com/F0rd0w/f0rd0w.github.io/blob/main/depictions/web/com.f0rd0w.sample/screenshots/AutoScroll@99x.png?raw=true
+SileoDepiction: https://bekes-505.github.io/depictions/com.pxcex.autoscroll/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.pxcex.autoscroll/index.html
 
 Package: com.qiop1379.swipeextenderx
 Architecture: iphoneos-arm64
@@ -2485,13 +2657,14 @@ Description: Reinvent your keyboard with this full remake of the legendary Swipe
 Tag: compatible_min::ios14.0
 Author: MiRO <tweaks_support@miro92.com>
 Name: SwipeExtenderX
-SileoDepiction: https://BekEs-505.github.io/depictions/com.qiop1379.swipeextenderx/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.qiop1379.swipeextenderx/index.html
+Icon: https://img.chariz.cloud/icon/swipeextenderx/icon@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.qiop1379.swipeextenderx/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.qiop1379.swipeextenderx/index.html
 
 Package: com.randy420.taidependsother
 Architecture: iphoneos-arm64
 Version: 0.6
-Section: Tweaks
+Section: System
 Maintainer: Randy420 <randy.skinner@hotmail.com>
 Installed-Size: 0
 Depends: ca-certificates, clang, coreutils, curl, dpkg, git, grep, ldid, make, odcctools, perl, com.bingner.plutil, rsync, xz
@@ -2508,13 +2681,13 @@ Description: dependencies for all other jailbreaks
 Tag: role::hacker
 Name: Theos Auto Installer Dependencies for All Other Jailbreaks
 Author: Randy420 <randy.skinner@hotmail.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.randy420.taidependsother/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.randy420.taidependsother/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.randy420.taidependsother/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.randy420.taidependsother/index.html
 
 Package: com.randy420.tools
 Architecture: iphoneos-arm64
 Version: 2.3.9
-Section: Tweaks
+Section: System
 Maintainer: Randy420 <randy.skinner@hotmail.com>
 Installed-Size: 2392
 Depends: firmware (<= 15.0) | cy+cpu.arm64v8 | oldabi-xina | oldabi
@@ -2531,13 +2704,13 @@ Tag: role::hacker
 name: 420 Tools
 author: Randy420 <randy.skinner@hotmail.com>
 depiction: https://Randy-420.GitHub.io/depic/420Tools.html
-SileoDepiction: https://BekEs-505.github.io/depictions/com.randy420.tools/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.randy420.tools/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.randy420.tools/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.randy420.tools/index.html
 
 Package: com.rowandesign.morandi
 Architecture: iphoneos-arm64
 Version: 1.1.0
-Section: Tweaks
+Section: Themes
 Maintainer: Rowandesign
 Depends: com.anemonetheming.anemone | com.spark.snowboard
 Filename: ./debs/com.rowandesign.morandi_1.1.0_iphoneos-arm64.deb
@@ -2549,8 +2722,8 @@ SHA512: 2da654390daa5156660593d23adb900a9483bd4f429a3882513baf6c7042851f1963f4c7
 Description: Morandi - Pay tribute to my favorite painter
 Name: Morandi
 Author: Rowandesign
-SileoDepiction: https://BekEs-505.github.io/depictions/com.rowandesign.morandi/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.rowandesign.morandi/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.rowandesign.morandi/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.rowandesign.morandi/index.html
 
 Package: com.rpgfarm.a-font
 Architecture: iphoneos-arm64
@@ -2568,8 +2741,8 @@ SHA512: 7483e1d119a736890323faec8b0838ad9818492fb790083afb3692ac15a1d6fab414a31c
 Description: Change your font!
 Name: A-Font
 Author: Baw Appie <pp121324@gmail.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/com.rpgfarm.a-font/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.rpgfarm.a-font/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.rpgfarm.a-font/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.rpgfarm.a-font/index.html
 
 Package: com.ryannair05.cylinder
 Architecture: iphoneos-arm64
@@ -2588,8 +2761,9 @@ Description: Make your icons dance
 Tag: compatible_min::ios11.0
 Author: Ryan Nair <ryannairtweaks@gmail.com>
 Name: Cylinder Reborn
-SileoDepiction: https://BekEs-505.github.io/depictions/com.ryannair05.cylinder/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.ryannair05.cylinder/index.html
+Icon: https://img.chariz.cloud/icon/cylinder-reborn/icon@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.ryannair05.cylinder/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.ryannair05.cylinder/index.html
 
 Package: com.saihgupr.remotecompanion
 Architecture: iphoneos-arm64
@@ -2607,9 +2781,10 @@ SHA256: c24859cd0d8f1a4d77fcfe48ced297e80271564c601c39642be7328d610a70ed
 SHA512: 78f30e5d0aa80a13fa361c53c645fe82185a65e4167ca27bf96621bb91ad98d9e32e58ec6be6da684f35f1a963dc3ed720b3452e79340cba18dcae04bf3beefa
 Description: A modern Activator replacement for rootless and rootful jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands. Supports arm64 and arm64e devices across iOS 14+. https://github.com/saihgupr/RemoteCompanion
 Name: RemoteCompanion
+Icon: https://saihgupr.github.io/remotecompanion/CydiaIcon.png
 Author: Saihgupr
-SileoDepiction: https://BekEs-505.github.io/depictions/com.saihgupr.remotecompanion/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.saihgupr.remotecompanion/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.saihgupr.remotecompanion/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.saihgupr.remotecompanion/index.html
 
 Package: com.spark.laetus
 Architecture: iphoneos-arm64
@@ -2627,13 +2802,13 @@ SHA512: dc4aa1b8cdb4975393dfe70ff006fc0229531825bb2d774e08bf5232277ff4a733c8f3e6
 Description: Unparalleled Keyboard Customisation
 Name: Laetus
 Author: Spark
-SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.laetus/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.spark.laetus/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.spark.laetus/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.spark.laetus/index.html
 
 Package: com.spark.libsparkapplist
 Architecture: iphoneos-arm64
 Version: 1.1.0~rootless
-Section: Tweaks
+Section: System
 Maintainer: Spark
 Installed-Size: 408
 Filename: ./debs/com.spark.libsparkapplist_1.1.0~rootless_iphoneos-arm64.deb
@@ -2646,16 +2821,16 @@ Description: AppList alternative
 Tag: role::developer
 name: libSparkAppList
 author: Spark
-SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.libsparkapplist/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.spark.libsparkapplist/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.spark.libsparkapplist/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.spark.libsparkapplist/index.html
 
 Package: com.spark.libsparkcolourpicker
 Architecture: iphoneos-arm64
 Version: 1.0.3-rootless
-Section: Tweaks
+Section: System
 Maintainer: Spark
 Installed-Size: 424
-Depends: 
+Depends:
 Filename: ./debs/com.spark.libsparkcolourpicker_1.0.3-rootless_iphoneos-arm64.deb
 Size: 71040
 MD5sum: 2d6f2707d84e95f56a6f52402aa72996
@@ -2666,13 +2841,13 @@ Description: Simple to implement, simple to use colour picker library. Built by 
 Tag: role::developer
 Name: libsparkcolourpicker
 Author: Spark
-SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.libsparkcolourpicker/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.spark.libsparkcolourpicker/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.spark.libsparkcolourpicker/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.spark.libsparkcolourpicker/index.html
 
 Package: com.spark.snowboard.masks
 Architecture: iphoneos-arm64
 Version: 1.2.2-Beta2-rootless
-Section: Tweaks
+Section: SnowBoard Extensions
 Maintainer: Spark
 Installed-Size: 340
 Depends: mobilesubstrate, com.spark.snowboard (>= 1.2.100)
@@ -2685,13 +2860,13 @@ SHA512: 8dcd7d032aee513271f6313252da7628e6064855eb929bb0e9a6a97d40c6879f7f5aa802
 Description: Icon masks for SnowBoard
 author: Spark
 name: SnowBoard Icon Masks Extension
-SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.masks/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.masks/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.spark.snowboard.masks/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.spark.snowboard.masks/index.html
 
 Package: com.spark.snowboard.ui
 Architecture: iphoneos-arm64
 Version: 2.0.6
-Section: Tweaks
+Section: SnowBoard Extensions
 Maintainer: Spark
 Installed-Size: 760
 Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
@@ -2704,8 +2879,30 @@ SHA512: 37abf75b86e50185efb9f84912fddfa4b29c587d29fc8c2cbcd405fe201a1c6f99b295a4
 Description: UI Extension for SnowBoard
 Name: SnowBoard UI Extension
 Author: Spark
-SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.ui/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.ui/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.spark.snowboard.ui/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.spark.snowboard.ui/index.html
+
+Package: com.spark.snowboard
+Architecture: iphoneos-arm64
+Version: 1.5.37-Beta4-rootless
+Section: Tweaks
+Maintainer: Spark
+Installed-Size: 3268
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Depends: mobilesubstrate, preferenceloader
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Filename: ./debs/com.spark.snowboard_1.5.37-Beta4-rootless_iphoneos-arm64.deb
+Size: 1128570
+MD5sum: a7239a85eee273dc2f297878702a97b8
+SHA1: 1b3e80eb10ea03f6ed54f23262789ef37aa02656
+SHA256: 21c4686ced56eede121bc91efcaae27dc2c553857b565351361cd1ae772929d0
+SHA512: 5e49fe7b35fde5b469e70ca27e8ccd383278548c685ab3c86814a28f87c8df245038a96ab3617e6bd8aa35a0ad0f524912657b7b133aef6689adb0433f11b660
+Description: Snowboard theming engine
+Name: SnowBoard
+Author: Spark & Dennis D. Bednarz
+SileoDepiction: https://bekes-505.github.io/depictions/com.spark.snowboard/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.spark.snowboard/index.html
 
 Package: com.spark.snowboard
 Architecture: iphoneos-arm64
@@ -2727,13 +2924,13 @@ SHA512: 19810d20fc819852d0e89295b45014e7da4a9748bc09429b141a224e014c25c32a7758cf
 Description: Snowboard theming engine
 Name: SnowBoard
 Author: Spark & Dennis D. Bednarz
-SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.spark.snowboard/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.spark.snowboard/index.html
 
 Package: com.sparklechan.swifty
 Architecture: iphoneos-arm64
 Version: 1.6
-Section: Tweaks
+Section: Utilities
 Maintainer: FCCT
 Depends: swift, clang, ldid
 Conflicts: com.sparklechan.sparkkit
@@ -2747,13 +2944,13 @@ Description: Full fledged Xcode-like IDE for iOS
 Tag: role::hacker
 Name: FridaCodeManager
 Author: FCCT
-SileoDepiction: https://BekEs-505.github.io/depictions/com.sparklechan.swifty/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.sparklechan.swifty/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.sparklechan.swifty/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.sparklechan.swifty/index.html
 
 Package: com.t4mag0.vidgrab
 Architecture: iphoneos-arm64
 Version: 1.3.6c
-Section: Tweaks
+Section: Applications
 Maintainer: T4MAG0
 Installed-Size: 95029
 Filename: ./debs/com.t4mag0.vidgrab_1.3.6c_iphoneos-arm64.deb
@@ -2766,13 +2963,13 @@ Homepage: https://github.com/iamjhe08/VidGrab
 Description: Download videos from YouTube and other sites. Paste a link or use the built-in browser.
 Name: VidGrab
 Author: T4MAG0
-SileoDepiction: https://BekEs-505.github.io/depictions/com.t4mag0.vidgrab/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.t4mag0.vidgrab/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.t4mag0.vidgrab/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.t4mag0.vidgrab/index.html
 
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64
 Version: 5.0.1-6
-Section: Tweaks
+Section: Utilities
 Maintainer: TIGI Software
 Installed-Size: 32472
 Depends: firmware (>= 15.0)
@@ -2787,8 +2984,8 @@ SHA512: e3e3b2b63bd7b130a78a210f77a62d3b12d46ac2a8aba153139ba8eb03529356beb6f3ae
 Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
 Name: Filza File Manager 64-bit
 Author: TIGI Software
-SileoDepiction: https://BekEs-505.github.io/depictions/com.tigisoftware.filza64bit/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.tigisoftware.filza64bit/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.tigisoftware.filza64bit/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.tigisoftware.filza64bit/index.html
 
 Package: com.turkbro.waimmortal.lite
 Architecture: iphoneos-arm64
@@ -2808,8 +3005,8 @@ SHA512: 7652b41178e81938c82aeaa04c6af5d1f8d5dfebef248b59c2971b7385f73f99355d32b6
 Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootless jailbreaks (iOS 15-18)
 Name: WAImmortal Lite
 Author: turkbro
-SileoDepiction: https://BekEs-505.github.io/depictions/com.turkbro.waimmortal.lite/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.turkbro.waimmortal.lite/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.turkbro.waimmortal.lite/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.turkbro.waimmortal.lite/index.html
 
 Package: com.turkbro.waimmortal
 Architecture: iphoneos-arm64
@@ -2829,8 +3026,8 @@ SHA512: e8f6bb78a8c6f1029e6ebc3f3e64f7e9857a60d8b3d53b5cd7a38182b380a06cad27b5c0
 Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
 Name: WAImmortal
 Author: turkbro
-SileoDepiction: https://BekEs-505.github.io/depictions/com.turkbro.waimmortal/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.turkbro.waimmortal/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.turkbro.waimmortal/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.turkbro.waimmortal/index.html
 
 Package: com.udevs.dockx
 Architecture: iphoneos-arm64
@@ -2849,8 +3046,9 @@ SHA512: 0d15c09172dc74496cd40ffdd6c9ff67fc6992ea8a5260c1dcacd934a6ec184d8a19d5da
 Description: Pasteboard shortcuts on your keyboard dock!
 Name: DockX
 Author: udevs
-SileoDepiction: https://BekEs-505.github.io/depictions/com.udevs.dockx/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.udevs.dockx/index.html
+Icon: https://udevsharold.github.io/repo/depictions/com.udevs.dockx/icon/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.udevs.dockx/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.udevs.dockx/index.html
 
 Package: com.yan.ring
 Architecture: iphoneos-arm64
@@ -2868,8 +3066,9 @@ SHA512: ef29244593e5f7fd755d1a973c7b0c363ff90b169e0a767adcb6025677794d9b43915161
 Description: Effortlessly manage your ringer volume!
 Name: Ring
 Author: yan
-SileoDepiction: https://BekEs-505.github.io/depictions/com.yan.ring/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.yan.ring/index.html
+Icon: https://yandevelop.github.io/assets/icons/ring/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.yan.ring/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.yan.ring/index.html
 
 Package: com.yourepo.b4db1r3r3p0.allrounddit
 Architecture: iphoneos-arm64
@@ -2890,14 +3089,14 @@ SHA512: 895a02a53db329a1ab724ec5be41bae077faaf38d4f1f061c8cef8ddb98898867517cd6b
 Description: Configurable Reddit enhancements: ad-free feeds and posts, persistent subreddit hiding, color-coded comments, deleted-comment recovery, an optional floating tab bar, global video speed, and original-media sharing. Uses runtime capability checks for current and future Reddit releases.
 Name: AllRounddit
 Author: b4db1r3
-SileoDepiction: https://BekEs-505.github.io/depictions/com.yourepo.b4db1r3r3p0.allrounddit/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.yourepo.b4db1r3r3p0.allrounddit/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.yourepo.b4db1r3r3p0.allrounddit/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.yourepo.b4db1r3r3p0.allrounddit/index.html
 
 Package: com.yourepo.b4db1r3r3p0.reprovisionrebornagain
 Architecture: iphoneos-arm64
 Version: 0.8.5
 Priority: optional
-Section: Tweaks
+Section: Utilities
 Maintainer: Soh Satoh, b4db1r3
 Provides: jp.soh.reprovision
 Depends: firmware (>= 15.0), uikittools
@@ -2916,8 +3115,9 @@ Description: Re-sign applications directly on your rootless jailbroken device
  provisioning-profile handling for iOS 15 and newer.
 Name: ReProvision Reborn… Again
 Author: Soh Satoh, Matt Clarke
-SileoDepiction: https://BekEs-505.github.io/depictions/com.yourepo.b4db1r3r3p0.reprovisionrebornagain/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.yourepo.b4db1r3r3p0.reprovisionrebornagain/index.html
+Icon: file:///var/jb/Applications/ReProvision.app/AppIcon60x60@2x.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.yourepo.b4db1r3r3p0.reprovisionrebornagain/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.yourepo.b4db1r3r3p0.reprovisionrebornagain/index.html
 
 Package: dev.iamr.ipixeldev.fb
 Architecture: iphoneos-arm64
@@ -2935,8 +3135,8 @@ SHA512: ec2c7dd6e8e4eac0dc25c701df43424dfc1cdac8bdf9921d752dd09a245b4dbac9723ed6
 Description: iPixel-FB by iPixelDev, Facebook tweaks in one dylib: no ads or suggested posts, Reels and story downloads, anonymous stories, hide Reels/PYMK, OLED, copy text, Marketplace ad blocking. No Substrate needed. GPL-3.0.
 Name: iPixel-FB
 Author: iPixelDev
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.fb/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.fb/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.fb/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.fb/index.html
 
 Package: dev.iamr.ipixeldev.ig
 Architecture: iphoneos-arm64
@@ -2955,8 +3155,8 @@ Homepage: https://github.com/ipixeldev
 Description: iPixel-IG by iPixelDev: Instagram tweak with no Cydia Substrate dependency.
 Name: iPixel-IG
 Author: iPixelDev
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.ig/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.ig/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.ig/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.ig/index.html
 
 Package: dev.iamr.ipixeldev.sc
 Architecture: iphoneos-arm64
@@ -2974,8 +3174,8 @@ SHA512: b920e83d7d8382c2bfe28781254ea45f4f71efc0b75dd558e1ea40f1bc81650d3cadecbb
 Description: iPixel-SC by iPixelDev: Snapchat features in one dylib: no screenshot or screen-record alerts, hidden typing and read receipts, unopened snaps, hidden story views, save button, send from Photos, keep chats and deleted messages, fake location. No Substrate needed.
 Name: iPixel-SC
 Author: iPixelDev
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.sc/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.sc/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.sc/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.sc/index.html
 
 Package: dev.iamr.ipixeldev.sp
 Architecture: iphoneos-arm64
@@ -2993,8 +3193,8 @@ SHA512: 871847da8e1b1ed2568cffcf080384b9d7f6ef1a457221671064700a69b3b3eacd9a56b9
 Description: iPixel-SP by iPixelDev: Spotify Premium features (EeveeSpotify's patch, ported to Objective-C), ad and sign-out blocking, LRCLIB lyrics and no monthly lyrics limit, sideload fixes. No Substrate or Orion needed. GPL-3.0.
 Name: iPixel-SP
 Author: iPixelDev
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.sp/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.sp/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.sp/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.sp/index.html
 
 Package: dev.iamr.ipixeldev.tt
 Architecture: iphoneos-arm64
@@ -3012,8 +3212,8 @@ SHA512: 6033551ec7a6a5ec548449df613d892d482182a7f98e32ad7e7d47cc9e9ee70aaacf8f3d
 Description: iPixel-TT by iPixelDev: TikTok features in one dylib: no ads, downloads without watermark, auto scroll, hide UI, confirmations, content country, HD upload, progress bar, default speed, privacy and chat tools. No Substrate needed.
 Name: iPixel-TT
 Author: iPixelDev
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.tt/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.tt/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.tt/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.tt/index.html
 
 Package: dev.iamr.ipixeldev.wa
 Architecture: iphoneos-arm64
@@ -3031,8 +3231,8 @@ SHA512: 0f25b08b612c40ef5fa8a886122d00adc22e027f986346902b202ece3756de14555d06b6
 Description: iPixel-WA by iPixelDev, WhatsApp tweaks in one dylib: hide blue ticks, typing, online and status seen; keep messages and statuses deleted for everyone with a log; save statuses, view-once media and profile pictures; confirm calls; custom tick colours; iPad support. No Substrate needed. GPL-3.0.
 Name: iPixel-WA
 Author: iPixelDev
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.wa/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.wa/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.wa/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.wa/index.html
 
 Package: dev.iamr.ipixeldev.x
 Architecture: iphoneos-arm64
@@ -3050,8 +3250,8 @@ SHA512: e780cb53f9478b4d19352b123436b2d0bf477055a3d4aa410316cc55098bca1b16f615cb
 Description: iPixel-X by iPixelDev: one dylib for X (Twitter). No Substrate needed.
 Name: iPixel-X
 Author: iPixelDev
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.x/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev.x/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.x/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev.x/index.html
 
 Package: dev.iamr.ipixeldev
 Architecture: iphoneos-arm64
@@ -3069,8 +3269,8 @@ SHA512: 881c0f8fb2f29ea59012b4b303ea7c4517f3daeb56899826b6c99a6b3dfc0b5917be813e
 Description: iPixel-YT: ad blocking, downloads, player and feed options for YouTube, with one settings page in 6 languages.
 Name: iPixel-YT
 Author: iPixelDev
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.iamr.ipixeldev/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.iamr.ipixeldev/index.html
 
 Package: dev.objcmsgsend.iota.ar
 Architecture: iphoneos-arm64
@@ -3089,8 +3289,31 @@ SHA512: 19d0447b328227ecf6657ed3eaa911a036756d6a290d3af2c71a5004edf1efb15d62d072
 Description: A great Snapchat tweak 🥀.
 Name: iota arabic
 Author: objc_msgSend
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.objcmsgsend.iota.ar/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.objcmsgsend.iota.ar/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.objcmsgsend.iota.ar/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.objcmsgsend.iota.ar/index.html
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64
+Version: 0.3.3
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 14614
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified, ldid, launchctl
+Filename: ./debs/dev.px86.encore-lite_0.3.3_iphoneos-arm64.deb
+Size: 2530024
+MD5sum: 09f95848035b250c864a32a4f095e096
+SHA1: e801b7b17720a558017bd8b6b7702f68506e3ef2
+SHA256: 911e336d81b1d26c849751658847f44d1a31740e1f5768d741d5458677b35570
+SHA512: a61484fd65a67e6d17adbb40770d4e4d49772442bba95374e01bf12838eebeac79e5b9a5b0a959f33ce233a2eb9de565c50acb80fe000554df3a4a5806d978eb
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+SileoDepiction: https://bekes-505.github.io/depictions/dev.px86.encore-lite/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.px86.encore-lite/index.html
 
 Package: dev.ry7yy.jedbo
 Architecture: iphoneos-arm64
@@ -3109,8 +3332,8 @@ Homepage: RY7YY
 Description: Customizing the Jodel app
 Name: JedBo
 Author: RY7YY
-SileoDepiction: https://BekEs-505.github.io/depictions/dev.ry7yy.jedbo/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/dev.ry7yy.jedbo/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/dev.ry7yy.jedbo/depiction.json
+Depiction: https://bekes-505.github.io/depictions/dev.ry7yy.jedbo/index.html
 
 Package: eg.anubistweaks.igflag
 Architecture: iphoneos-arm64
@@ -3128,8 +3351,9 @@ SHA512: 36893725fd469c2cb957084cd919b6b58a1dbf82a71517d394ed9af49065275c14678812
 Description: Shows the "Account based in" flag on Instagram profiles, posts and Reels, with an account info card
 Name: IGFlag
 Author: AnubisTweaks
-SileoDepiction: https://BekEs-505.github.io/depictions/eg.anubistweaks.igflag/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/eg.anubistweaks.igflag/index.html
+Icon: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/icons/igflag/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/eg.anubistweaks.igflag/depiction.json
+Depiction: https://bekes-505.github.io/depictions/eg.anubistweaks.igflag/index.html
 
 Package: eg.anubistweaks.tikflag
 Architecture: iphoneos-arm64
@@ -3147,8 +3371,9 @@ SHA512: 649c0b2055f7f6682540d77aa4ed34179c2888c823ec30a085d10623a0c710a67dbd2602
 Description: Shows the account region flag on TikTok profiles, with an account info card
 Name: TikFlag
 Author: AnubisTweaks
-SileoDepiction: https://BekEs-505.github.io/depictions/eg.anubistweaks.tikflag/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/eg.anubistweaks.tikflag/index.html
+Icon: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/icons/tikflag/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/eg.anubistweaks.tikflag/depiction.json
+Depiction: https://bekes-505.github.io/depictions/eg.anubistweaks.tikflag/index.html
 
 Package: eg.anubistweaks.xflag
 Architecture: iphoneos-arm64
@@ -3166,8 +3391,9 @@ SHA512: f04d0094917f01f474c486433450df6a89b815d6d5896b6349eeac57c7b780033c853923
 Description: Display account flag information on X profiles
 Name: XFlag
 Author: AnubisTweaks
-SileoDepiction: https://BekEs-505.github.io/depictions/eg.anubistweaks.xflag/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/eg.anubistweaks.xflag/index.html
+Icon: https://raw.githubusercontent.com/AnubisTweaks/AnubisTweaks.github.io/main/assets/icons/xflag/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/eg.anubistweaks.xflag/depiction.json
+Depiction: https://bekes-505.github.io/depictions/eg.anubistweaks.xflag/index.html
 
 Package: com.7md.iqface
 Architecture: iphoneos-arm64
@@ -3186,8 +3412,9 @@ Homepage: https://t.me/r71il
 Description: best Tweak for Facebook
 Name: iQFace
 Author: 7md
-SileoDepiction: https://BekEs-505.github.io/depictions/com.7md.iqface/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.7md.iqface/index.html
+Icon: file:///var/jb/Library/Application Support/iQFace.bundle/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.7md.iqface/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.7md.iqface/index.html
 
 Package: com.7md.iqgram
 Architecture: iphoneos-arm64
@@ -3206,8 +3433,8 @@ Homepage: https://t.me/r71il
 Description: best Tweak for Instagram
 Name: iQGram
 Author: 7md
-SileoDepiction: https://BekEs-505.github.io/depictions/com.7md.iqgram/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.7md.iqgram/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.7md.iqgram/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.7md.iqgram/index.html
 
 Package: com.7md.iqtelegram
 Architecture: iphoneos-arm64
@@ -3226,8 +3453,8 @@ Homepage: https://t.me/r71il
 Description: best Tweak for Telegram
 Name: iQTele
 Author: 7md
-SileoDepiction: https://BekEs-505.github.io/depictions/com.7md.iqtelegram/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.7md.iqtelegram/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/com.7md.iqtelegram/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.7md.iqtelegram/index.html
 
 Package: com.7md.iqtube
 Architecture: iphoneos-arm64
@@ -3246,13 +3473,14 @@ Homepage: https://t.me/r71il
 Description: best Tweak for YouTube
 Name: iQTube
 Author: 7md
-SileoDepiction: https://BekEs-505.github.io/depictions/com.7md.iqtube/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.7md.iqtube/index.html
+Icon: file:///var/jb/Library/Application Support/iQTube.bundle/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/com.7md.iqtube/depiction.json
+Depiction: https://bekes-505.github.io/depictions/com.7md.iqtube/index.html
 
 Package: io.hsl.laetus3-rootless
 Architecture: iphoneos-arm64
 Version: 1.0.3
-Section: Tweaks
+Section: Themes (Laetus)
 Maintainer: happysolucki <happysolucki@outlook.com>
 Depends: firmware (>=13.0)
 Filename: ./debs/io.hsl.laetus3-rootless_1.0.3_iphoneos-arm64.deb
@@ -3265,10 +3493,11 @@ Homepage: https://alo.works/
 Description: A modern laetus theme.
 Name: HSL Laetus 3
 ModernDepiction: https://alo.works/depiction/native/io.hsl.laetus3-rootless.json
+Icon: https://alo.works/assets/io.hsl.laetus3-rootless/icon.png
 Tags: compatible_min::ios13.0, compatible_max::ios16.6.1
 Author: happysolucki <happysolucki@outlook.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/io.hsl.laetus3-rootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/io.hsl.laetus3-rootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/io.hsl.laetus3-rootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/io.hsl.laetus3-rootless/index.html
 
 Package: ios.nqt1195.ccwifijoin
 Architecture: iphoneos-arm64
@@ -3286,13 +3515,13 @@ SHA512: 4792401c1a2c74061470c5c108dc5ede4374343c43e1aa5d4e97c9d34347e9b95d09042d
 Description: Show Mac Address, WiFi RSSI & Join Network From ControlCenter!
 Name: CCWiFiJoin
 Author: nqt1195
-SileoDepiction: https://BekEs-505.github.io/depictions/ios.nqt1195.ccwifijoin/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/ios.nqt1195.ccwifijoin/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/ios.nqt1195.ccwifijoin/depiction.json
+Depiction: https://bekes-505.github.io/depictions/ios.nqt1195.ccwifijoin/index.html
 
 Package: kr.xsf1re.vnodebypass
 Architecture: iphoneos-arm64
 Version: 0.4.6-Next
-Section: Tweaks
+Section: System
 Maintainer: alias20, LF, AD
 Depends: firmware (>= 15.0), firmware (<< 17.0), com.opa334.ccsupport, libkrw0-dopamine (>= 2.0)
 Filename: ./debs/kr.xsf1re.vnodebypass_0.4.6-Next_iphoneos-arm64.deb
@@ -3304,8 +3533,9 @@ SHA512: a0b315c997508042f4a796f046b6b5301b965607f0839f69a5be0ea1e13dd10b8525db87
 Description: Ẩn dấu vết jailbreak và vượt qua các cơ chế phát hiện. Tự động cấu hình đường dẫn và khắc phục các vấn đề tàn dư sau khi gỡ cài đặt. Tương thích với môi trường jailbreak Dopamine Rootless. Quá trình cài đặt lần đầu có thể mất thêm chút thời gian do cấu hình đường dẫn — xin vui lòng kiên nhẫn! ～(づ￣ 3￣)づ
 Author: XsF1re, ichitaso, level3tjg, LF, AD
 Name: Vnodebypass-next (Rootless)
-SileoDepiction: https://BekEs-505.github.io/depictions/kr.xsf1re.vnodebypass/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/kr.xsf1re.vnodebypass/index.html
+Icon: https://raw.githubusercontent.com/ichitaso/vnodebypass_theme/main/layout/Library/Themes/vnodebypass.theme/Icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/kr.xsf1re.vnodebypass/depiction.json
+Depiction: https://bekes-505.github.io/depictions/kr.xsf1re.vnodebypass/index.html
 
 Package: me.tomt000.copylog
 Architecture: iphoneos-arm64
@@ -3324,8 +3554,8 @@ SHA512: 9d124b18cd4181fd04477bef5198b016dee063a5491ff0a2d0eeef552a4947b03c8b028a
 Description: Clipboard history manager for iOS!
 Name: CopyLog
 Author: TomT000
-SileoDepiction: https://BekEs-505.github.io/depictions/me.tomt000.copylog/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/me.tomt000.copylog/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/me.tomt000.copylog/depiction.json
+Depiction: https://bekes-505.github.io/depictions/me.tomt000.copylog/index.html
 
 Package: me.tomt000.stageduo
 Architecture: iphoneos-arm64
@@ -3343,8 +3573,8 @@ SHA512: e881d623bd09f9df03a673ab34d7780e2cb8208842024089ac73adf21f719dc2cfad5ebc
 Description: Stage Manager Reimagined for iPhone
 Name: Dynamic Stage
 Author: tomt000
-SileoDepiction: https://BekEs-505.github.io/depictions/me.tomt000.stageduo/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/me.tomt000.stageduo/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/me.tomt000.stageduo/depiction.json
+Depiction: https://bekes-505.github.io/depictions/me.tomt000.stageduo/index.html
 
 Package: net.ajbbo.acinsta
 Architecture: iphoneos-arm64
@@ -3362,8 +3592,8 @@ SHA512: 88be3e122cad78e8fab1c71eb4be9ab484a9a1dfa74b30e7080025ba406d9b07e183179f
 Description: An awesome ACInsta tweak!
 Name: ACInsta
 Author: aJBboCydia
-SileoDepiction: https://BekEs-505.github.io/depictions/net.ajbbo.acinsta/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.ajbbo.acinsta/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.ajbbo.acinsta/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.ajbbo.acinsta/index.html
 
 Package: net.ajbbo.acjodel
 Architecture: iphoneos-arm64
@@ -3381,8 +3611,8 @@ SHA512: e65f0548708d1e2506c0f40d0952fe127e303e55bf1b787499d9f216aa47c2ea6d3440eb
 Description: An awesome MobileSubstrate tweak!
 Name: ACJodel
 Author: aJBboCydia
-SileoDepiction: https://BekEs-505.github.io/depictions/net.ajbbo.acjodel/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.ajbbo.acjodel/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.ajbbo.acjodel/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.ajbbo.acjodel/index.html
 
 Package: net.ajbbo.acthreads
 Architecture: iphoneos-arm64
@@ -3400,8 +3630,8 @@ SHA512: 98cf5d1b676c63574e713b090b6591680bb0b4785a5b908f65e50213a6fca85aaf068ba5
 Description: An awesome MobileSubstrate tweak!
 Name: ACThreads
 Author: aJBboCydia
-SileoDepiction: https://BekEs-505.github.io/depictions/net.ajbbo.acthreads/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.ajbbo.acthreads/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.ajbbo.acthreads/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.ajbbo.acthreads/index.html
 
 Package: net.ajbbo.actiktok
 Architecture: iphoneos-arm64
@@ -3419,8 +3649,8 @@ SHA512: 3ce192c9f25e490279d0d8d338e534a0c0765503892eb7428d1e04e2d1841cbf4371f7c3
 Description: An awesome ACTikTok tweak!
 Name: ACTikTok
 Author: aJBboCydia
-SileoDepiction: https://BekEs-505.github.io/depictions/net.ajbbo.actiktok/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.ajbbo.actiktok/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.ajbbo.actiktok/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.ajbbo.actiktok/index.html
 
 Package: net.limneos.answeringmachinex-rootless
 Architecture: iphoneos-arm64
@@ -3439,8 +3669,8 @@ SHA512: 1a8d3b61f6c69d2b4abe627adfe8f621f9407c2e6c0c41e62be65d89bba3998909849bde
 Description: AnsweringMachine XS (iOS 11 to 18)
 Name: AnsweringMachine XS (rootless)
 Author: Elias Limneos <limneoselias@gmail.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/net.limneos.answeringmachinex-rootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.limneos.answeringmachinex-rootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.limneos.answeringmachinex-rootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.limneos.answeringmachinex-rootless/index.html
 
 Package: net.limneos.audiorecorderxs-rootless
 Architecture: iphoneos-arm64
@@ -3461,8 +3691,8 @@ Description: Most Advanced iOS Call Recorder Ever!
 Name: AudioRecorder XS (rootless) (iOS 12 to 26)
 Author: Elias Limneos <limneoselias@gmail.com>
 MainLibMD5: 2bd89895e747af47790b0eb2f6bac296
-SileoDepiction: https://BekEs-505.github.io/depictions/net.limneos.audiorecorderxs-rootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.limneos.audiorecorderxs-rootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.limneos.audiorecorderxs-rootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.limneos.audiorecorderxs-rootless/index.html
 
 Package: net.limneos.bioprotectxs-rootless
 Architecture: iphoneos-arm64
@@ -3480,10 +3710,11 @@ SHA256: b8a23e07a5720709c1cbd9acf2f3a3a93da674883816b3290b71cd1b0ab6efda
 SHA512: 9d74a35b271293765003c8ec87dbec698ae477350faae3c29febc8a080a228a3d1ebc64f49c8afe9c7f4b25b417392e4048769c6f244f82d2cec521f20c7d69c
 Description: Protect your apps with Touch/Face ID!
 Name: BioProtect (rootless) (iOS 14 to 18)
+Icon: file:///Library/PreferenceBundles/BioProtectPrefs.bundle/BioProtect.png
 Author: Elias Limneos <limneoselias@gmail.com>
 MainLibMD5: 11a31f2c14af96f0ee846d1e06d5cfd0
-SileoDepiction: https://BekEs-505.github.io/depictions/net.limneos.bioprotectxs-rootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.limneos.bioprotectxs-rootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.limneos.bioprotectxs-rootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.limneos.bioprotectxs-rootless/index.html
 
 Package: net.limneos.libbulletin
 Architecture: iphoneos-arm64
@@ -3501,8 +3732,8 @@ SHA512: 25d6730135cdd79e89ff3d625557e161eb2a0dbbb339ce0606b036b9e45f0ed3ab9aa798
 Description: Simple library that displays bulletins
 Name: libbulletin
 Author: Elias Limneos
-SileoDepiction: https://BekEs-505.github.io/depictions/net.limneos.libbulletin/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.limneos.libbulletin/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.limneos.libbulletin/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.limneos.libbulletin/index.html
 
 Package: net.limneos.livecalltranslator
 Architecture: iphoneos-arm64
@@ -3520,9 +3751,10 @@ SHA256: e4b09c5b3a08d13b730f7f8c526eefdc83927302416964d58da5554ad3a2707f
 SHA512: 066fc52cf62f77d1916e1e12fa5573f7c34638ff46e2fe1718d94d8f7a7562a18c2829348d0335ace07e13ff3c0387f5200dce70dee205d5fb3d051282044dd9
 Description: Translate your voice over a call live!
 Name: Live Call Translator
+Icon: file:///Library/PreferenceBundles/LiveCallTranslator.bundle/icon@3x.png
 Author: Elias Limneos <limneoselias@gmail.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/net.limneos.livecalltranslator/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.limneos.livecalltranslator/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.limneos.livecalltranslator/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.limneos.livecalltranslator/index.html
 
 Package: net.limneos.simpleactivationactions-rootless
 Architecture: iphoneos-arm64
@@ -3541,8 +3773,8 @@ Description: Simple Activation Actions
  Handles StatusBar actions for simple activation events
 Name: SimpleActivationActions (rootless)
 Author: Elias Limneos <limneoselias@gmail.com>
-SileoDepiction: https://BekEs-505.github.io/depictions/net.limneos.simpleactivationactions-rootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.limneos.simpleactivationactions-rootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.limneos.simpleactivationactions-rootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.limneos.simpleactivationactions-rootless/index.html
 
 Package: net.limneos.voicechangerx-rootless
 Architecture: iphoneos-arm64
@@ -3551,7 +3783,7 @@ Section: Tweaks
 Maintainer: Elias Limneos <limneoselias@gmail.com>
 Installed-Size: 1476
 Depends: mobilesubstrate, preferenceloader
-Conflicts: com.hackyouriphone.limneosos, com.pulandres.audiorecorderxs, com.pulandres.callbarxs, com.repo.xarold.com.audiorecorderxs, com.pulandres.bioprotectxs, net.pulandres.nfcwriterx, com.repo.xarold.com.nfcwriterx, com.pulandres.limneosos, com.repo.xarold.com.limneosos
+Conflicts:  com.hackyouriphone.limneosos, com.pulandres.audiorecorderxs, com.pulandres.callbarxs, com.repo.xarold.com.audiorecorderxs, com.pulandres.bioprotectxs, net.pulandres.nfcwriterx, com.repo.xarold.com.nfcwriterx, com.pulandres.limneosos, com.repo.xarold.com.limneosos
 Filename: ./debs/net.limneos.voicechangerx-rootless_2.4-136_iphoneos-arm64.deb
 Size: 247934
 MD5sum: d579aaebf322bf0acabcd91bb7e390f9
@@ -3560,10 +3792,11 @@ SHA256: 08b23675e53bcfbdbe7012516b2a366e869f9730c223a8d8c58cfab5c8ad8073
 SHA512: 7307c75e9422815c2f5d1bf9f4073514699b85ef97cb909a876af32f942ff45e607f38bd27d5c6532a1bf7ad1a56b825137320bb71a526c684b2640b07766580
 Description: Change your voice during a call!
 Name: VoiceChanger XS (iOS 11 to 18)
+Icon: file:///Library/PreferenceBundles/voicechanger.bundle/icon@2x.png
 Author: Elias Limneos <limneoselias@gmail.com>
 MainLibMD5: 673e3d50e6fa61e9a22d888b9013b537
-SileoDepiction: https://BekEs-505.github.io/depictions/net.limneos.voicechangerx-rootless/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/net.limneos.voicechangerx-rootless/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/net.limneos.voicechangerx-rootless/depiction.json
+Depiction: https://bekes-505.github.io/depictions/net.limneos.voicechangerx-rootless/index.html
 
 Package: pro.ikghd.pmp
 Architecture: iphoneos-arm64
@@ -3587,13 +3820,14 @@ Name: PMP
 Sponsor: thebigboss.org <http://thebigboss.org>
 Author: iKG_HD <ikg_hd@bk.ru>
 dev: ikghd
-SileoDepiction: https://BekEs-505.github.io/depictions/pro.ikghd.pmp/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/pro.ikghd.pmp/index.html
+Icon: https://repo.ikghd.me/assets/icons/pro.ikghd.pmp.png
+SileoDepiction: https://bekes-505.github.io/depictions/pro.ikghd.pmp/depiction.json
+Depiction: https://bekes-505.github.io/depictions/pro.ikghd.pmp/index.html
 
 Package: ru.rj.ftt
 Architecture: iphoneos-arm64
 Version: 1.4
-Section: Tweaks
+Section: Utilities
 Maintainer: Randy420 <randy.skinner@hotmail.com>
 Installed-Size: 1300
 Depends: mobilesubstrate, com.randy420.tools (>=2.3.7)
@@ -3606,13 +3840,18 @@ SHA256: ad0746ccac4ef7cd811e6f9a0d24eb7f5d7e61c10251e09b65a6d5c19301f4be
 SHA512: b0eae3ab668e33df2199bc2fb3dc9a6142b97f34a85d7b1a6046154ed98bf9c8225b63e2eb03f579296b2de02d5ce72edfbae08ff55cd8c308b2e8b0a6a326ff
 Homepage: https://theemeraldisle.family
 Description: First made by iPadkid358 - then updated by myself. Change Flex 3 patches into Theos projects using simple terminal commands.
-SileoDepiction: https://BekEs-505.github.io/depictions/ru.rj.ftt/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/ru.rj.ftt/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/ru.rj.ftt/depiction.json
+Depiction: https://bekes-505.github.io/depictions/ru.rj.ftt/index.html
+
+- Use 'ftt -?' For a full list of options.
+Name: Flex To Theos
+Depiction: https://Randy-420.GitHub.io/depic/ftt.html
+Author: ipad_kid_Randy420 <ipadkid358@gmail.com, randy.skinner@hotmail.com>
 
 Package: sa.ipapplus.autorepomanager
 Architecture: iphoneos-arm64
 Version: 1.1
-Section: Tweaks
+Section: scripts
 Maintainer: ipapplus
 Depends: apt-utils
 Filename: ./debs/sa.ipapplus.autorepomanager_1.1_iphoneos-arm64.deb
@@ -3625,13 +3864,13 @@ Description: is a collection of scripts for easily managing repositories through
 author: ipapplus
 icon: https://i.imgur.com/ZKCJQvf.jpeg
 name: AutoRepoManager
-SileoDepiction: https://BekEs-505.github.io/depictions/sa.ipapplus.autorepomanager/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/sa.ipapplus.autorepomanager/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/sa.ipapplus.autorepomanager/depiction.json
+Depiction: https://bekes-505.github.io/depictions/sa.ipapplus.autorepomanager/index.html
 
 Package: se.geometric.graphite
 Architecture: iphoneos-arm64
 Version: 2.0
-Section: Tweaks
+Section: Development
 Maintainer: CyPwn
 Installed-Size: 656
 Depends: firmware (>= 13.0), mobilesubstrate, firmware (<< 17.0)
@@ -3645,8 +3884,8 @@ SHA512: 4e5c21015282faf7dedf159659eae87e7398ecba21abb70dfa13847e7d7d2ea331e36e8e
 Description: powerful library for iOS development
 Name: Graphite Library
 Author: Geometric Software
-SileoDepiction: https://BekEs-505.github.io/depictions/se.geometric.graphite/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/se.geometric.graphite/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/se.geometric.graphite/depiction.json
+Depiction: https://bekes-505.github.io/depictions/se.geometric.graphite/index.html
 
 Package: se.geometric.lendmyphone5
 Architecture: iphoneos-arm64
@@ -3664,14 +3903,15 @@ SHA512: 64de667e09cd3c1323f7429e351eb9e6b6d3d0a96d97427812688903544400c180919eac
 Description: A true guest mode for iOS
 Name: LendMyPhone 5
 Author: Geometric Software
-SileoDepiction: https://BekEs-505.github.io/depictions/se.geometric.lendmyphone5/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/se.geometric.lendmyphone5/index.html
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/lendmyphone.png
+SileoDepiction: https://bekes-505.github.io/depictions/se.geometric.lendmyphone5/depiction.json
+Depiction: https://bekes-505.github.io/depictions/se.geometric.lendmyphone5/index.html
 
 Package: theos-dependencies
 Architecture: all
 Version: 0-1
 Priority: optional
-Section: Tweaks
+Section: Development
 Maintainer: Procursus Team <support@procurs.us>
 Installed-Size: 0
 Provides: org.theos.dependencies
@@ -3687,8 +3927,8 @@ SHA256: 7c65bd37785d2faa291c0232ea22b407e4d78702c13559fb8eadd3c24e99aa5f
 SHA512: a8c8766d0e577c0c85fc4e985722e6fa1d16bf8143fe82725066eacc0ca85582523140593b7fa79e32124b7deac5f19dfdc90e5017b65944afb19755731ce9ec
 Description: What Theos needs.
  This metapackage installs grep, rsync, unzip, git, perl, xz-utils, and the iOS Toolchain in one go.
-SileoDepiction: https://BekEs-505.github.io/depictions/theos-dependencies/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/theos-dependencies/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/theos-dependencies/depiction.json
+Depiction: https://bekes-505.github.io/depictions/theos-dependencies/index.html
 
 Package: tools.cydia.flex3
 Architecture: iphoneos-arm64
@@ -3707,8 +3947,8 @@ name: Flex 3 Beta98
 author: John Coates
 icon: https://repo.cypwn.xyz/assets/repo/Featured/flex3.png
 sileodepiction: https://tools4cydia.co/repo/txt/Flex3.json
-SileoDepiction: https://BekEs-505.github.io/depictions/tools.cydia.flex3/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/tools.cydia.flex3/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/tools.cydia.flex3/depiction.json
+Depiction: https://bekes-505.github.io/depictions/tools.cydia.flex3/index.html
 
 Package: twitter.nowesr1.location-spoofer
 Architecture: iphoneos-arm64
@@ -3726,8 +3966,9 @@ SHA512: f13a2e34cf236e66175d9cc731a1fda74ce649d12eae8f27e2b63916dd72b7f026139988
 Description: Spoof Location for WhatsApp
 Name: WALocationSpoofer
 Author: nowesr1
-SileoDepiction: https://BekEs-505.github.io/depictions/twitter.nowesr1.location-spoofer/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/twitter.nowesr1.location-spoofer/index.html
+Icon: https://raw.githubusercontent.com/nowesr1/WhatsApp-Location-Spoofer/refs/heads/main/Sileo/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/twitter.nowesr1.location-spoofer/depiction.json
+Depiction: https://bekes-505.github.io/depictions/twitter.nowesr1.location-spoofer/index.html
 
 Package: uk.551.wamsgfix
 Architecture: iphoneos-arm64
@@ -3746,8 +3987,8 @@ SHA512: 6220556b607c3e455fa7868b83ab84746cda333f97b73d0e5c6eb9605ed6f97810570606
 Description: Fixes ordinary messages stuck on one tick in WhatsApp Messenger 25.1.80 by sending a current reporting token version.
 Name: WAMsgFix
 Author: 551.UK
-SileoDepiction: https://BekEs-505.github.io/depictions/uk.551.wamsgfix/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/uk.551.wamsgfix/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/uk.551.wamsgfix/depiction.json
+Depiction: https://bekes-505.github.io/depictions/uk.551.wamsgfix/index.html
 
 Package: uk.invoxiplaygames.ahahah
 Architecture: iphoneos-arm64
@@ -3770,13 +4011,67 @@ name: Ah!Ah!Ah! 3.0 (iOS 6-13)
 sileodepiction: https://cydia.invoxiplaygames.uk/dp/ahahah.json
 icon: file:///Library/PreferenceBundles/AhAhAhPrefs.bundle/Icon.png
 depiction: http://cydia.invoxiplaygames.uk/dp/ahahah.php
-SileoDepiction: https://BekEs-505.github.io/depictions/uk.invoxiplaygames.ahahah/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/uk.invoxiplaygames.ahahah/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/uk.invoxiplaygames.ahahah/depiction.json
+Depiction: https://bekes-505.github.io/depictions/uk.invoxiplaygames.ahahah/index.html
+
+Package: uk.local.faceosversion
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK & Kernelrw
+Installed-Size: 632
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/uk.local.faceosversion_1.0.0_iphoneos-arm64.deb
+Size: 67892
+MD5sum: bde3738a450776075c449285cf7846a3
+SHA1: fe46de4880b6f23acfce5b155355859c583ae42a
+SHA256: 3ca249bff6bac374f8322960b1d4a7ad796ded43e564c3f44359a8874f133b5e
+SHA512: cab197ef7197cffeced59e30f8c323df601495679822b9f1a9f5bc9d4be56888c839bbb91c9edd06ab74e7156840c74db7cf5dff466573f4f442d0119786c222
+Description: Jailbreak tweak that spoofs iOS version identifiers within Facebook to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: FaceOSVersion
+SileoDepiction: https://bekes-505.github.io/depictions/uk.local.faceosversion/depiction.json
+Depiction: https://bekes-505.github.io/depictions/uk.local.faceosversion/index.html
+
+Package: uk.local.igosversion
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK & Kernelrw
+Installed-Size: 632
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/uk.local.igosversion_v1.0.0_iphoneos-arm64.deb
+Size: 73608
+MD5sum: 5c386635774e301a373f989fa60ddb41
+SHA1: d905714fbc748a78e3554661447f207e6efb7590
+SHA256: 172fec3588afe0199a6eee70b833535eeee633d548ea0954021a8db2d248055f
+SHA512: 026144859b88ac4bc46a40621e3de7b9abcee026b6371afc392b4eae5c02133c8c3993ee962701407683588ab6f377419cf0d832deefe0db635fab6e3dacd39f
+Description: Jailbreak tweak that spoofs iOS version identifiers within Instagram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: IGOSVersion
+SileoDepiction: https://bekes-505.github.io/depictions/uk.local.igosversion/depiction.json
+Depiction: https://bekes-505.github.io/depictions/uk.local.igosversion/index.html
+
+Package: uk.local.teleosversion
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: 551UK
+Installed-Size: 632
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: ./debs/uk.local.teleosversion_1.0.0_iphoneos-arm64.deb
+Size: 67924
+MD5sum: 52b2f5366cf57a6e6710c08358578f44
+SHA1: ff14e980b52860a58accd53c4e7dbddc5cd1e906
+SHA256: fb78870d2b5efeae97b730091e3bf832678ba38c1d56c246afd936f3514d5e2d
+SHA512: 84a11f8bed7bc3606f4264d7695b930eadd0823c6b3a819f99fdfe9b206bf4e80ef0892b4945c4806bcc5645fd016d1f2e8c0709890a1e0e515addc6e7b561d7
+Description: Jailbreak tweak that spoofs iOS version identifiers within Telegram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Name: TeleOSVersion
+SileoDepiction: https://bekes-505.github.io/depictions/uk.local.teleosversion/depiction.json
+Depiction: https://bekes-505.github.io/depictions/uk.local.teleosversion/index.html
 
 Package: ws.hbang.newterm3
 Architecture: iphoneos-arm64
 Version: 3.0~beta1
-Section: Tweaks
+Section: Terminal Support
 Maintainer: HASHBANG Productions <support@hbang.ws>
 Installed-Size: 14899
 Depends: firmware (>= 14.0), zsh | bash | fish, coreutils, ncurses, system-cmds
@@ -3793,8 +4088,9 @@ Tag: compatible_min::ios14.0
 Author: HASHBANG Productions <support@hbang.ws>
 Name: NewTerm 3 Beta
 Support: https://hashbang.productions/support/
-SileoDepiction: https://BekEs-505.github.io/depictions/ws.hbang.newterm3/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/ws.hbang.newterm3/index.html
+Icon: https://img.chariz.cloud/icon/newterm-beta/icon@3x.png
+SileoDepiction: https://bekes-505.github.io/depictions/ws.hbang.newterm3/depiction.json
+Depiction: https://bekes-505.github.io/depictions/ws.hbang.newterm3/index.html
 
 Package: xyz.cypwn..hikari
 Architecture: iphoneos-arm64
@@ -3809,10 +4105,11 @@ SHA1: 8d6da3106572c7fa6f3530328c910c5d1b6e2d67
 SHA256: c9833187ef323be3f9d88a8b40bca4e2da8464a2923f3f7c62843989da2706a0
 SHA512: 000a3d9152058f9e3aa37ced8de939259b12c3714503b79bac3879e6e2462e0599913114214deebf15188b0e0395beb452b4bb1fd35c5d3a058a52d5b2280485
 Description: Hikari lets you customize and enhance your device’s sound effects with ease.
+Icon: https://repo.cypwn.xyz/packages/Hikari-Rootless/icon.png
 Name: Hikari
 Author: Hitori
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn..hikari/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn..hikari/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn..hikari/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn..hikari/index.html
 
 Package: xyz.cypwn.aerial
 Architecture: iphoneos-arm64
@@ -3827,10 +4124,11 @@ SHA1: c4043dcf922773121cd96b700d3e9a51a593c136
 SHA256: 74d499f1d726e97d2b41c038dda591374ba68198a2bfc9e612517680ed801d92
 SHA512: b8101f71a249a7566aaa249585f13e576090ee68774f59655f93559df1aa29aa30dbece9c10753c4a46fd53b207d1d60f8515dd238faac0711da76f6d728fa5e
 Description: Stage Manager, redesigned for iOS. Cracked by trwmd34.
+Icon: https://repo.cypwn.xyz/packages/Aerial-Rootless/icon.png
 Name: Aerial
 Author: uz.ra
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.aerial/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.aerial/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.aerial/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.aerial/index.html
 
 Package: xyz.cypwn.airaw
 Architecture: iphoneos-arm64
@@ -3846,10 +4144,11 @@ SHA1: fb721e8320823bfb970b6dee181e9b80754c1479
 SHA256: b20fccd3edda1340ab85f0ec66b3595fd72dd664125bfe4944ae065c61e2f2d7
 SHA512: 8e079bae75683e20898f33974111ae31d5b9682ba2caea737edd10a833a6f0647ec82e6267be4b294ec4aad8cfe8674552c79a569f975a79abc1a8633a7f3f08
 Description: An awesome CarPlay tweak.
+Icon: https://repo.cypwn.xyz/packages/Airaw-Rootless/icon.png
 Name: Airaw
 Author: Dcsyhi
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.airaw/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.airaw/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.airaw/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.airaw/index.html
 
 Package: xyz.cypwn.alwayslit
 Architecture: iphoneos-arm64
@@ -3866,10 +4165,11 @@ SHA1: f8e37bacfe214d9b9d99286abfd52fb06576ee41
 SHA256: 970560ec1854085d31a0c8aed141c5b5fe56046366adb4d3d8053c60d88b2218
 SHA512: 93ebf78f26f863242c9dd63d559c7a0badcef9020840531af19e95367bcd2399d55cfe154b9f729e03fd2e8d2ce76b6a5abbafc635fe85d9950769d4d86dc1d9
 Description: Cool AOD tweak! But MORE...
+Icon: https://repo.cypwn.xyz/packages/AlwaysLit-Rootless/icon.png
 Name: AlwaysLit
 Author: whoops
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.alwayslit/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.alwayslit/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.alwayslit/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.alwayslit/index.html
 
 Package: xyz.cypwn.appaze3
 Architecture: iphoneos-arm64
@@ -3884,10 +4184,11 @@ SHA1: ac449227c4bb9437076bce05416a422179f45024
 SHA256: 2922e75540dbbf753487cd51438c38affdf6b33931eeb0e3f206451d7c41d7f0
 SHA512: 7a70bbb7be8dbc975769b89499868045cb3c3903e2521b36c007c89ce28fb42d501b2232d6bbc2051be6805a7cc1f2cd512bbc4c5f9537578f9b61f79d364d2d
 Description: Customize up to 30 settings for each app, in a clean and friendly UI, easily accessible!
+Icon: https://repo.cypwn.xyz/packages/Appaze3-Rootless/icon.png
 Author: AnthoPak
 Name: Appaze 3
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.appaze3/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.appaze3/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.appaze3/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.appaze3/index.html
 
 Package: xyz.cypwn.barmoji
 Architecture: iphoneos-arm64
@@ -3902,10 +4203,11 @@ SHA1: 0b18ac808249187184e5272067c0473ca68746db
 SHA256: 58408febd3187eb38043eb89a93bb3e929cb03b2e0145ffa7505857021db9149
 SHA512: b01e87b072f08b891c37793f293d912ea8c922e219d139093883219dbf80c5ff7bfcbdd0fdf8fc8255cfdd34e0c7c5e5b0f20348b0d06e92d2d0bccd003cb29b
 Description: Quick Emoji Access Bar. Updated for iOS 15+
+Icon: https://repo.cypwn.xyz/packages/Barmoji-Rootless/icon.png
 Name: Barmoji
 Author: CP Digital Darkroom
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.barmoji/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.barmoji/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.barmoji/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.barmoji/index.html
 
 Package: xyz.cypwn.bezelifypro
 Architecture: iphoneos-arm64
@@ -3920,10 +4222,11 @@ SHA1: 5f1a10d0afbfdb24158d6b798b83c233cd034986
 SHA256: ae27d4970688fd744f6538c6c992569cb92bab498eaa878d30f881b35f38a8d5
 SHA512: 7178cd0a996cba8d197f675329b71f772da0bc7c0bbddc223d6dadee58756595c0ccc9800533f9249e28f495f444b23e67ac420a13cb04ebe43c9c9ec7bcd379
 Description: Every screenshot, instantly framed in a phone mockup. Notchless, Notch, Dynamic Island or the smaller 18 Pro Max island. Cracked by NouvCrekk.
+Icon: https://repo.cypwn.xyz/packages/BezelifyPro-Rootless/icon.png
 Name: Bezelify Pro
 Author: T4MAG0
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.bezelifypro/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.bezelifypro/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.bezelifypro/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.bezelifypro/index.html
 
 Package: xyz.cypwn.bigshotsnapper3plugin
 Architecture: iphoneos-arm64
@@ -3941,13 +4244,14 @@ SHA512: 98d9bfd53bf013952f98b4a7420c676b8329dd01dc49ffc5f87d163c0ed829c1162e256e
 Description: BigShot CC module for iOS 14/15/16 and Snapper 3 plugin. Snapper 3 is NOT required to use this. It can be used as a standalone CC module.
 Name: BigShot for Snapper 3 and CCSupport
 Author: Jonathan Winger-lang
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.bigshotsnapper3plugin/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.bigshotsnapper3plugin/index.html
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/bigshotsnapper3.png
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.bigshotsnapper3plugin/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.bigshotsnapper3plugin/index.html
 
 Package: xyz.cypwn.campro
 Architecture: iphoneos-arm64
 Version: 0.3.2k
-Section: Tweaks
+Section: Utilities
 Maintainer: CyPwn
 Depends: firmware(>= 15.0), ellekit
 Conflicts: com.mohamedjj.campro
@@ -3958,15 +4262,16 @@ SHA1: 383b9ad95ca50c8574e11ab922fa0143b7960da9
 SHA256: 40abc9f0c952e6ed32e1fc04783c6d0020dad055c3473e7fe69997aa5ea73707
 SHA512: 731dbe5628b3483c501ee4f5fa0e3fc0214ce362368dd2844a442572e19ea7cfa7e738fd66c1e39c26933fce427f9ce483cc13a4ee8df77b2aefd57b36e0d46e
 Description: Advanced live video camera tool for jailbroken devices
+Icon: https://cypwn.xyz/cypwnblankicon.png
 Name: camPro
 Author: Mohamedjj
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.campro/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.campro/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.campro/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.campro/index.html
 
 Package: xyz.cypwn.camultra
 Architecture: iphoneos-arm64
 Version: 0.1.8k
-Section: Tweaks
+Section: Multimedia
 Maintainer: CyPwn
 Depends: firmware (>= 15.0), mobilesubstrate, uikittools
 Conflicts: com.mohamedjj.camultra
@@ -3977,10 +4282,11 @@ SHA1: bcc49e410834d80ab66a4dd675e689b3341108b4
 SHA256: ef04520b8a7b554d21bd3eb1bc3c4f24a3fe13337f8db01eb296f0f99aab2243
 SHA512: 73019ab03ce37c4bd2456bd1b1b3328dc2ebd32f3760a192d07c3fe5dc8d554a759c896fa67e07992459977aab6d17a33afbe9d422f0a10e0c71e1f2e6d2c86c
 Description: Choose photos and videos for your camera. Adjust brightness, rotation and playback with CamUltra.
+Icon: https://cypwn.xyz/cypwnblankicon.png
 Name: CamUltra
 Author: Mohamedjj
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.camultra/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.camultra/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.camultra/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.camultra/index.html
 
 Package: xyz.cypwn.carbridge
 Architecture: iphoneos-arm64
@@ -3996,10 +4302,11 @@ SHA1: df784b2277dac33ddbb9efe8e50686e7649215b3
 SHA256: b0a6580404e3f839dc43819c9c5a5a35e53f073adb7b25cd9703131a6aa0026d
 SHA512: 32c15f022c61db98e2e46d8124a20b90be290cff1e1155bfdabd91a85dfd032ee57a745c954bcb6c1d70407aa825c4683a5170008b72fddd60b3f10f66c6f548
 Description: Open any app in CarPlay!
+Icon: https://repo.cypwn.xyz/packages/CarBridge-Rootless/icon.png
 Name: CarBridge
 Author: leftyfl1p
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.carbridge/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.carbridge/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.carbridge/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.carbridge/index.html
 
 Package: xyz.cypwn.carcast
 Architecture: iphoneos-arm64
@@ -4015,10 +4322,11 @@ SHA1: 8ec3812b9492cd4ca59dfaf7e3aad5bb51ee77b9
 SHA256: 3d858936f4077f8d2cde20bcaf78dfc8ebeb054aaba00d4f245a716bc91f52bf
 SHA512: e3cf7f006762dcc415b1a0536b5244d53ca82759bbaf138cb954c07af4a47bae5b6b5babb9f9fe4ec899864e15894ce6ca2f58edb518aa5964f2df29844e0a37
 Description: Pin non-CarPlay apps to the CarPlay dashboard. Requires Airaw. Tested on iOS 17, iOS 18, and iOS 26.
+Icon: https://repo.cypwn.xyz/packages/CarCast-Rootless/icon.png
 Name: CarCast
 Author: Dcsyhi
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.carcast/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.carcast/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.carcast/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.carcast/index.html
 
 Package: xyz.cypwn.deck
 Architecture: iphoneos-arm64
@@ -4034,10 +4342,11 @@ SHA1: 7a56642dd626c3f2e05b8fa33213ffeff466b34e
 SHA256: 7335c009fbaf2846184d63f4a19ff1a1bee05b4bcfe8aa3403323f767f51b185
 SHA512: 9f30156777cf526c63c4f7f5dae393f2f49625b2ab24a02e8163f93d93baa4d3ce850ca3473e51c7b9f49657697c3c65c785147bb9d6587ddc17d468e39c0290
 Description: A redesigned app switcher: a grid or a carousel of cards with name pills, pinned apps, Close all and quick controls.
+Icon: https://repo.cypwn.xyz/packages/Deck-Rootless/icon.png
 Name: Deck
 Author: Antony .M
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.deck/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.deck/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.deck/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.deck/index.html
 
 Package: xyz.cypwn.dleasy
 Architecture: iphoneos-arm64
@@ -4053,10 +4362,11 @@ SHA1: b6f742c937350e5ae2911a884830f063ac5587a2
 SHA256: 3e3a04a0357f05fa6e4d0624382f4114394f277a5be1f95595d1cc910d931ddb
 SHA512: 9b477a197bf5fa7310dae700007a63036152733cd533e7097bd2994238cb966457f5a5307c4e06b1876e75ecbcb267110f191110c153a19b384b842525b284c2
 Description: Download/Share images & videos from social apps easily!
+Icon: https://repo.cypwn.xyz/packages/DLEasy-Rootless/icon.png
 Name: DLEasy
 Author: AhmedBafkir
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.dleasy/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.dleasy/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.dleasy/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.dleasy/index.html
 
 Package: xyz.cypwn.dockcuts
 Architecture: iphoneos-arm64
@@ -4072,10 +4382,11 @@ SHA1: 48e7b398c96d3933b645d4ca2914a7d0f60d2aec
 SHA256: 8dee6db453035c9c73691cf58c726e9d9c0db0eaa5a8921219d50ced40a56d51
 SHA512: f972f5a64d575461f48a9a4ce31b5c7a8db54e57c16eb790c0efb7a027d5b382f30ef22a40be94ac502532e3d98c1184a5a54c58aa70bf5e311001951dcd2927
 Description: Add customizable shortcuts to keyboard dock with sticky texts support
+Icon: https://repo.cypwn.xyz/packages/DockCuts-Rootless/icon.png
 Name: DockCuts
 Author: AnubisTweaks
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.dockcuts/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.dockcuts/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.dockcuts/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.dockcuts/index.html
 
 Package: xyz.cypwn.doodle
 Architecture: iphoneos-arm64
@@ -4090,10 +4401,11 @@ SHA1: c8be3912108a142f52117f985046ac4b432615bc
 SHA256: cf1c059954066d9fefaab3b030a3ae9ea7616908690cc3ff332683f16f409019
 SHA512: 407d3432b1ccbf5957fbe913e099d4c0b22c8c55bd56a854a192f197815eb42ca28b67c9abd4492413b562f1769ba2c6f1d1f8639b58488c186a19230502d527
 Description: Unlock device using a doodle
+Icon: https://repo.cypwn.xyz/packages/Doodle-Rootless/icon.png
 Name: Doodle
 Author: Ethan Whited
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.doodle/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.doodle/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.doodle/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.doodle/index.html
 
 Package: xyz.cypwn.duodash
 Architecture: iphoneos-arm64
@@ -4111,10 +4423,11 @@ SHA256: 962d3ce0481bc6eef09f4e1a322d3b7fbb9f78509421a140cb843391cc84efa1
 SHA512: adf6e6e07b969643525b5d959c544e79f2477ce1ded76e868a1eaf924decc68eadb118bc95ffc21747bdd9ae7e72e76cebb6afac9c664e282326329f035a5792
 Description: Two apps side by side on the CarPlay screen. Runs apps that have no CarPlay support of their own on the car screen as live, interactive scenes - two at once, side by side, at a split you drag to any ratio. Configure it in Settings > DuoDash.
  Report bugs or crashes with this crack.
+Icon: https://repo.cypwn.xyz/packages/DuoDash-Rootless/icon.png
 Name: DuoDash
 Author: SenseTechLab
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.duodash/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.duodash/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.duodash/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.duodash/index.html
 
 Package: xyz.cypwn.erika
 Architecture: iphoneos-arm64
@@ -4131,8 +4444,9 @@ SHA512: 0e4a91dce74ba693c884e6dc6acf27a609dbe32e0249e7b15ba472cd436f9c97cf71c341
 Description: Piracy downloader for Saily, Sileo, and Zebra
 Name: Erika
 Author: Paisseon
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.erika/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.erika/index.html
+Icon: https://paisseon.github.io/icons/Erika.png
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.erika/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.erika/index.html
 
 Package: xyz.cypwn.fivecolumnscc
 Architecture: iphoneos-arm64
@@ -4147,10 +4461,11 @@ SHA1: c642658f5baba909529643a7213eca931554e751
 SHA256: 55b1ee6ddf4fb225e3e0703cda355a9263d7568973ae41a8ea858679c4ca2415
 SHA512: 686d90e7c1e5b5fb6d94a274a07d46140e7350187928287e4ace453996abb7b2eb6b9dd934c5fa7b9f94291aee6dbacedeeb4771bbd278bcc31e97ccf9393c85
 Description: Five column control center!
+Icon: https://repo.cypwn.xyz/packages/FiveColumnsCC-Rootless/icon.png
 Name: FiveColumnsCC
 Author: 4nni3
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.fivecolumnscc/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.fivecolumnscc/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.fivecolumnscc/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.fivecolumnscc/index.html
 
 Package: xyz.cypwn.flexing
 Architecture: iphoneos-arm64
@@ -4166,10 +4481,11 @@ SHA1: 500d2fd7a854f3cee49e04b6192e00a8ec2c53b6
 SHA256: d6b439ecf5aabff76bc51616afb249c1e26fa857e39221122c91e52f42667ca3
 SHA512: 250d2a3599ea76fddf2dd756f33e0666dbfba71d71f7986dff93026a941dd77039e0d503b41bb6d0a78b47346e7637b23d52266fd31fe8320d4ae0f26cd4eaa0
 Description: Open FLEX anywhere!
+Icon: https://repo.cypwn.xyz/packages/FLEXing-Rootless/icon.png
 Name: FLEXing
 Author: Tanner Bennett
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.flexing/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.flexing/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.flexing/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.flexing/index.html
 
 Package: xyz.cypwn.flexlist
 Architecture: iphoneos-arm64
@@ -4185,15 +4501,16 @@ SHA1: 562cb79b5029dd34a449b3cec4aea571c9247fa5
 SHA256: 0b72d4947aea9a7c433b0434602bb84060a78546df9726df4577faa3a7c58622
 SHA512: 93403185b1685e508ea1e322a2a2dad962b3d8ea7936946e7cb97cac6a51b60113f7748d4d7e6e4b863e6faeb8a4abe48e9221cda40d981d569fffe1cf4b33c8
 Description: FLEXList is a wrapper tool for FLEX tool
+Icon: https://repo.cypwn.xyz/packages/FLEXList-Rootless/icon.png
 Name: FLEXList
 Author: Netskao
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.flexlist/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.flexlist/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.flexlist/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.flexlist/index.html
 
 Package: xyz.cypwn.ghostlocation
 Architecture: iphoneos-arm64
 Version: 0.3.1~securitypreview1k
-Section: Tweaks
+Section: Utilities
 Maintainer: CyPwn
 Depends: firmware (>= 15.0)
 Conflicts: com.mohamedjj.ghostlocation
@@ -4204,9 +4521,10 @@ SHA1: 1bd80a0f3b8ba84c949a3a3a166c79b9f2ba09e7
 SHA256: 7536264924ceff761a7f2c2fd0c8ccbdfb25b7857ed2ba497713cfb4d14be893
 SHA512: de7f2aaf2cbd19d7ef51cb7505c852660f7b005250a36c8299c2e1a2fddcb4904fb3bf39942e51314784243034ebff34f5c0887e1e4d77e472e9e8399b4c7b53
 Description: iPhone location simulation for compatible jailbroken devices.
+Icon: https://repo.cypwn.xyz/packages/GhostLocation-Rootless/icon.png
 Name: GhostLocation
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.ghostlocation/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.ghostlocation/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.ghostlocation/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.ghostlocation/index.html
 
 Package: xyz.cypwn.ikeywi4
 Architecture: iphoneos-arm64
@@ -4223,8 +4541,9 @@ SHA512: fed964eca7464ce7bad28e434762b98a93b505963ff34a9dd02af0d06c867f36b945e344
 Description: Adding a customizable row of keyboard
 Name: iKeywi 4
 Author: Hiraku
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.ikeywi4/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.ikeywi4/index.html
+Icon: https://media.havoc.app/620ca96dc80367a0d8c7f5a0
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.ikeywi4/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.ikeywi4/index.html
 
 Package: xyz.cypwn.k2gecamen
 Architecture: iphoneos-arm64
@@ -4240,10 +4559,11 @@ SHA1: 112c6240f66c42a207643e4860d55b5976171b34
 SHA256: 6a1b26ad1e9560700237e027a55ac2db9ada5e52ee3283c641a2e9b8fe69bafb
 SHA512: ea271fed2408cbf6096b8762df244e61496a6ba1fd0957612eab972a65b5afbdffd4f12ed63758c0ae70c91bba1de8fc1d09830945bb3892d41a651a17861b3d
 Description: Capture moments with photos, videos, and audio in the background with ease.
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
 Name: K2gecamen
 Author: mafu
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.k2gecamen/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.k2gecamen/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.k2gecamen/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.k2gecamen/index.html
 
 Package: xyz.cypwn.k2geisland
 Architecture: iphoneos-arm64
@@ -4259,10 +4579,11 @@ SHA1: da65fa000722c3ddcc41a28aa98dd812e1bc0a38
 SHA256: a8e3a8a7349d7f0db26990e67d13ce9657c4a7c4d5fbdc3efbc7b524642ccee0
 SHA512: 1cee4d6d1ee120bbd9eaf929d1264ae70dfb6a1882cb2804e714421a86b0205c4da56aa7a9a8145e42a39c2e003b9323863d6e471b1dcd2e4c2ecd99679224cb
 Description: Terrible dynamic island tweak. Not worth a cent. Only works with dynamic island native devices.
+Icon: https://repo.cypwn.xyz/packages/K2geIsland-Rootless/icon.png
 Name: K2geIsland
 Author: mafu
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.k2geisland/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.k2geisland/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.k2geisland/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.k2geisland/index.html
 
 Package: xyz.cypwn.kayoko
 Architecture: iphoneos-arm64
@@ -4279,10 +4600,11 @@ SHA1: 999aa1edbac742844d2f9ac966f7b487b2dd0a58
 SHA256: 722a512f034c32924183efadeb1daba5d79396a66947f439c73f31c4b371a75e
 SHA512: 3ea531f3a74549d93890d8eb78f15fefff9ef05781c743e2f56b6ab643401091e0c0edd54061dcf2d71e45b2174020d6989d2119273ba33559eb616b136f8f01
 Description: A smarter clipboard experience that stays close whenever you need it.
+Icon: https://repo.cypwn.xyz/packages/Kayoko-Rootless/icon.png
 Name: Kayoko
 Author: 82Flex
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.kayoko/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.kayoko/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.kayoko/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.kayoko/index.html
 
 Package: xyz.cypwn.lasso
 Architecture: iphoneos-arm64
@@ -4297,10 +4619,11 @@ SHA1: 388ad7b96b635f923539edbd7ed5c643e2b6f90c
 SHA256: 1208a035593a8f4ac36da3af5ccc1acbd4eb8687aed58b80d8201f0b7eae7b48
 SHA512: 9a05b2c29a37a11515686572f90830bf56f0e73be266981c8cd516770dd9d4875908075b49881bf89f134a5f50ca2ea97861eb7220a3ea9559c9724c4198702f
 Description: Snap the screen, pin it, read it. Record calls and system audio. Cracked by Billie
+Icon: https://repo.cypwn.xyz/packages/Lasso-Rootless/icon.png
 Name: Lasso
 Author: AADiOS
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.lasso/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.lasso/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.lasso/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.lasso/index.html
 
 Package: xyz.cypwn.limneos
 Architecture: iphoneos-arm64
@@ -4318,8 +4641,8 @@ SHA512: 62a9c1a691dd534adbd30f3ca35d4bcb4f6a42c76188b831a86938315e0be99e46b9b69c
 Description: Crack for Limneos tweaks by CBZ. Compiled using NewABI
 Name: Limneos Crack
 Author: CBZ
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.limneos/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.limneos/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.limneos/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.limneos/index.html
 
 Package: xyz.cypwn.looky
 Architecture: iphoneos-arm64
@@ -4334,10 +4657,11 @@ SHA1: df9b9b3752bcf2bf895b9599c21843da3c1b7d00
 SHA256: e28a9b3022bb1ede3475092d3bb73ab812064bd746b4d0a329b854a6c75daa86
 SHA512: 0113a1277e5810fc0e4bb3fd3d65ecaf0bb69f77f5ba151a2c2bf1196d130bd173705ccc61e4e4341fd99a494ac6558713b9ec5dac13efe769e9cf89e75ae4c0
 Description: Effortless Elegant lock screen notification experience!
+Icon: https://repo.cypwn.xyz/packages/Looky-Rootless/icon.png
 Name: Looky
 Author: EllaSP
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.looky/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.looky/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.looky/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.looky/index.html
 
 Package: xyz.cypwn.lordvcam
 Architecture: iphoneos-arm64
@@ -4353,15 +4677,16 @@ SHA1: e9a5d1352080f65b35d53c54060ce836e5686c16
 SHA256: b40c299494c932ec3220521f2fdce0e68b43d436f8713322dec826d3b63d132b
 SHA512: ef5bba4a0a33357f640b7c622e80e193fe41e7526793d3c3040b8d421445b4a76b29a8dd4e986b4c138e1c34863443cc3c4ce61d7f4a6d8c16e660e570f82dc5
 Description: The most complete virtual camera for iPhone. Put a video, a photo or your PC picture in place of the iPhone camera. It works in the apps that use the camera, and you control everything from a floating window.
+Icon: https://repo.cypwn.xyz/packages/LordVCAM-Rootless/icon.png
 Name: LordVCAM
 Author: Lord
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.lordvcam/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.lordvcam/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.lordvcam/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.lordvcam/index.html
 
 Package: xyz.cypwn.MaskBlurBorder
 Architecture: iphoneos-arm64
 Version: 1.0
-Section: Tweaks
+Section: Themes
 Maintainer: CyPwn
 Filename: ./debs/xyz.cypwn.maskblurborder_1.0_iphoneos-arm64.deb
 Size: 82466
@@ -4372,8 +4697,9 @@ SHA512: e401c1ae0e1a57daef4c7d45f1df34f2e0dc0da195132814b156f010cf5e475d7a7afe17
 Description: Use Snowboard Mask Extension to enable the mask/AE.
 Author: Phuc Do
 Name: Mask Blur and Border
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.MaskBlurBorder/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.MaskBlurBorder/index.html
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/maskblurborder.png
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.MaskBlurBorder/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.MaskBlurBorder/index.html
 
 Package: xyz.cypwn.myrtle
 Architecture: iphoneos-arm64
@@ -4389,10 +4715,11 @@ SHA1: 282dcf4a93654d43cb8f192bebd1bef3b099f694
 SHA256: fbeada6cf7d870d847bb36ade350ceae567a40ec9c8ac8b62808a8289ff4a22c
 SHA512: 1b2c91e9ed7b4d07e8aa8ea7c86770523866507046aa9f803fc33f2fb54043a2c4e993f3e49697a3c1969e9513b1950e876c18d1674bb51a800d09cd5dae2dd4
 Description: Ultimate control over your device through multitasking.
+Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
 Name: Myrtle
 Author: mafu
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.myrtle/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.myrtle/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.myrtle/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.myrtle/index.html
 
 Package: xyz.cypwn.no2theft16
 Architecture: iphoneos-arm64
@@ -4409,8 +4736,9 @@ SHA512: 464d5f7fd8fc6b1350b782d6defda26dd6b2bfe97283dbc3fa418b15baab92022a735fa3
 Description: The most complete tweak against pranksters, annoying nosy people and thieves
 Name: No2Theft iOS 16
 Author: elias
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.no2theft16/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.no2theft16/index.html
+Icon: https://media.havoc.app/65dfc278aade10692ec51d5f
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.no2theft16/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.no2theft16/index.html
 
 Package: xyz.cypwn.phonehub
 Architecture: iphoneos-arm64
@@ -4426,10 +4754,11 @@ SHA1: 4d91fa74f5cd40f5c76036c736469b66d3dcbb1e
 SHA256: f43339c0130e7dbbcc6b6d7c62012badb51f5ad556707dd5f8a7029dcdc64258
 SHA512: 50e45b8e2aed36eb27db163a4b560dbba60fdf8bf92e1f4620aa3648596a60c59ba9bc7091a793aa361da43e096978155182fbd58abab57725b4eab25785710f
 Description: Complete iOS Phone app overhaul with four-engine Caller ID lookup (Truecaller, GetContact, NumberBook, Kuwait), a keypad Caller ID button that looks up the entered number and (in Cell Display mode) shows the caller name under the number, Auto Redial for busy and no-answer/unreachable calls, Smart Loudspeaker with proximity-driven audio routing, dual-SIM picker, local lookup cache, chat shortcuts on recent calls (iMessage, WhatsApp, WhatsApp Business), and dozens of refinements to recents, in-call UI, and tab layout. Tap to cycle engines from In-Cell rows or the live call screen. Localized in 9 languages.
+Icon: https://repo.cypwn.xyz/packages/PhoneHub-Rootless/icon.png
 Name: PhoneHub
 Author: AnubisTweaks
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.phonehub/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.phonehub/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.phonehub/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.phonehub/index.html
 
 Package: xyz.cypwn.prism
 Architecture: iphoneos-arm64
@@ -4445,10 +4774,11 @@ SHA1: 50266b0e8d00414c13144ef9c0f451583df461ae
 SHA256: 0dbed7f085045c626e23367bd64d5656dc2b9eb3dec73056fce93e0158469ec8
 SHA512: 4b5281cb7258075f2893a2e93fa1cd8558b5dae5bcfb482289a97f86a100e3c0c75a3254704db7321e6454eadc37f6feceda2045ffa46308df23a54ff65daff6
 Description: Capture, annotate, scrolling screenshots, OCR, translate, and pin.
+Icon: https://repo.cypwn.xyz/packages/Prism-Rootless/icon.png
 Name: Prism
 Author: blacknoisy
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.prism/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.prism/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.prism/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.prism/index.html
 
 Package: xyz.cypwn.Regram-Unleashed
 Architecture: iphoneos-arm64
@@ -4463,10 +4793,11 @@ SHA1: 1be461f8ef9b556e18d55b55d68f9da915bfc7d2
 SHA256: b9627516442c17bf6de369488ffd3483886a3e5ad6419b48f6845d62504b6f93
 SHA512: ab2cf27b56a5c95bdfea3c548550ac5b337926df33a95fe91f33079965d929b4f5ee01a57f8d839f0100ea4eafa5f3718192e473689ab96776c1b4f584f3499b
 Description: Unleashed for Regram 7.4 and 7.4.1. Unlocked and ready to roll.
+Icon: https://repo.cypwn.xyz/packages/RegramUnleashed-Rootless/icon.png
 Name: Regram Unleashed
 Author: Billie
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.Regram-Unleashed/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.Regram-Unleashed/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.Regram-Unleashed/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.Regram-Unleashed/index.html
 
 Package: xyz.cypwn.replyactions
 Architecture: iphoneos-arm64
@@ -4481,10 +4812,11 @@ SHA1: 0e44dda3a0615b6eb79c559a8009d68b33c355a9
 SHA256: 79b23a4e2474953da7caaa5af9fec8e048e3d86f7ce11ef1e1c551b2096a774f
 SHA512: 79339b979c43b69fb5789f0e1f9bd4f36ff442cfca2e8216855af8de4d45668619bfea933eec0028d141f02b0a7b24779201167f4ccb77afd1b881c854e26c26
 Description: Send message the easy way
+Icon: https://repo.cypwn.xyz/packages/ReplyActions-Rootless/icon.png
 Name: ReplyActions
 Author: sergy
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.replyactions/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.replyactions/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.replyactions/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.replyactions/index.html
 
 Package: xyz.cypwn.rgboard
 Architecture: iphoneos-arm64
@@ -4501,8 +4833,9 @@ SHA512: 3f85853ec775bd11f5d72cbc4a38dcc8f1f545ddb205b0b626ecfe146d700cb55803edc8
 Description: Razer Chroma RGB keyboard.
 Name: RGBoard
 Author: MiRO
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.rgboard/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.rgboard/index.html
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/rgboard.png
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.rgboard/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.rgboard/index.html
 
 Package: xyz.cypwn.shortmoji3
 Architecture: iphoneos-arm64
@@ -4519,10 +4852,11 @@ SHA1: 36b4129f273ab36ca2297da0bfa8ef8f430e1fdf
 SHA256: fcfd8a3953f6bff7fcb66c310dbd600c4d763bad7a60c8cbe17a37c4a8c6254e
 SHA512: a3de58e115703413f31b5e23eda1746b5d0fe9a8f657425c7d974ae107a67c0016b40486642620364ef6f06eab1c67caa8b7a8fa3321f29e9a1f0a2cd3fc131a
 Description: Keyboard shortcuts, emoji bars, trackpad, custom keyboard colors, and customization for iOS 15-26.
+Icon: https://repo.cypwn.xyz/packages/Shortmoji3-Rootless/icon.png
 Name: Shortmoji 3
 Author: nya
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.shortmoji3/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.shortmoji3/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.shortmoji3/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.shortmoji3/index.html
 
 Package: xyz.cypwn.snapper3
 Architecture: iphoneos-arm64
@@ -4538,10 +4872,11 @@ SHA1: 0c51188fc5b4d3a5620daa88082c1a04f2a3b38d
 SHA256: 130585daea72c9aad179630478dc91c141c138d68b8f91b9649f7e02e14e1ef3
 SHA512: 89cb8c0ea6cbbe38fdaa1525e0a6f48aa3512a52962494eccc81aaa80bc7a46c901611df15e1c6160354307faed6cf62d4507e76fd62f0ca842ad3d08d1fce7a
 Description: Pin screenshots on the screen.
+Icon: https://repo.cypwn.xyz/packages/Snapper3-Rootless/icon.png
 Name: Snapper 3
 Author: Jonathan Winger-lang
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.snapper3/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.snapper3/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.snapper3/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.snapper3/index.html
 
 Package: xyz.cypwn.sneakycam
 Architecture: iphoneos-arm64
@@ -4558,8 +4893,9 @@ SHA512: 1b93bf8496b56db7bd2cb6b0b08e278a6700b24869cf2d26b3f8ec80607841b21ab43005
 Description: Discretely take a photo or record a video from anywhere, even with your screen off.
 Name: SneakyCam
 Author: Spark
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.sneakycam/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.sneakycam/index.html
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/sneakycam.png
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.sneakycam/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.sneakycam/index.html
 
 Package: xyz.cypwn.solo
 Architecture: iphoneos-arm64
@@ -4575,10 +4911,11 @@ SHA1: c63385c10cc6570355f75f5e7e51f664a58fa355
 SHA256: 85b57eee5fe6729fd20451bc0155c3003439b2b6ec85d09056a4e63128839c3e
 SHA512: 09a600462b27bc391d5cdacc663af485e982406d72848558a1c80a14f261ebb9df49a4b6d928387513c8d1750c861296e5ba34f93226b667129dd5892884aa26
 Description: An iPhone Duo inspired UI tweak
+Icon: https://repo.cypwn.xyz/packages/Solo-Rootless/icon.png
 Name: Solo
 Author: OaksTheAwesome
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.solo/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.solo/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.solo/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.solo/index.html
 
 Package: xyz.cypwn.spy2
 Architecture: iphoneos-arm64
@@ -4595,8 +4932,9 @@ SHA512: dca18a3c8d92f586166fb9649f1df6eecaa90b25b1036fc01dc13f984bfee11ecc116834
 Description: Spy mode. Track who snoops on your phone, what they are looking at, and much more.
 Name: Spy 2
 Author: elias
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.spy2/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.spy2/index.html
+Icon: https://repo.cypwn.xyz/packages/Spy2-Rootless/icon.png
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.spy2/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.spy2/index.html
 
 Package: xyz.cypwn.textyle3
 Architecture: iphoneos-arm64
@@ -4614,8 +4952,9 @@ SHA512: 6b0c4261705ec99754754cb104607cf2266bc881a0d9d2b446b1e6e51b474e92fad86fad
 Description: Quickly style any text
 Name: Textyle 3
 Author: Ryan Nair
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.textyle3/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.textyle3/index.html
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/textyle3.png
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.textyle3/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.textyle3/index.html
 
 Package: xyz.cypwn.translux
 Architecture: iphoneos-arm64
@@ -4630,15 +4969,36 @@ SHA1: 289ddb52e82967e452e7fb5c080f4a9bb48cb7be
 SHA256: f8cc4983400e40107c2cf792f58c48452e84c1329dd60824e5d23d0c3ac80a28
 SHA512: 18634ce850f29744a6fa99f2a247b23e852bda7a854b01f7d8cfa3a58c6112fefeaeb21cbea6b08c114d9c94de50ebb2186848ea050cf73a360376060a41e532
 Description: Advanced translation integration for iOS with OCR support. Adds translation buttons to text selection menus across all apps. Includes Snapper 3 integration for image OCR and translation. Supports Google, Baidu, ModernMT, Microsoft translation engines and Youdao, Yandex OCR engines. Features customizable UI, app whitelist. Cracked by trwmd34.
+Icon: https://repo.cypwn.xyz/packages/TransLux-Rootless/icon.png
 Name: TransLux
 Author: AnubisTweaks
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.translux/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.translux/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.translux/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.translux/index.html
+
+Package: xyz.cypwn.trapp
+Architecture: iphoneos-arm64
+Version: 4.8-3683k
+Section: Applications
+Maintainer: CyPwn
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
+Conflicts: wiki.qaq.trapp.jb
+Filename: ./debs/xyz.cypwn.trapp_4.8-3683k_iphoneos-arm64.deb
+Size: 23307576
+MD5sum: 5e955face243b053ea5e15940eeae149
+SHA1: aeac063883e059198c002ff48ea2949bfb3391e0
+SHA256: 0cbb93f18ad53ba88725617c2a4b4619ef4bcc4b2ca1a72c44e9e3d237850c11
+SHA512: f5f7e1e6d7eb722a68e00da0de1d31ff7b0a416aec9fb094e3ee7714ad3e0c13d8cc63ae92e6f68672e7ea2da827d734c4a5f0fe73ab153ae113db61373bab41
+Description: Record your phone calls like never before.
+Icon: https://repo.cypwn.xyz/packages/TrollRecorderJB-Rootless/icon.png
+Name: TrollRecorder JB
+Author: Lessica
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.trapp/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.trapp/index.html
 
 Package: xyz.cypwn.trapp
 Architecture: iphoneos-arm64
 Version: 4.8.2-3712k
-Section: Tweaks
+Section: Applications
 Maintainer: CyPwn
 Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
 Conflicts: wiki.qaq.trapp.jb
@@ -4649,10 +5009,11 @@ SHA1: 59529ca3377b9b1de2895dfe1f906bc02b0a1981
 SHA256: a5ae48f611ec653f6a633356c9aebf56ab60c9ab950737d16a7ce53c5a2574d1
 SHA512: 4cebf8b62648825a47b8c15ec1b6e609b971ee403e4467b6f35d0a6b48ab54e2eaf2fdcf2609fcc2602fb7abb4776ba2b9d89853d0931c121079285586374674
 Description: Record your phone calls like never before.
+Icon: https://repo.cypwn.xyz/packages/TrollRecorderJB-Rootless/icon.png
 Name: TrollRecorder JB
 Author: Lessica
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.trapp/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.trapp/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.trapp/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.trapp/index.html
 
 Package: xyz.cypwn.twitchdvn
 Architecture: iphoneos-arm64
@@ -4667,10 +5028,11 @@ SHA1: ed68f0b1d1cd2048ae23a09e0220da6fdd501e84
 SHA256: 37f340f8611af07a337118a0bec0a11d11fe86979a8a7dd38e2656001e9a552e
 SHA512: 1254046289310f322c6bdce85b5f07029fca885124b6249435a2e3b84fabe19a445d1ec87538220829ea348aeeb3baaa2941b0790a670f69e1c5782f67230e26
 Description: Download your favorite clips, VODs and Live Streams with Dvnloader for Twitch!
+Icon: https://repo.cypwn.xyz/packages/TwitchDvnloader-Rootless/icon.png
 Name: TwitchDvnloader
 Author: dvntm
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.twitchdvn/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.twitchdvn/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.twitchdvn/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.twitchdvn/index.html
 
 Package: xyz.cypwn.vcam
 Architecture: iphoneos-arm64
@@ -4686,10 +5048,30 @@ SHA1: 30411cf0accab1eeff135ffdc6307204c1c4e7b5
 SHA256: 96e1d3dbbd49f68f5bd33c2d0c5c52397f2f1f0bcf324d423cc7d534da9c15fc
 SHA512: 1f38c10018271481ed606318c2b6d52dfb5eb570309833ceeb3666e0ea22971a4c65535e0773a3fd386bf334d14effe4a848b59a6e07255845adbc9b3eba2251
 Description: VirtualCamera tweak for iOS 17. Replaces the camera's image/video output with an arbitrary image or video file. Place your custom file in /var/mobile/Media/DCIM/ directory. The filename should be test.mp4 or test.jpg.
+Icon: https://repo.cypwn.xyz/packages/vcam-Rootless/icon.png
 Name: vcam
 Author: Ethan Arbuckle
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.vcam/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.vcam/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.vcam/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.vcam/index.html
+
+Package: xyz.cypwn.watusiunleashed
+Architecture: iphoneos-arm64
+Version: 0.5.2k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: firmware (>= 15.1), com.fouadraheb.watusi (= 1.2)
+Filename: ./debs/xyz.cypwn.watusiunleashed_0.5.2k_iphoneos-arm64.deb
+Size: 81456
+MD5sum: d62df15ecab4edc6e8a262bf3c2bf124
+SHA1: 19f7f1f5b7cd7d23f887b7029be39170903a6bde
+SHA256: 08829841f61cf3b7969e9c878c04f0e9a15c9d3a9982996057f1d9f52d8339d7
+SHA512: dc2b00a79b6a46a96ebd1cfbd417625384ee65012d46745b419abc66dcfceada655f2ecdb4c728f574c0bae86cfdb6ea25128675a13d8b613e11c733bc620d80
+Description: Watusi Unleashed for Watusi 1.2. Unlocked and ready to roll. Cracked by Billie.
+Icon: https://repo.cypwn.xyz/packages/WatusiUnleashed-Rootless/icon.png
+Name: Watusi Unleashed
+Author: Billie
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.watusiunleashed/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.watusiunleashed/index.html
 
 Package: xyz.cypwn.watusiunleashed
 Architecture: iphoneos-arm64
@@ -4704,15 +5086,16 @@ SHA1: c90c206464aafa9eb27b3b86b8b1b6a5e97f71f3
 SHA256: 8be5f92dd5f085ccaaba68b54e32552dbca1b7c578f15868942fc3e67512ec79
 SHA512: fd5cf27ff0cf376d9c020cdfb81baf2ddfae274a29ad3fd95a537b72086ac311875fa70a653c49d1608653e6d04f31a69923f3615292a96223d6ca1623b9274e
 Description: Watusi Unleashed for Watusi 2.0. Unlocked and ready to roll. Cracked by Billie & Spy_G.
+Icon: https://repo.cypwn.xyz/packages/WatusiUnleashed-Rootless/icon.png
 Name: Watusi Unleashed
 Author: Billie-SpyG
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.watusiunleashed/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.watusiunleashed/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.watusiunleashed/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.watusiunleashed/index.html
 
 Package: xyz.cypwn.xinam1ne
 Architecture: iphoneos-arm64
 Version: 2.6-8
-Section: Tweaks
+Section: Utilities
 Maintainer: CyPwn
 Provides: emt.paisseon.xinamine (= 99)
 Depends: mobilesubstrate, firmware (>= 15.0), gawk, gzip, libclang-cpp16, llvm-16, llvm-16-runtime, file, odcctools, ldid, plutil, com.tigisoftware.filza64bit (>= 4.0) | com.tigisoftware.filza (>= 4.0), cy+cpu.arm64v8 | oldabi-xina | oldabi
@@ -4724,10 +5107,11 @@ SHA1: bc375ec2689fa0c7177f72b6033f9261463acf8f
 SHA256: 225252e401e90d067a5e1006a87f83ae3c873ff8b8b02b392311524677ad8792
 SHA512: 85870b6c98d2378cb59eb4bca14710c6a5d293df4fb80daafa5dae4a0e911b90639a0289edd5fec32a4044055499afac8cbd2a396f588bb334aae4e392bd9da0
 Description: Xinamine Official All-in-One bundle. Convert rootful tweaks to rootless (and rootless to rootful) with ease using the Xinam1nePatcher in Filza or use the included Xinaf1re app.
+Icon: https://repo.cypwn.xyz/packages/Xinam1neAIO-Rootless/icon.png
 Name: Xinam1ne AIO
 Author: Paisseon, Sudo, NoW4U2Kid, Kixrd
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.xinam1ne/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.xinam1ne/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.cypwn.xinam1ne/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.cypwn.xinam1ne/index.html
 
 Package: xyz.skitty.ersatz
 Architecture: iphoneos-arm64
@@ -4744,6 +5128,7 @@ SHA256: a3adac01d8335d4e3f3530a4d29585b219d863bf17c445ec6ff2e2087213a182
 SHA512: 7dd54c8ea1f892fcc4f0c8478c733d9de956f248a3f88dbd3f0dba70f457a1487888e8e447af038de5891a2264bfe20579250852f6602a07a0f607735c63ff74
 Description: Replace any text, system-wide!
 Name: Ersatz
+Icon: https://skitty.xyz/repo/icons/xyz.skitty.ersatz.png
 Author: Skitty
-SileoDepiction: https://BekEs-505.github.io/depictions/xyz.skitty.ersatz/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/xyz.skitty.ersatz/index.html
+SileoDepiction: https://bekes-505.github.io/depictions/xyz.skitty.ersatz/depiction.json
+Depiction: https://bekes-505.github.io/depictions/xyz.skitty.ersatz/index.html
