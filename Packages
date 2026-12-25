@@ -1,66 +1,17 @@
-Package: com.albrhi
-Name: Albrhi (rootless)
-Version: 1.135.0
-Description: One tweak for Instagram, YouTube, X and TikTok, switched per app from Settings.
- .
- Everything Albrhi makes for social apps, in a single package. Install this and you have
- the Instagram tweak, the YouTube tweak, the X tweak and the TikTok tweak; there is
- nothing else to download and one thing to update.
- .
- ▍CHOOSE FROM SETTINGS
- Settings › Albrhi lists every app Albrhi patches, with a switch each. Turn one off and
- Albrhi does nothing inside that app — no uninstalling, and your settings are kept for
- when you turn it back on. Close and reopen the app for a change to take effect.
- .
- ▍INSTAGRAM
- A download button in every post and reel, a Download Center with a real queue, a feed
- without ads or suggestions, watching stories without telling anyone, and confirmations
- before a mis-tap becomes a notification.
- .
- ▍YOUTUBE
- Downloads with their own player and Download Centre tab, no ads, SponsorBlock, playback
- that keeps going in the background, and a quality ceiling per connection.
- .
- ▍X
- Save any video, photo or GIF to Photos — a download button on the video itself, at the
- best quality X offers, plus a list of everything it has shown you. Plus no ads, no Promote button, no Grok, no Premium nags,
- less tracking, no view counts and a faster launch. Hold two fingers anywhere in X.
- .
- ▍TIKTOK
- No ads — including the launch splash ad — and a download button right in the feed,
- beside like, comment and share, for the video actually on screen, at the best quality
- TikTok offers — and photo posts save as photos, every image in the post. A seek bar
- that stays under the video instead of appearing only while you drag. Three separate
- privacy switches: no story-seen mark, no read receipt sent for a message, no
- profile-view report — turn off just the one you want. Plus the jailbreak hidden from
- every check TikTok asks. Hold two fingers anywhere in TikTok for a real settings
- screen — a switch and an explanation for each feature, what has been resolved for
- download, and live numbers behind every hook.
- .
- ▍GROWING
- New Albrhi tweaks arrive in this same package and appear in the same list, so there is
- never a second thing to install.
- .
- Arabic and English throughout.
- .
- Developed by Ibrahim Ismail AL-Rahn. Open source under the GNU GPL v3. Where a tweak
- carries code from another open-source project, that project is credited in Settings,
- Albrhi, About and in NOTICE.md; the Instagram tweak began from SCInsta by SoCuul and
- has since grown far beyond it.
-Homepage: https://github.com/ibrahim2100/albrhi-repo
-Maintainer: Ibrahim Ismail AL-Rahn <ibrahimalrahan01@gmail.com>
-Author: Ibrahim Ismail AL-Rahn
+Package: com.gilshahar7.raisetoanswer
+Name: RaiseToAnswer
+Description: Answer incoming calls by raising the phone to your ear.
+Maintainer: gilshahar7
+Author: gilshahar7
 Section: Tweaks
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.albrhi.roothide, com.albrhi.tweak, com.albrhi.tweak.roothide, com.albrhi.youtube, com.albrhi.youtube.roothide, com.albrhi.twitter, com.albrhi.twitter.roothide, com.albrhi.tiktok, com.albrhi.tiktok.roothide, com.albrhi.ytmusic, com.albrhi.ytmusic.roothide, com.albrhi.panel, com.albrhi.panel.roothide, com.dvntm.ytmultimate
-Replaces: com.albrhi.tweak, com.albrhi.tweak.roothide, com.albrhi.youtube, com.albrhi.youtube.roothide, com.albrhi.twitter, com.albrhi.twitter.roothide, com.albrhi.tiktok, com.albrhi.tiktok.roothide, com.albrhi.ytmusic, com.albrhi.ytmusic.roothide, com.albrhi.panel, com.albrhi.panel.roothide
-Tag: role::enduser
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Architecture: iphoneos-arm64
-Installed-Size: 1832
-Filename: ./debs/com.albrhi_1.135.0_iphoneos-arm64.deb
-Size: 2832576
-MD5sum: 40df8c8cdb2691b552f2ca40071a058c
-SHA1: c8a010c93460c742ef73621366554a0fc0df8157
-SHA256: 85cb1774e2375808abef306c1879a714499a4f34294c00e409a2f511f63c9bfd
-SileoDepiction: https://BekEs-505.github.io/depictions/com.albrhi/depiction.json
-Depiction: https://BekEs-505.github.io/depictions/com.albrhi/index.html
+Version: 1.0.0
+Installed-Size: 480
+Filename: ./debs/com.gilshahar7.raisetoanswer_1.0.0_iphoneos-arm64.deb
+Size: 51690
+MD5sum: 66a7d171bd202eea62a1bd7d0ee2066d
+SHA1: 9b7000311aae134e5c0fec6c44da73db653f9798
+SHA256: 754f5e68dd6c0413c67839d88bb33b4c6899b3321146da702ffb14c14b3276d8
+SileoDepiction: https://BekEs-505.github.io/depictions/com.gilshahar7.raisetoanswer/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.gilshahar7.raisetoanswer/index.html
