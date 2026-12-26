@@ -307,7 +307,7 @@ body{
 
 </div>
 
-<!-- SparkMD5 فقط — تمت إزالة LZMA-JS لأنه لا يدعم XZ -->
+<!-- SparkMD5 فقط -->
 <script src="https://cdn.jsdelivr.net/npm/spark-md5@3.0.2/spark-md5.min.js"></script>
 
 <script>
@@ -372,7 +372,7 @@ function extFromName(name) {
 }
 
 /* ═══════════════════════════════════════════════════════════
-   AR PARSER — يتعامل مع تنسيق ar القياسي لملفات .deb
+   AR PARSER
    ═══════════════════════════════════════════════════════════ */
 function parseAr(u8) {
   const dec = new TextDecoder();
@@ -406,10 +406,11 @@ function extractFileFromTar(tar, targetNames) {
   let pendingLongName = null;
   let pendingPaxPath = null;
 
+  const targets = targetNames.map(t => t.replace(/^\.\//, '').replace(/^\//, ''));
+
   while (off + 512 <= tar.length) {
     const hdr = tar.slice(off, off + 512);
 
-    // نهاية الأرشيف: كتلتان صفريتان
     if (hdr[0] === 0 && hdr[1] === 0) break;
 
     const rawName = dec.decode(hdr.slice(0, 100)).replace(/\0.*/, '');
@@ -420,14 +421,14 @@ function extractFileFromTar(tar, targetNames) {
     const dataStart = off + 512;
     const dataEnd   = Math.min(dataStart + size, tar.length);
 
-    // GNU long name (type 'L')
+    // GNU long name
     if (type === 'L') {
       pendingLongName = dec.decode(tar.slice(dataStart, dataEnd)).replace(/\0.*/, '');
       off = Math.ceil(dataEnd / 512) * 512;
       continue;
     }
 
-    // PAX extended header (type 'x' أو 'g')
+    // PAX extended header
     if (type === 'x' || type === 'g') {
       const paxData = dec.decode(tar.slice(dataStart, dataEnd));
       for (const line of paxData.split('\n')) {
@@ -438,16 +439,14 @@ function extractFileFromTar(tar, targetNames) {
       continue;
     }
 
-    // اسم الملف الكامل: prefix + name أو longName أو paxPath
     let fullName = rawName;
     if (prefix) fullName = prefix + '/' + rawName;
     if (pendingLongName) { fullName = pendingLongName; pendingLongName = null; }
     if (pendingPaxPath)  { fullName = pendingPaxPath;  pendingPaxPath  = null; }
 
-    // تطبيع الاسم: إزالة "./" البادئة والشرطة الأخيرة
-    const normalized = fullName.replace(/^\.\//, '').replace(/\/$/, '');
+    const normalized = fullName.replace(/^\.\//, '').replace(/^\//, '').replace(/\/$/, '');
 
-    if (targetNames.some(t => normalized === t.replace(/^\.\//, ''))) {
+    if (targets.some(t => normalized === t)) {
       return tar.slice(dataStart, dataEnd);
     }
 
@@ -465,30 +464,64 @@ async function decompressGzip(u8) {
 }
 
 /**
- * فك ضغط XZ — يستخدم DecompressionStream('xz') إن وُجد،
- * وإلا يستورد مكتبة xz-decompress التي تدعم XZ فعلاً.
- * (LZMA-JS القديم كان يفشل مع .xz لأنها تدعم .lzma الخام فقط)
+ * فك ضغط XZ بشكل موثوق:
+ *  1) DecompressionStream('xz') إن دعمه المتصفح
+ *  2) xz-decompress عبر عدة CDNs وبعدة أنماط تصدير
  */
 async function decompressXz(u8) {
-  // محاولة أولى: DecompressionStream الأصلي
+  // 1) محاولة أصلية
   if (typeof DecompressionStream !== 'undefined') {
     try {
       const stream = new Blob([u8]).stream().pipeThrough(new DecompressionStream('xz'));
       return new Uint8Array(await new Response(stream).arrayBuffer());
+    } catch (e) { /* غير مدعوم */ }
+  }
+
+  // 2) xz-decompress من عدة CDNs
+  const cdns = [
+    'https://esm.sh/xz-decompress@0.2.3',
+    'https://esm.sh/xz-decompress',
+    'https://cdn.jsdelivr.net/npm/xz-decompress@0.2.3/+esm',
+    'https://cdn.jsdelivr.net/npm/xz-decompress/+esm',
+    'https://cdn.skypack.dev/xz-decompress',
+  ];
+
+  const errors = [];
+
+  for (const url of cdns) {
+    try {
+      logLine(`  · تجربة ${url}`, 'info');
+      const mod = await import(url);
+
+      // جرّب decompressXz أولاً (أبسط)
+      const decFn =
+        mod.decompressXz ||
+        mod.default?.decompressXz ||
+        mod['module.exports']?.decompressXz;
+      if (typeof decFn === 'function') {
+        logLine(`    ✓ decompressXz`, 'info');
+        const result = await decFn(u8);
+        return new Uint8Array(result);
+      }
+
+      // جرّب XzReadableStream
+      const StreamCtor =
+        mod.XzReadableStream ||
+        mod.default?.XzReadableStream ||
+        (typeof mod.default === 'function' ? mod.default : null);
+      if (typeof StreamCtor === 'function') {
+        logLine(`    ✓ XzReadableStream`, 'info');
+        const stream = new Blob([u8]).stream().pipeThrough(new StreamCtor());
+        return new Uint8Array(await new Response(stream).arrayBuffer());
+      }
+
+      errors.push(`${url} → لا صادرات مناسبة (مفاتيح: ${Object.keys(mod).join(',') || 'فارغ'})`);
     } catch (e) {
-      // النيابة غير مدعومة — نكمل للمكتبة
+      errors.push(`${url} → ${e.message}`);
     }
   }
-  // مكتبة xz-decompress (WebAssembly) — تدعم XZ و LZMA2
-  try {
-    const { XzReadableStream } = await import(
-      'https://cdn.jsdelivr.net/npm/xz-decompress@0.2.3/+esm'
-    );
-    const stream = new Blob([u8]).stream().pipeThrough(new XzReadableStream());
-    return new Uint8Array(await new Response(stream).arrayBuffer());
-  } catch (e) {
-    throw new Error('تعذر فك ضغط XZ: ' + (e.message || e));
-  }
+
+  throw new Error('تعذر فك ضغط XZ. التفاصيل: ' + errors.join(' | '));
 }
 
 async function decompressZstd(u8) {
@@ -504,7 +537,7 @@ async function decompressZstd(u8) {
 }
 
 /* ═══════════════════════════════════════════════════════════
-   DEB PARSER — يقرأ control.tar.* بأي ضغط
+   DEB PARSER
    ═══════════════════════════════════════════════════════════ */
 function parseControlFields(text) {
   const fields = [];
@@ -544,11 +577,9 @@ async function parseDeb(file) {
   } else if (cname.endsWith('.zst') || cname.endsWith('.zstd')) {
     tarData = await decompressZstd(controlEntry.data);
   } else if (cname.endsWith('.lzma')) {
-    // .lzma الخام — نجرّب XZ أولاً ثم نرجع للخام
     try { tarData = await decompressXz(controlEntry.data); }
     catch (e) { tarData = controlEntry.data; }
   } else {
-    // أرشيف tar غير مضغوط
     tarData = controlEntry.data;
   }
 
@@ -557,6 +588,21 @@ async function parseDeb(file) {
     'control', './control', 'DEBIAN/control', './DEBIAN/control'
   ]);
   if (!controlBuf) {
+    // تشخيص: اطبع أسماء كل الملفات داخل tar
+    const names = [];
+    const dec = new TextDecoder();
+    let o = 0;
+    while (o + 512 <= tarData.length) {
+      const h = tarData.slice(o, o + 512);
+      if (h[0] === 0 && h[1] === 0) break;
+      const n = dec.decode(h.slice(0, 100)).replace(/\0.*/, '');
+      const p = dec.decode(h.slice(345, 500)).replace(/\0.*/, '');
+      const t = String.fromCharCode(h[156]);
+      const s = parseInt(dec.decode(h.slice(124, 136)).replace(/\0.*/, '').trim(), 8) || 0;
+      names.push(`${p ? p + '/' : ''}${n} (type=${t}, size=${s})`);
+      o = Math.ceil((o + 512 + s) / 512) * 512;
+    }
+    logLine('محتويات control.tar: ' + names.join(' | '), 'info');
     throw new Error('لم يتم العثور على ملف control داخل control.tar');
   }
 
