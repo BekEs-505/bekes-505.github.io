@@ -394,8 +394,7 @@ function parseAr(u8) {
 }
 
 /* ───────────────────────────────────────────────────────────
-   تطبيع أسماء مدخلات tar:
-   يحذف أي بادئة ./ متكررة وأي شرطة مائلة أخيرة
+   تطبيع أسماء مدخلات tar
    ─────────────────────────────────────────────────────────── */
 function normalizeTarName(name) {
   if (!name) return '';
@@ -403,12 +402,7 @@ function normalizeTarName(name) {
 }
 
 /* ───────────────────────────────────────────────────────────
-   استخراج ملف من tar مع دعم كامل لـ:
-   • PAX extended headers (type 'x') — قراءة path override
-   • PAX global headers   (type 'g') — قراءة path العام
-   • GNU long names       (type 'L') — الاسم الحقيقي في البيانات
-   • فحص نهاية الأرشيف بذكاء: بلوك 512 بايت كامل أصفار
-     (وليس فقط أول بايتين — لأن مدخل PAX قد يكون حقل اسمه فارغاً)
+   استخراج ملف من tar مع دعم PAX + GNU long names
    ─────────────────────────────────────────────────────────── */
 function extractFileFromTar(tar, targetName) {
   const dec = new TextDecoder();
@@ -420,7 +414,6 @@ function extractFileFromTar(tar, targetName) {
   while (off + 512 <= tar.length) {
     const hdr = tar.slice(off, off + 512);
 
-    // فحص نهاية الأرشيف الحقيقي: 512 بايت كلها أصفار
     let allZero = true;
     for (let i = 0; i < 512; i++) { if (hdr[i] !== 0) { allZero = false; break; } }
     if (allZero) break;
@@ -432,7 +425,6 @@ function extractFileFromTar(tar, targetName) {
     const dataStart = off + 512;
     const dataEnd = dataStart + size;
 
-    // ترويسة PAX ممتدة (x) أو عامة (g)
     if (type === 'x' || type === 'g') {
       const paxText = dec.decode(tar.slice(dataStart, dataEnd));
       let pos = 0;
@@ -459,7 +451,6 @@ function extractFileFromTar(tar, targetName) {
       continue;
     }
 
-    // اسم طويل GNU (type 'L') — البيانات هي الاسم الحقيقي
     if (type === 'L') {
       paxPath = dec.decode(tar.slice(dataStart, dataEnd)).replace(/\0.*/, '');
       off = Math.ceil(dataEnd / 512) * 512;
@@ -483,13 +474,24 @@ async function decompressGzip(u8) {
   const stream = new Blob([u8]).stream().pipeThrough(new DecompressionStream('gzip'));
   return new Uint8Array(await new Response(stream).arrayBuffer());
 }
+
+/* فك ضغط LZMA — مع validation لكشف النتيجة الفارغة (مؤشر XZ غير مدعوم) */
 function decompressXz(u8) {
   return new Promise((resolve, reject) => {
     if (typeof LZMA === 'undefined') { reject(new Error('مكتبة LZMA غير محمّلة')); return; }
-    try { LZMA.decompress(u8, result => resolve(new Uint8Array(result)), reject); }
-    catch (e) { reject(e); }
+    try {
+      LZMA.decompress(u8, result => {
+        const bytes = new Uint8Array(result);
+        if (bytes.length === 0) {
+          reject(new Error('نتيجة فك ضغط XZ فارغة — قد تكون صيغة XZ غير مدعومة من LZMA1'));
+        } else {
+          resolve(bytes);
+        }
+      }, reject);
+    } catch (e) { reject(e); }
   });
 }
+
 function parseControlFields(text) {
   const fields = [];
   const lines = text.split(/\r?\n/);
@@ -504,38 +506,138 @@ function parseControlFields(text) {
   }
   return fields;
 }
+
+/* ═══════════════════════════════════════════════════════════
+   LIBARCHIVE.JS — تحميل lazily عند الحاجة فقط
+   ═══════════════════════════════════════════════════════════ */
+let _libarchivePromise = null;
+
+function loadLibarchive() {
+  if (window.Archive && typeof window.Archive.open === 'function') {
+    return Promise.resolve();
+  }
+  if (_libarchivePromise) return _libarchivePromise;
+  _libarchivePromise = new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = 'https://cdn.jsdelivr.net/npm/libarchive.js@2.0.2/dist/main.js';
+    script.onload = () => {
+      try {
+        if (window.Archive && typeof window.Archive.init === 'function') {
+          window.Archive.init({
+            workerUrl: 'https://cdn.jsdelivr.net/npm/libarchive.js@2.0.2/dist/worker-bundle.js'
+          });
+        }
+      } catch (e) { console.warn('Archive.init error:', e); }
+      if (!window.Archive) {
+        reject(new Error('libarchive.js لم يتم تحميله بشكل صحيح'));
+      } else {
+        resolve();
+      }
+    };
+    script.onerror = () => reject(new Error('فشل تحميل libarchive.js من CDN'));
+    document.head.appendChild(script);
+  });
+  return _libarchivePromise;
+}
+
+/**
+ * استخراج control من control.tar.* عبر libarchive.js
+ * (يدعم xz, zstd, lzma, gzip, bzip2 وكل ما يدعمه libarchive)
+ */
+async function extractControlWithLibarchive(controlTarData, controlTarName, rawDebData) {
+  await loadLibarchive();
+  const Archive = window.Archive;
+  if (!Archive) throw new Error('libarchive.js غير متاح');
+
+  const tarFile = new File(
+    [controlTarData],
+    controlTarName || 'control.tar.xz',
+    { type: 'application/octet-stream' }
+  );
+
+  const archive = await Archive.open(tarFile);
+  const files = await archive.getFilesArray();
+
+  let controlEntry = null;
+  for (const f of files) {
+    const p = String(f.path || '').replace(/^\.\//, '').replace(/^\/+/, '');
+    if (p === 'control') { controlEntry = f; break; }
+  }
+  if (!controlEntry) {
+    const listing = files.map(f => f.path).join(', ') || '(فارغ)';
+    throw new Error('لم يتم العثور على control في tar — المحتويات: ' + listing);
+  }
+
+  const controlBytes = new Uint8Array(await controlEntry.file.arrayBuffer());
+  const controlText = new TextDecoder().decode(controlBytes);
+  return {
+    fields: parseControlFields(controlText),
+    controlText,
+    rawData: rawDebData
+  };
+}
+
+/* ═══════════════════════════════════════════════════════════
+   parseDeb — مسار عادي + fallback تلقائي إلى libarchive
+   ═══════════════════════════════════════════════════════════ */
 async function parseDeb(file) {
   const ab = await file.arrayBuffer();
   const u8 = new Uint8Array(ab);
-  const arEntries = parseAr(u8);
-  const controlEntry = arEntries.find(e => e.name.startsWith('control.tar'));
-  if (!controlEntry) throw new Error('لم يتم العثور على control.tar.*');
-  let tarData;
-  if (controlEntry.name.endsWith('.gz')) tarData = await decompressGzip(controlEntry.data);
-  else if (controlEntry.name.endsWith('.xz') || controlEntry.name.endsWith('.lzma')) tarData = await decompressXz(controlEntry.data);
-  else if (controlEntry.name.endsWith('.zst') || controlEntry.name.endsWith('.zstd')) throw new Error('ضغط zstd غير مدعوم');
-  else tarData = controlEntry.data;
-  const controlBuf = extractFileFromTar(tarData, './control') || extractFileFromTar(tarData, 'control');
-  if (!controlBuf) {
-    // تشخيص: نعرض الملفات الموجودة داخل control.tar لمساعدة المستخدم
-    const dec2 = new TextDecoder();
-    const found = [];
-    let off2 = 0;
-    while (off2 + 512 <= tarData.length) {
-      const hdr2 = tarData.slice(off2, off2 + 512);
-      let az = true;
-      for (let i = 0; i < 512; i++) { if (hdr2[i] !== 0) { az = false; break; } }
-      if (az) break;
-      const nm = dec2.decode(hdr2.slice(0, 100)).replace(/\0.*/, '');
-      const tp = String.fromCharCode(hdr2[156]);
-      const sz = parseInt(dec2.decode(hdr2.slice(124, 136)).replace(/\0.*/, '').trim(), 8) || 0;
-      found.push((nm || '(بدون اسم)') + ' [' + tp + ']');
-      off2 = Math.ceil((off2 + 512 + sz) / 512) * 512;
-    }
-    throw new Error('لم يتم العثور على ملف control. الملفات الموجودة: ' + (found.join(', ') || '(فارغ)'));
+
+  // 1) استخراج ar (لا يمكن أن يفشل لملف .deb حقيقي)
+  let arEntries;
+  try {
+    arEntries = parseAr(u8);
+  } catch (e) {
+    throw new Error('ملف .deb غير صالح: ' + e.message);
   }
-  const controlText = new TextDecoder().decode(controlBuf);
-  return { fields: parseControlFields(controlText), controlText, rawData: u8 };
+
+  const controlEntry = arEntries.find(e => e.name.startsWith('control.tar'));
+  if (!controlEntry) throw new Error('لم يتم العثور على control.tar.* في الأرشيف');
+
+  // 2) المسار العادي (يعمل لـ gzip و lzma1 و tar غير مضغوط)
+  let standardError = null;
+  try {
+    let tarData;
+    if (controlEntry.name.endsWith('.gz')) {
+      tarData = await decompressGzip(controlEntry.data);
+    } else if (controlEntry.name.endsWith('.xz') || controlEntry.name.endsWith('.lzma')) {
+      tarData = await decompressXz(controlEntry.data);
+    } else if (controlEntry.name.endsWith('.zst') || controlEntry.name.endsWith('.zstd')) {
+      throw new Error('zstd يحتاج libarchive fallback');
+    } else {
+      tarData = controlEntry.data;
+    }
+
+    if (!tarData || tarData.length === 0) {
+      throw new Error('نتيجة فك الضغط فارغة');
+    }
+
+    const controlBuf = extractFileFromTar(tarData, './control') || extractFileFromTar(tarData, 'control');
+    if (!controlBuf) throw new Error('لم يتم العثور على ملف control داخل tar');
+
+    const controlText = new TextDecoder().decode(controlBuf);
+    return { fields: parseControlFields(controlText), controlText, rawData: u8 };
+
+  } catch (e) {
+    standardError = e;
+    console.warn('Standard deb parse failed:', e.message);
+    logLine(`  ⚠ المسار العادي فشل (${e.message}) — استخدام libarchive.js...`, 'info');
+  }
+
+  // 3) Fallback: libarchive.js (يدعم xz, zstd وكل شيء)
+  try {
+    const result = await extractControlWithLibarchive(controlEntry.data, controlEntry.name, u8);
+    logLine(`  ✓ تم فك الضغط عبر libarchive.js`, 'ok');
+    return result;
+  } catch (fallbackError) {
+    console.error('Libarchive fallback failed:', fallbackError);
+    throw new Error(
+      'فشل قراءة الحزمة. ' +
+      'المسار العادي: ' + (standardError ? standardError.message : '?') +
+      ' | fallback: ' + fallbackError.message
+    );
+  }
 }
 
 /* ═══════════════════════════════════════════════════════════
