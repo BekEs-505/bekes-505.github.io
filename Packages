@@ -4817,3 +4817,43 @@ Name: Ersatz
 Author: Skitty
 SileoDepiction: https://BekEs-505.github.io/depictions/xyz.skitty.ersatz/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/xyz.skitty.ersatz/index.html
+
+Package: com.antonym.peel
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: Antony .M <ezrahftw@gmail.com>
+Author: Antony .M <ezrahftw@gmail.com>
+Installed-Size: 454
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Name: Peel
+Description: Peel a notification like a sticker to find its actions underneath.
+Tag: compatible_min::ios14.0
+Filename: ./debs/com.antonym.peel_1.0.0_iphoneos-arm64.deb
+Size: 37802
+MD5sum: 7c796d5d113e8f03bfb7a8c315108a40
+SHA1: 17f0da9a04e169923df0c5182d24e6aee85c7baf
+SHA256: 5f23f23239bcf376ffbb43381a06d9aae25f2ec8b5d8ec8ec1b6edcfabb3dad7
+SileoDepiction: https://BekEs-505.github.io/depictions/com.antonym.peel/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.antonym.peel/index.html
+
+Package: com.kitsudo.voxora
+Name: Voxora (Rootless)
+Description: Live pitch effects, a floating mixer and system voices in Settings.
+Maintainer: Kitsudo
+Author: Kitsudo
+Section: Tweaks
+Homepage: https://k37ios.pages.dev
+Conflicts: com.bvn.ghostboard.rl, com.bvn.ghostboard
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, uikittools
+Recommends: com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 912
+Filename: ./debs/com.kitsudo.voxora_1.0.0_iphoneos-arm64 2.deb
+Size: 103972
+MD5sum: 30b377bdc23459b0505495f749f5e1e5
+SHA1: a3c773c52f61e97e638bcae78a4623385b7586c3
+SHA256: fb577a5531f77fd5d3ed2d7a0570ab14ff4e39a5750a90d0245bd8b1865dac22
+SileoDepiction: https://BekEs-505.github.io/depictions/com.kitsudo.voxora/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.kitsudo.voxora/index.html
