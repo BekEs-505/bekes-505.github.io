@@ -1561,21 +1561,20 @@ SileoDepiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtiktok/depic
 Depiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtiktok/index.html
 
 Package: com.fahd.fahdtwitter
-Architecture: iphoneos-arm64
-Version: 3.0.2
-Section: Tweaks
-Maintainer: Fahd
-Installed-Size: 10868
-Depends: mobilesubstrate
-Filename: ./debs/com.fahd.fahdtwitter_3.0.2_iphoneos-arm64.deb
-Size: 2725898
-MD5sum: 1e38023aae49b1cc73d8f8b0a726ca30
-SHA1: 06c18e259ec561b33929da2ecfd75845d9aba570
-SHA256: 40a357906ebce725bf8ca6e0a80ab5d612e96a05cf1f705632b052da878680be
-SHA512: 18507687e27ae93fb9ddfc77f0e9509344dd45c93967a0089a6ac1f19aadcad9539bbb6f032940082f7400185466e575f4d9fc860bffa33ed91e1615e1dac27a
-Description: FahdTwitter V3 لتطبيق X - تجربة فاخرة متكاملة، تصميم جديد بالكامل، حفظ الوسائط والصوتيات، وتخصيص شامل للواجهة.
 Name: FahdTwitter
+Depends: mobilesubstrate
+Description: FahdTwitter V3 لتطبيق X - تجربة فاخرة متكاملة، تصميم جديد بالكامل، حفظ الوسائط والصوتيات، وتخصيص شامل للواجهة.
+Maintainer: Fahd
 Author: Fahd
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.0.3
+Installed-Size: 10916
+Filename: ./debs/com.fahd.fahdtwitter_3.0.3_iphoneos-arm64.deb
+Size: 2738628
+MD5sum: 4a045e7bea6ab8ca393bbea3dc88329d
+SHA1: 539669083c99831f5657aded0ef7706105378f95
+SHA256: 9e3f95932c85cddaa6e02beec185f6ef7b25b3965d786c203b4388508e00001f
 SileoDepiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtwitter/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.fahd.fahdtwitter/index.html
 
