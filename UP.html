@@ -392,27 +392,93 @@ function parseAr(u8) {
   }
   return entries;
 }
+
+/* ───────────────────────────────────────────────────────────
+   تطبيع أسماء مدخلات tar:
+   يحذف أي بادئة ./ متكررة وأي شرطة مائلة أخيرة
+   ─────────────────────────────────────────────────────────── */
+function normalizeTarName(name) {
+  if (!name) return '';
+  return String(name).replace(/^(\.\/)+/, '').replace(/\/+$/, '');
+}
+
+/* ───────────────────────────────────────────────────────────
+   استخراج ملف من tar مع دعم كامل لـ:
+   • PAX extended headers (type 'x') — قراءة path override
+   • PAX global headers   (type 'g') — قراءة path العام
+   • GNU long names       (type 'L') — الاسم الحقيقي في البيانات
+   • فحص نهاية الأرشيف بذكاء: بلوك 512 بايت كامل أصفار
+     (وليس فقط أول بايتين — لأن مدخل PAX قد يكون حقل اسمه فارغاً)
+   ─────────────────────────────────────────────────────────── */
 function extractFileFromTar(tar, targetName) {
   const dec = new TextDecoder();
+  const targetNorm = normalizeTarName(targetName);
   let off = 0;
+  let paxPath = null;
+  let globalPaxPath = null;
+
   while (off + 512 <= tar.length) {
     const hdr = tar.slice(off, off + 512);
-    if (hdr[0] === 0 && hdr[1] === 0) break;
-    let name = dec.decode(hdr.slice(0, 100)).replace(/\0.*/, '');
+
+    // فحص نهاية الأرشيف الحقيقي: 512 بايت كلها أصفار
+    let allZero = true;
+    for (let i = 0; i < 512; i++) { if (hdr[i] !== 0) { allZero = false; break; } }
+    if (allZero) break;
+
+    const name = dec.decode(hdr.slice(0, 100)).replace(/\0.*/, '');
     const type = String.fromCharCode(hdr[156]);
     const sizeStr = dec.decode(hdr.slice(124, 136)).replace(/\0.*/, '').trim();
     const size = parseInt(sizeStr, 8) || 0;
     const dataStart = off + 512;
     const dataEnd = dataStart + size;
-    if (type === 'x' || type === 'g') { off = Math.ceil(dataEnd / 512) * 512; continue; }
-    if (name === targetName || name === './' + targetName || name === targetName.replace(/^\.\//, '')) {
+
+    // ترويسة PAX ممتدة (x) أو عامة (g)
+    if (type === 'x' || type === 'g') {
+      const paxText = dec.decode(tar.slice(dataStart, dataEnd));
+      let pos = 0;
+      while (pos < paxText.length) {
+        const sp = paxText.indexOf(' ', pos);
+        if (sp === -1) break;
+        const len = parseInt(paxText.slice(pos, sp), 10);
+        if (isNaN(len) || len <= 0) break;
+        const recEnd = pos + len - 1;
+        if (recEnd > paxText.length) break;
+        const record = paxText.slice(sp + 1, recEnd);
+        const eq = record.indexOf('=');
+        if (eq > 0) {
+          const key = record.slice(0, eq);
+          const value = record.slice(eq + 1);
+          if (key === 'path') {
+            if (type === 'x') paxPath = value;
+            else globalPaxPath = value;
+          }
+        }
+        pos += len;
+      }
+      off = Math.ceil(dataEnd / 512) * 512;
+      continue;
+    }
+
+    // اسم طويل GNU (type 'L') — البيانات هي الاسم الحقيقي
+    if (type === 'L') {
+      paxPath = dec.decode(tar.slice(dataStart, dataEnd)).replace(/\0.*/, '');
+      off = Math.ceil(dataEnd / 512) * 512;
+      continue;
+    }
+
+    const effectiveName = paxPath !== null ? paxPath : (globalPaxPath || name);
+    paxPath = null;
+
+    if (normalizeTarName(effectiveName) === targetNorm ||
+        normalizeTarName(name) === targetNorm) {
       return tar.slice(dataStart, dataEnd);
     }
-    if (!name && size === 0) break;
+
     off = Math.ceil(dataEnd / 512) * 512;
   }
   return null;
 }
+
 async function decompressGzip(u8) {
   const stream = new Blob([u8]).stream().pipeThrough(new DecompressionStream('gzip'));
   return new Uint8Array(await new Response(stream).arrayBuffer());
@@ -450,7 +516,24 @@ async function parseDeb(file) {
   else if (controlEntry.name.endsWith('.zst') || controlEntry.name.endsWith('.zstd')) throw new Error('ضغط zstd غير مدعوم');
   else tarData = controlEntry.data;
   const controlBuf = extractFileFromTar(tarData, './control') || extractFileFromTar(tarData, 'control');
-  if (!controlBuf) throw new Error('لم يتم العثور على ملف control');
+  if (!controlBuf) {
+    // تشخيص: نعرض الملفات الموجودة داخل control.tar لمساعدة المستخدم
+    const dec2 = new TextDecoder();
+    const found = [];
+    let off2 = 0;
+    while (off2 + 512 <= tarData.length) {
+      const hdr2 = tarData.slice(off2, off2 + 512);
+      let az = true;
+      for (let i = 0; i < 512; i++) { if (hdr2[i] !== 0) { az = false; break; } }
+      if (az) break;
+      const nm = dec2.decode(hdr2.slice(0, 100)).replace(/\0.*/, '');
+      const tp = String.fromCharCode(hdr2[156]);
+      const sz = parseInt(dec2.decode(hdr2.slice(124, 136)).replace(/\0.*/, '').trim(), 8) || 0;
+      found.push((nm || '(بدون اسم)') + ' [' + tp + ']');
+      off2 = Math.ceil((off2 + 512 + sz) / 512) * 512;
+    }
+    throw new Error('لم يتم العثور على ملف control. الملفات الموجودة: ' + (found.join(', ') || '(فارغ)'));
+  }
   const controlText = new TextDecoder().decode(controlBuf);
   return { fields: parseControlFields(controlText), controlText, rawData: u8 };
 }
@@ -496,12 +579,6 @@ function setField(fields, key, value) {
   fields.push([key, value]);
 }
 
-/**
- * فرض Section: Tweaks على مصفوفة حقول.
- * - إذا وُجد حقل Section → يُغيَّر إلى Tweaks
- * - إذا لم يوجد → يُضاف بعد Version (أو في النهاية)
- * يرجع مصفوفة جديدة بدون تعديل الأصلية.
- */
 function forceSectionTweaks(fields) {
   const out = fields.map(f => [...f]);
   let hasSection = false;
@@ -524,10 +601,6 @@ function forceSectionTweaks(fields) {
   return out;
 }
 
-/**
- * بناء stanza حزمة جديدة — يفرض Section: Tweaks ويضيف Depiction و SileoDepiction دائماً.
- * (سطر Icon محذوف من هنا)
- */
 function buildPackageStanza(pkg, baseUrl) {
   const skipKeys = new Set([
     'SileoDepiction','Depiction','Icon','Filename',
@@ -547,10 +620,6 @@ function buildPackageStanza(pkg, baseUrl) {
   return out.join('\n');
 }
 
-/**
- * دمج الحزم الجديدة مع القائمة الموجودة — يفرض Section: Tweaks ويضمن وجود Depiction و SileoDepiction دائماً.
- * (حقل Icon محذوف من الحزم الموجودة أيضاً)
- */
 function buildPackagesText(existing, newPkgs, baseUrl) {
   const map = new Map();
   for (const fields of existing) {
@@ -767,13 +836,6 @@ async function getBranchSnapshot(token, owner, repo, branch) {
   }
 }
 
-/**
- * قراءة نص ملف من المستودع بشكل موثوق:
- *  1) GitHub Blob API عبر sha الموجود في snapshot (يعمل مع المستودعات الخاصة ولا يتأثر بكاش raw)
- *  2) Contents API (للملفات خارج snapshot مثل ملفات الأوصاف/التواصل)
- *  3) raw.githubusercontent كاحتياط أخير
- * يرجع النص، أو null إذا كان الملف غير موجود أو تعذّرت قراءته.
- */
 async function fetchRepoFileText(token, owner, repo, branch, path, snapshot) {
   if (snapshot && snapshot.fileMap && snapshot.fileMap[path]) {
     try {
