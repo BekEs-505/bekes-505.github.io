@@ -3752,22 +3752,21 @@ SileoDepiction: https://BekEs-505.github.io/depictions/twitter.nowesr1.location-
 Depiction: https://BekEs-505.github.io/depictions/twitter.nowesr1.location-spoofer/index.html
 
 Package: uk.551.wamsgfix
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Section: Tweaks
+Name: WAMsgFix
+Description: Fixes ordinary messages stuck on one tick in WhatsApp Messenger 25.1.80 by sending a current reporting token version.
 Maintainer: 551.UK
-Installed-Size: 168
+Author: 551.UK
+Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 12.0)
 Conflicts: uk.551.watextcompat, uk.551.wareporttoken, uk.551.watokenfix
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 168
 Filename: ./debs/uk.551.wamsgfix_1.0.0_iphoneos-arm64.deb
 Size: 3720
 MD5sum: 69464ae700d0ff4510882713979ed30a
 SHA1: ae28203435c26bbb8c69a2a01ad1fd560bf863df
 SHA256: bf60d9f4bb4b5dfeaa79520448bd6ebddb5dfcd3949a2c6d2fe9c15c30ccb5b4
-SHA512: 6220556b607c3e455fa7868b83ab84746cda333f97b73d0e5c6eb9605ed6f97810570606818e74222fb882cbabb8211c926bdd0af396d0fb9fd1fd5ce9f4859e
-Description: Fixes ordinary messages stuck on one tick in WhatsApp Messenger 25.1.80 by sending a current reporting token version.
-Name: WAMsgFix
-Author: 551.UK
 SileoDepiction: https://BekEs-505.github.io/depictions/uk.551.wamsgfix/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/uk.551.wamsgfix/index.html
 
@@ -3796,56 +3795,53 @@ SileoDepiction: https://BekEs-505.github.io/depictions/uk.invoxiplaygames.ahahah
 Depiction: https://BekEs-505.github.io/depictions/uk.invoxiplaygames.ahahah/index.html
 
 Package: uk.local.faceosversion
+Name: FaceOSVersion
+Description: Jailbreak tweak that spoofs iOS version identifiers within Facebook to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Maintainer: 551UK & Kernelrw
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.0.0
-Section: Tweaks
-Maintainer: 551UK & Kernelrw
 Installed-Size: 632
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: ./debs/uk.local.faceosversion_1.0.0_iphoneos-arm64.deb
 Size: 67892
 MD5sum: bde3738a450776075c449285cf7846a3
 SHA1: fe46de4880b6f23acfce5b155355859c583ae42a
 SHA256: 3ca249bff6bac374f8322960b1d4a7ad796ded43e564c3f44359a8874f133b5e
-SHA512: cab197ef7197cffeced59e30f8c323df601495679822b9f1a9f5bc9d4be56888c839bbb91c9edd06ab74e7156840c74db7cf5dff466573f4f442d0119786c222
-Description: Jailbreak tweak that spoofs iOS version identifiers within Facebook to help maintain compatibility and suppress outdated iOS warnings on older firmware.
-Name: FaceOSVersion
 SileoDepiction: https://BekEs-505.github.io/depictions/uk.local.faceosversion/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/uk.local.faceosversion/index.html
 
 Package: uk.local.igosversion
+Name: IGOSVersion
+Description: Jailbreak tweak that spoofs iOS version identifiers within Instagram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Maintainer: 551UK & Kernelrw
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.0.0
-Section: Tweaks
-Maintainer: 551UK & Kernelrw
 Installed-Size: 632
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Filename: ./debs/uk.local.igosversion_v1.0.0_iphoneos-arm64.deb
+Filename: ./debs/uk.local.igosversion_1.0.0_iphoneos-arm64.deb
 Size: 73608
 MD5sum: 5c386635774e301a373f989fa60ddb41
 SHA1: d905714fbc748a78e3554661447f207e6efb7590
 SHA256: 172fec3588afe0199a6eee70b833535eeee633d548ea0954021a8db2d248055f
-SHA512: 026144859b88ac4bc46a40621e3de7b9abcee026b6371afc392b4eae5c02133c8c3993ee962701407683588ab6f377419cf0d832deefe0db635fab6e3dacd39f
-Description: Jailbreak tweak that spoofs iOS version identifiers within Instagram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
-Name: IGOSVersion
 SileoDepiction: https://BekEs-505.github.io/depictions/uk.local.igosversion/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/uk.local.igosversion/index.html
 
 Package: uk.local.teleosversion
+Name: TeleOSVersion
+Description: Jailbreak tweak that spoofs iOS version identifiers within Telegram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
+Maintainer: 551UK & Kernelrw
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
 Version: 1.0.0
-Section: Tweaks
-Maintainer: 551UK
 Installed-Size: 632
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Filename: ./debs/uk.local.teleosversion_1.0.0_iphoneos-arm64.deb
-Size: 67924
-MD5sum: 52b2f5366cf57a6e6710c08358578f44
-SHA1: ff14e980b52860a58accd53c4e7dbddc5cd1e906
-SHA256: fb78870d2b5efeae97b730091e3bf832678ba38c1d56c246afd936f3514d5e2d
-SHA512: 84a11f8bed7bc3606f4264d7695b930eadd0823c6b3a819f99fdfe9b206bf4e80ef0892b4945c4806bcc5645fd016d1f2e8c0709890a1e0e515addc6e7b561d7
-Description: Jailbreak tweak that spoofs iOS version identifiers within Telegram to help maintain compatibility and suppress outdated iOS warnings on older firmware.
-Name: TeleOSVersion
+Size: 68008
+MD5sum: a4c1c392deecc2981d2c482390ce5ef3
+SHA1: e2748ddc021f9b07ad0efb0321ce031d4e325941
+SHA256: a710073859ae171c5d5528d979c8edd68f49e7d6bafd1b937f78bebc4f9aa4fb
 SileoDepiction: https://BekEs-505.github.io/depictions/uk.local.teleosversion/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/uk.local.teleosversion/index.html
 
@@ -4638,21 +4634,19 @@ SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.sneakycam/depic
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.sneakycam/index.html
 
 Package: xyz.cypwn.solo
-Architecture: iphoneos-arm64
-Version: 1.0.2
-Section: Tweaks
 Maintainer: CyPwn
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.oakstheawesome.solo
-Filename: ./debs/xyz.cypwn.solo_1.0.2_iphoneos-arm64.deb
-Size: 714998
-MD5sum: 1bd979405879eed2e64e3f99b01d5c72
-SHA1: c63385c10cc6570355f75f5e7e51f664a58fa355
-SHA256: 85b57eee5fe6729fd20451bc0155c3003439b2b6ec85d09056a4e63128839c3e
-SHA512: 09a600462b27bc391d5cdacc663af485e982406d72848558a1c80a14f261ebb9df49a4b6d928387513c8d1750c861296e5ba34f93226b667129dd5892884aa26
-Description: An iPhone Duo inspired UI tweak
 Name: Solo
+Description: An iPhone Duo inspired UI tweak
 Author: OaksTheAwesome
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.1
+Filename: ./debs/xyz.cypwn.solo_1.1_iphoneos-arm64.deb
+Size: 758904
+MD5sum: 33dcdfd3f21d95f148ce8332dad6a6f5
+SHA1: de27c0773ba0a4925c1f4883205f74e3c9e562b0
+SHA256: d0515da795895648229500112b0f6ab8da208dc66c2d3d1c86014ce14fb22a48
 SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.solo/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.solo/index.html
 
