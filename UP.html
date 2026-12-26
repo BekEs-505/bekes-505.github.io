@@ -307,7 +307,6 @@ body{
 
 </div>
 
-<!-- SparkMD5 فقط -->
 <script src="https://cdn.jsdelivr.net/npm/spark-md5@3.0.2/spark-md5.min.js"></script>
 
 <script>
@@ -421,14 +420,12 @@ function extractFileFromTar(tar, targetNames) {
     const dataStart = off + 512;
     const dataEnd   = Math.min(dataStart + size, tar.length);
 
-    // GNU long name
     if (type === 'L') {
       pendingLongName = dec.decode(tar.slice(dataStart, dataEnd)).replace(/\0.*/, '');
       off = Math.ceil(dataEnd / 512) * 512;
       continue;
     }
 
-    // PAX extended header
     if (type === 'x' || type === 'g') {
       const paxData = dec.decode(tar.slice(dataStart, dataEnd));
       for (const line of paxData.split('\n')) {
@@ -464,9 +461,9 @@ async function decompressGzip(u8) {
 }
 
 /**
- * فك ضغط XZ بشكل موثوق:
- *  1) DecompressionStream('xz') إن دعمه المتصفح
- *  2) xz-decompress عبر عدة CDNs وبعدة أنماط تصدير
+ * فك ضغط XZ — الإصلاح الحاسم:
+ *   XzReadableStream ترث من ReadableStream وتتطلب stream كوسيط أول.
+ *   الصحيح: new XzReadableStream(inputStream) وليس new XzReadableStream().
  */
 async function decompressXz(u8) {
   // 1) محاولة أصلية
@@ -477,13 +474,12 @@ async function decompressXz(u8) {
     } catch (e) { /* غير مدعوم */ }
   }
 
-  // 2) xz-decompress من عدة CDNs
+  // 2) xz-decompress عبر عدة CDNs
   const cdns = [
     'https://esm.sh/xz-decompress@0.2.3',
     'https://esm.sh/xz-decompress',
     'https://cdn.jsdelivr.net/npm/xz-decompress@0.2.3/+esm',
     'https://cdn.jsdelivr.net/npm/xz-decompress/+esm',
-    'https://cdn.skypack.dev/xz-decompress',
   ];
 
   const errors = [];
@@ -493,7 +489,7 @@ async function decompressXz(u8) {
       logLine(`  · تجربة ${url}`, 'info');
       const mod = await import(url);
 
-      // جرّب decompressXz أولاً (أبسط)
+      // جرّب decompressXz أولاً (دالة بسيطة)
       const decFn =
         mod.decompressXz ||
         mod.default?.decompressXz ||
@@ -504,15 +500,15 @@ async function decompressXz(u8) {
         return new Uint8Array(result);
       }
 
-      // جرّب XzReadableStream
+      // جرّب XzReadableStream — الصحيح: تمرير stream كوسيط
       const StreamCtor =
         mod.XzReadableStream ||
-        mod.default?.XzReadableStream ||
-        (typeof mod.default === 'function' ? mod.default : null);
+        mod.default?.XzReadableStream;
       if (typeof StreamCtor === 'function') {
-        logLine(`    ✓ XzReadableStream`, 'info');
-        const stream = new Blob([u8]).stream().pipeThrough(new StreamCtor());
-        return new Uint8Array(await new Response(stream).arrayBuffer());
+        logLine(`    ✓ XzReadableStream (تمرير stream)`, 'info');
+        const inputStream = new Blob([u8]).stream();
+        const xzStream = new StreamCtor(inputStream);
+        return new Uint8Array(await new Response(xzStream).arrayBuffer());
       }
 
       errors.push(`${url} → لا صادرات مناسبة (مفاتيح: ${Object.keys(mod).join(',') || 'فارغ'})`);
@@ -583,12 +579,10 @@ async function parseDeb(file) {
     tarData = controlEntry.data;
   }
 
-  // البحث عن control في كل المسارات المحتملة
   const controlBuf = extractFileFromTar(tarData, [
     'control', './control', 'DEBIAN/control', './DEBIAN/control'
   ]);
   if (!controlBuf) {
-    // تشخيص: اطبع أسماء كل الملفات داخل tar
     const names = [];
     const dec = new TextDecoder();
     let o = 0;
