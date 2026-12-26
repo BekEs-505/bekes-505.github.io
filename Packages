@@ -3233,22 +3233,21 @@ SileoDepiction: https://BekEs-505.github.io/depictions/com.7md.iqgram/depiction.
 Depiction: https://BekEs-505.github.io/depictions/com.7md.iqgram/index.html
 
 Package: com.7md.iqtelegram
-Architecture: iphoneos-arm64
-Version: 1.6
-Section: Tweaks
-Maintainer: 7md
-Installed-Size: 2156
-Depends: mobilesubstrate
-Filename: ./debs/iQTele_1.6_rootless.deb
-Size: 813144
-MD5sum: ccb422545f6c799365d348a4250ae4e0
-SHA1: 2580049c2b6a6c42a0a052ca6f3450bb7e727629
-SHA256: b3d9a2aeb26ecab6080ad8dbd6ddb9f37fb4f8a916dd3482bfd6e203374c8e9c
-SHA512: 98776fb74c451b46112a9519fabeae8fab610b78b1ff3b70beb3f0602179a54fdb00d66344321ec3911969ecef5ef52e79f50237907be5a35b93972743d0b807
-Homepage: https://t.me/r71il
-Description: best Tweak for Telegram
 Name: iQTele
+Description: best Tweak for Telegram
+Homepage: https://t.me/r71il
+Maintainer: 7md
 Author: 7md
+Section: Tweaks
+Depends: mobilesubstrate
+Architecture: iphoneos-arm64
+Version: 1.7
+Installed-Size: 2764
+Filename: ./debs/iQTele_1.7_rootless.deb
+Size: 952556
+MD5sum: e585d31599f1f898e998e88c6ce87e95
+SHA1: e20397af5ce17961c0244e26f130572fdc6fc09a
+SHA256: 7acdeca5dde8dcd4d729a88ea3617e7658712f9d83f37c96bb492b6512aa44ff
 SileoDepiction: https://BekEs-505.github.io/depictions/com.7md.iqtelegram/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.7md.iqtelegram/index.html
 
