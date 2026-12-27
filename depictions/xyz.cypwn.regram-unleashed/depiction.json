@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "*📷 No screenshots available*"
+          "markdown": "**"
         },
         {
           "class": "DepictionSpacerView",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "tabname": "Social Media",
+      "tabname": "التواصل",
       "class": "DepictionStackView",
       "views": [
         {
@@ -116,7 +116,7 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "تواصل معي على منصاتي — Follow me on social media",
+          "title": "تواصل معي على منصاتي - Follow me on social media",
           "useBoldText": false
         },
         {
@@ -140,7 +140,7 @@
         },
         {
           "class": "DepictionHeaderView",
-          "title": "📱  Social Platforms",
+          "title": "📱  المنصات",
           "useBoldText": true
         },
         {
@@ -205,7 +205,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**💬  Need help? Reach out on any platform above!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"
+          "markdown": "**💬  تحتاج مساعدة؟ تواصل معي!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"
         },
         {
           "class": "DepictionSpacerView",
@@ -214,5 +214,5 @@
       ]
     }
   ],
-  "headerImage": "https://raw.githubusercontent.com/BekEs-505/bekes-505.github.io/refs/heads/main/header.png"
+  "headerImage": "https://g.top4top.io/p_4011sd7us2.png"
 }

@@ -263,7 +263,7 @@ if screenshots:
     details_views.append({"class":"DepictionSpacerView","spacing":12})
 else:
     details_views.append({"class":"DepictionMarkdownView",
-                          "markdown":"*📷 No screenshots available*"})
+                          "markdown":"**"})
     details_views.append({"class":"DepictionSpacerView","spacing":8})
 
 details_views += [
@@ -291,14 +291,14 @@ details_views += [
 social_views = [
     {"class":"DepictionSpacerView","spacing":24},
     {"class":"DepictionHeaderView","title":"🌐  Connect With Me","useBoldText":True},
-    {"class":"DepictionSubheaderView","title":"تواصل معي على منصاتي — Follow me on social media","useBoldText":False},
+    {"class":"DepictionSubheaderView","title":"تواصل معي على منصاتي - Follow me on social media","useBoldText":False},
     {"class":"DepictionSpacerView","spacing":16},
     {"class":"DepictionMarkdownView",
      "markdown":"> **🚀 Stay Updated!**\n>\n> تابعني للحصول على آخر التحديثات والدعم الفني\n>\n> *Follow me for the latest updates & support*"},
     {"class":"DepictionSpacerView","spacing":16},
     {"class":"DepictionSeparatorView"},
     {"class":"DepictionSpacerView","spacing":12},
-    {"class":"DepictionHeaderView","title":"📱  Social Platforms","useBoldText":True},
+    {"class":"DepictionHeaderView","title":"📱  المنصات","useBoldText":True},
     {"class":"DepictionSubheaderView","title":"اضغط على أي منصة للتواصل — Tap any platform to connect","useBoldText":False},
     {"class":"DepictionSpacerView","spacing":12},
     {"class":"DepictionTableButtonView","title":"X (Twitter)",
@@ -325,14 +325,14 @@ social_views = [
     {"class":"DepictionSeparatorView"},
     {"class":"DepictionSpacerView","spacing":16},
     {"class":"DepictionMarkdownView",
-     "markdown":"**💬  Need help? Reach out on any platform above!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"},
+     "markdown":"**💬  تحتاج مساعدة؟ تواصل معي!**\n\n*يسعدني مساعدتك — شكراً لدعمك ❤️*"},
     {"class":"DepictionSpacerView","spacing":24},
 ]
 
 dep = {"minVersion":"0.1","class":"DepictionTabView","tintColor":tint,
        "tabs":[
          {"tabname":"Details","class":"DepictionStackView","views":details_views},
-         {"tabname":"Social Media","class":"DepictionStackView","views":social_views},
+         {"tabname":"التواصل","class":"DepictionStackView","views":social_views},
        ]}
 if header: dep["headerImage"] = header
 print(json.dumps(dep, indent=2, ensure_ascii=False))
@@ -358,7 +358,7 @@ PYEOF
         done ;;
     esac
   fi
-  [ -z "$SHOTS_HTML" ] && SHOTS_HTML="<div class=\"no-shots\">📷 No screenshots available</div>"
+  [ -z "$SHOTS_HTML" ] && SHOTS_HTML="<div class=\"no-shots\"></div>"
 
   X_="$X_HANDLE"; SN_="$SNAPCHAT"; TG_="$TELEGRAM"; IG_="$INSTAGRAM"; TT_="$TIKTOK"
   if [ -f "$ASSETS_DIR/social/$PKG_ID.json" ]; then

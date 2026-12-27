@@ -731,7 +731,7 @@ function buildDepictionJson(pkg, baseUrl, cfg) {
     detailsViews.push({ class: 'DepictionScreenshotsView', itemCornerRadius: 16, itemSize: '{160, 275.4}', screenshots });
     detailsViews.push({ class: 'DepictionSpacerView', spacing: 12 });
   } else {
-    detailsViews.push({ class: 'DepictionMarkdownView', markdown: '*📷 لا توجد لقطات شاشة*' });
+    detailsViews.push({ class: 'DepictionMarkdownView', markdown: '**' });
     detailsViews.push({ class: 'DepictionSpacerView', spacing: 8 });
   }
   detailsViews.push(
@@ -800,7 +800,7 @@ function buildIndexHtml(pkg, baseUrl, cfg) {
   const shots = pkg.shots || [];
   let shotsHtml = shots.length
     ? shots.map((s, i) => `<img src="${baseUrl}/assets/screenshots/${pkg.package}/${i + 1}.${s.ext}" alt="screenshot">`).join('')
-    : '<div class="no-shots">📷 لا توجد لقطات شاشة</div>';
+    : '<div class="no-shots"></div>';
   const x  = pkg.social.x         || cfg.social.x;
   const sn = pkg.social.snapchat  || cfg.social.snapchat;
   const tg = pkg.social.telegram  || cfg.social.telegram;
@@ -1030,7 +1030,7 @@ async function loadRepoPackages() {
         infoEl.innerHTML = '<strong>تعذّرت قراءة ملف Packages</strong>';
         setStatus('⚠️ ملف Packages موجود في المستودع لكن تعذّرت قراءته — أعد المحاولة', 'warn');
       } else {
-        infoEl.innerHTML = '<strong>لا توجد حزم</strong> — المستودع جاهز لكنه فارغ';
+        infoEl.innerHTML = '<strong>لا توجد حزم</strong> - المستودع جاهز لكنه فارغ';
         setStatus('ℹ️ لا توجد حزم في المستودع بعد', 'info');
       }
       return;
