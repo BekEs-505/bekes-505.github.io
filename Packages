@@ -3134,7 +3134,7 @@ Depiction: https://BekEs-505.github.io/depictions/dev.objcmsgsend.iota.ar/index.
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
-Version: 0.5.5
+Version: 0.5.6
 Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
@@ -3147,12 +3147,12 @@ Description: Run App Store apps that need a newer iOS, up to iOS 18.
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
-Installed-Size: 42890
-Filename: ./debs/dev.px86.encore-lite_0.5.5_iphoneos-arm64.deb
-Size: 4831380
-MD5sum: f4f2746ee726c265a2a6c5547667c792
-SHA1: 60fdfeb97459fdeae4203e152455753531f75345
-SHA256: 89ef592e4176979114420b891755d995b30e26f3e229f269b900f67b769a2555
+Installed-Size: 44033
+Filename: ./debs/dev.px86.encore-lite_0.5.6_iphoneos-arm64.deb
+Size: 4997124
+MD5sum: ec21d402aa47a2b6fa67910c03425964
+SHA1: ae4a3734292ef9addade9a14e7a95c9e1584cd42
+SHA256: f398015ac9be62c207d2308df9321da6b6e09d9b0b7a21a00734d850622d8185
 SileoDepiction: https://BekEs-505.github.io/depictions/dev.px86.encore-lite/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/dev.px86.encore-lite/index.html
 
