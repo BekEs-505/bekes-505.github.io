@@ -3133,25 +3133,26 @@ SileoDepiction: https://BekEs-505.github.io/depictions/dev.objcmsgsend.iota.ar/d
 Depiction: https://BekEs-505.github.io/depictions/dev.objcmsgsend.iota.ar/index.html
 
 Package: dev.px86.encore-lite
+Name: Encore Lite
+Version: 0.5.5
 Architecture: iphoneos-arm64
-Version: 0.3.3
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Installed-Size: 14614
-Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified, ldid, launchctl
-Filename: ./debs/dev.px86.encore-lite_0.3.3_iphoneos-arm64.deb
-Size: 2530024
-MD5sum: 09f95848035b250c864a32a4f095e096
-SHA1: e801b7b17720a558017bd8b6b7702f68506e3ef2
-SHA256: 911e336d81b1d26c849751658847f44d1a31740e1f5768d741d5458677b35570
-SHA512: a61484fd65a67e6d17adbb40770d4e4d49772442bba95374e01bf12838eebeac79e5b9a5b0a959f33ce233a2eb9de565c50acb80fe000554df3a4a5806d978eb
-Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
- Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+Author: px86
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
-Name: Encore Lite
-Author: px86
+Installed-Size: 42890
+Filename: ./debs/dev.px86.encore-lite_0.5.5_iphoneos-arm64.deb
+Size: 4831380
+MD5sum: f4f2746ee726c265a2a6c5547667c792
+SHA1: 60fdfeb97459fdeae4203e152455753531f75345
+SHA256: 89ef592e4176979114420b891755d995b30e26f3e229f269b900f67b769a2555
 SileoDepiction: https://BekEs-505.github.io/depictions/dev.px86.encore-lite/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/dev.px86.encore-lite/index.html
 
@@ -4863,3 +4864,40 @@ Name: Ersatz
 Author: Skitty
 SileoDepiction: https://BekEs-505.github.io/depictions/xyz.skitty.ersatz/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/xyz.skitty.ersatz/index.html
+
+Package: xyz.cypwn.onehandwizard2
+Maintainer: CyPwn
+Description: Use your large phones comfortably in one hand
+Name: OneHandWizard2
+Version: 1.0.6
+Section: Tweaks
+Architecture: iphoneos-arm64
+Depends: mobilesubstrate
+Installed-Size: 540
+Author: sharedRoutine
+Filename: ./debs/xyz.cypwn.onehandwizard2_1.0.6_iphoneos-arm64.deb
+Size: 62678
+MD5sum: 582494483e143d0bd8fff855409df1d5
+SHA1: 38a111642e50fab08a6c23ec8cbf9bc5c20547d4
+SHA256: 87b0c3ee7d01632e60290c12f129d3a3b2fdc00822c3d31fde2c337138d3ad59
+SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.onehandwizard2/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.onehandwizard2/index.html
+
+Package: com.pixelomer.oneko
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: pixelomer <contact@pixelomer.com>
+Author: pixelomer <contact@pixelomer.com>
+Installed-Size: 193
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Name: Oneko
+Description: Oneko for iOS
+Tag: compatible_min::ios15.0
+Filename: ./debs/com.pixelomer.oneko_1.0.0_iphoneos-arm64.deb
+Size: 15112
+MD5sum: f6753040dae1d6392165c5d8d37eba70
+SHA1: b4e1e09404db8f663ba8bb6b9ff4d01d20fa3241
+SHA256: 1f4029fab2a8fbfae5025cb442e65df1037b3990440c0312ee2c7745f36d0f85
+SileoDepiction: https://BekEs-505.github.io/depictions/com.pixelomer.oneko/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.pixelomer.oneko/index.html
