@@ -4809,20 +4809,19 @@ SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.vcam/depiction.
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.vcam/index.html
 
 Package: xyz.cypwn.watusiunleashed
-Architecture: iphoneos-arm64
-Version: 0.6.1k
-Section: Tweaks
 Maintainer: CyPwn
-Depends: firmware (>= 15.0), com.fouadraheb.watusi (= 2.0)
-Filename: ./debs/xyz.cypwn.watusiunleashed_0.6.1k_iphoneos-arm64.deb
-Size: 125524
-MD5sum: f613a12ee6ea2027800e74af4ead56df
-SHA1: c90c206464aafa9eb27b3b86b8b1b6a5e97f71f3
-SHA256: 8be5f92dd5f085ccaaba68b54e32552dbca1b7c578f15868942fc3e67512ec79
-SHA512: fd5cf27ff0cf376d9c020cdfb81baf2ddfae274a29ad3fd95a537b72086ac311875fa70a653c49d1608653e6d04f31a69923f3615292a96223d6ca1623b9274e
-Description: Watusi Unleashed for Watusi 2.0. Unlocked and ready to roll. Cracked by Billie & Spy_G.
 Name: Watusi Unleashed
+Depends: firmware (>= 15.0), com.fouadraheb.watusi (= 2.0)
+Description: Watusi Unleashed for Watusi 2.0. Unlocked and ready to roll. Cracked by Billie & Spy_G.
+Version: 0.6.2k
+Architecture: iphoneos-arm64
+Section: Tweaks
 Author: Billie-SpyG
+Filename: ./debs/xyz.cypwn.watusiunleashed_0.6.2k_iphoneos-arm64.deb
+Size: 126598
+MD5sum: bcf5dcfe7dc85efb84d09142bee50ec7
+SHA1: f2788d4877e9cdc95f74f9f4928ca8a069d624d3
+SHA256: 1ab585071229194678bec1b0a68800ef54d3ae727ff5c48c8b66b4760b3bcc68
 SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.watusiunleashed/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.watusiunleashed/index.html
 
@@ -4901,3 +4900,166 @@ SHA1: b4e1e09404db8f663ba8bb6b9ff4d01d20fa3241
 SHA256: 1f4029fab2a8fbfae5025cb442e65df1037b3990440c0312ee2c7745f36d0f85
 SileoDepiction: https://BekEs-505.github.io/depictions/com.pixelomer.oneko/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.pixelomer.oneko/index.html
+
+Package: com.ginsu.docksearch
+Name: DockSearch
+Description: Adds a browser search bar to the dock!
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4)
+Architecture: iphoneos-arm64
+Version: 3.0.0
+Installed-Size: 1140
+Filename: ./debs/com.ginsu.docksearch_3.0.0_iphoneos-arm64.deb
+Size: 137036
+MD5sum: f20e1d121f17ddbe83da2561eb5e295e
+SHA1: 259ae83faad5b98fc7a3993e3de9394690cc1308
+SHA256: 9dd2e363e3ad4700b14fcf29702db0aa3551bfc73e6472100b39c5c80cd7f6ae
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.docksearch/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.docksearch/index.html
+
+Package: com.ginsu.androbar
+Name: AndroBar
+Description: Bring Android's navigation bar to iOS!
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4), com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 4.0.1
+Installed-Size: 1580
+Filename: ./debs/com.ginsu.androbar_4.0.1_iphoneos-arm64.deb
+Size: 202164
+MD5sum: 478116371aa003f9f64b0cc2ab4a3b9e
+SHA1: 72b96684753648cd44d151f39e500fc3bc213904
+SHA256: f67cdbed9b0bd3fd218cbbd9511c1ec8dc47ab1fff8650f4a2583c0c39f2cfb8
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.androbar/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.androbar/index.html
+
+Package: com.ginsu.killcontrol
+Name: KillControl
+Description: One swipe to kill all apps, and more.
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4)
+Architecture: iphoneos-arm64
+Version: 2.0.0
+Installed-Size: 1688
+Filename: ./debs/com.ginsu.killcontrol_2.0.0_iphoneos-arm64.deb
+Size: 215412
+MD5sum: fa00547dd86d137e26040fcfc26faf49
+SHA1: 38d8a434ea6ce03a140e8f49c2e86d1b0d62d5cd
+SHA256: c9ec6393eaed772d3157362f3b393deb123e540985e75ba6319b70a4bb0fec26
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.killcontrol/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.killcontrol/index.html
+
+Package: com.ginsu.gscore
+Name: GSCore
+Description: Environment and communication between my tweaks
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 2.0.5
+Installed-Size: 904
+Filename: ./debs/com.ginsu.gscore_2.0.5_iphoneos-arm64.deb
+Size: 163808
+MD5sum: 9c44717222324f55a314f79cc092c258
+SHA1: f0b2c0701d8e5b448a625b9cadee1b659c0605c7
+SHA256: 88d3c4a91efe4ec797530d7a3f918da2885cd32b098e4a442f1dfb96fed7949a
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.gscore/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.gscore/index.html
+
+Package: com.ginsu.pockettranslator
+Name: PocketTranslator (Rootless)
+Description: Lightweight & convenient translator.
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0), com.opa334.ccsupport
+Architecture: iphoneos-arm64
+Version: 2.1.0
+Installed-Size: 1140
+Filename: ./debs/com.ginsu.pockettranslator_2.1.0_iphoneos-arm64.deb
+Size: 128804
+MD5sum: 3278218a55c75c160673141d93d8a843
+SHA1: c24353952a6a5ee16c29406e551c5a21f67dedcf
+SHA256: 5f0cd25c91a69acf08dcf130598f99f2eb6877cbb1a67d4309dc151bb6771860
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.pockettranslator/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.pockettranslator/index.html
+
+Package: com.ginsu.comet
+Version: 2.0.2
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: Ginsu <njl02@outlook.com>
+Author: Ginsu <njl02@outlook.com>
+Installed-Size: 493
+Depends: firmware (>= 15.0)
+Name: Comet
+Description: A SwiftUI Prefs Framework
+Tag: compatible_min::ios15.0
+Filename: ./debs/com.ginsu.comet_2.0.2_iphoneos-arm64.deb
+Size: 72336
+MD5sum: 315daab3037eb2efd57c9611966b6a5c
+SHA1: 28adeea4281ec74bd41f6a51477c85ac6369f25a
+SHA256: 3b8da662f3cf5fa7d7807d2af1deb4c37ea63392797d97903cf0898c2a79412e
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.comet/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.comet/index.html
+
+Package: com.ginsu.dodo
+Name: Dodo
+Description: The perfect Lock Screen redesign.
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet, com.ginsu.gscore
+Architecture: iphoneos-arm64
+Version: 5.0.5
+Installed-Size: 1964
+Filename: ./debs/com.ginsu.dodo_5.0.5_iphoneos-arm64.deb
+Size: 367180
+MD5sum: 2a93cfea7cecaab483a7dfb8e9141cd2
+SHA1: 28668a100eb7278d1ee4811aab4afa90f9a5de1c
+SHA256: 5ebab8fedfd9d610bfe37889ea3d5f88d2a7cfbfc992a78ef527e19f4d49062b
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.dodo/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.dodo/index.html
+
+Package: com.ginsu.dualclock2
+Name: DualClock 2 (Rootless)
+Description: Two time zones on the Lock Screen!
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0), preferenceloader, com.ginsu.gscore, com.ginsu.comet
+Architecture: iphoneos-arm64
+Version: 2.0.2
+Installed-Size: 3832
+Filename: ./debs/com.ginsu.dualclock2_2.0.2_iphoneos-arm64.deb
+Size: 397812
+MD5sum: ce729c5b52843e9fac59e4c343069355
+SHA1: 71ca8b85484cacc738cbc5ef4fa0fca1d0b1a9ba
+SHA256: febc0917aea2a1d56502f2f576c4da10671fdeeb412c42ee934f0be56c442078
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.dualclock2/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.dualclock2/index.html
+
+Package: com.ginsu.analog
+Name: Analog
+Description: An analog clock on the Lock Screen
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4)
+Architecture: iphoneos-arm64
+Version: 3.0.0
+Installed-Size: 724
+Filename: ./debs/com.ginsu.analog_3.0.0_iphoneos-arm64.deb
+Size: 191724
+MD5sum: 5c45bd76c11c9dab8829c35b508f71ac
+SHA1: 9a94a86723006971b45505dbe7f835498a0f7e66
+SHA256: bc5a05eed10b710095bef2dfc84e79a5e1d203bc2890e69ef0a883e7dc52d609
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.analog/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.analog/index.html
