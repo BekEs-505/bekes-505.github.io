@@ -5063,3 +5063,25 @@ SHA1: 9a94a86723006971b45505dbe7f835498a0f7e66
 SHA256: bc5a05eed10b710095bef2dfc84e79a5e1d203bc2890e69ef0a883e7dc52d609
 SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.analog/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.ginsu.analog/index.html
+
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<= 1.1)
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.7.1)
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Homepage: https://cydia.akemi.ai/
+Provides: appsync, net.angelxwind.appsyncunified
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Package: ai.akemi.appsyncunified
+Name: AppSync Unified
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Section: Tweaks
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Architecture: iphoneos-arm64
+Version: 116.0
+Installed-Size: 668
+Filename: ./debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64.deb
+Size: 34196
+MD5sum: 96deae1805b7e61bcc0495df79b93901
+SHA1: d1a8a25239d62040154839d23054eff9a98e6bd0
+SHA256: 2a22a0e39fc03df37baa2899c61d4f566c5fd59bc3ab7f1a3afec3d4badc7b7f
+SileoDepiction: https://BekEs-505.github.io/depictions/ai.akemi.appsyncunified/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/ai.akemi.appsyncunified/index.html
