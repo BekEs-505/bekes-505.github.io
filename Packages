@@ -4139,21 +4139,20 @@ SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.carcast/depicti
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.carcast/index.html
 
 Package: xyz.cypwn.deck
-Architecture: iphoneos-arm64
-Version: 1.3.0
-Section: Tweaks
 Maintainer: CyPwn
+Version: 1.3.0
+Name: Deck
+Description: A redesigned app switcher: a grid or a carousel of cards with name pills, pinned apps, Close all and quick controls.
+Author: Antony .M
+Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.antonym.deck
+Architecture: iphoneos-arm64
 Filename: ./debs/xyz.cypwn.deck_1.3.0_iphoneos-arm64.deb
 Size: 175864
 MD5sum: d169d760760502bf4da640a9e7ebe5a1
 SHA1: 7a56642dd626c3f2e05b8fa33213ffeff466b34e
 SHA256: 7335c009fbaf2846184d63f4a19ff1a1bee05b4bcfe8aa3403323f767f51b185
-SHA512: 9f30156777cf526c63c4f7f5dae393f2f49625b2ab24a02e8163f93d93baa4d3ce850ca3473e51c7b9f49657697c3c65c785147bb9d6587ddc17d468e39c0290
-Description: A redesigned app switcher: a grid or a carousel of cards with name pills, pinned apps, Close all and quick controls.
-Name: Deck
-Author: Antony .M
 SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.deck/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.deck/index.html
 
@@ -5103,3 +5102,149 @@ SHA1: 837c3f155fb9f5178b716962366f306d85996ee3
 SHA256: a2f530e7681ef61f20b19ec7c3c65aa9913dba1025f0bff17275271df2e9da5d
 SileoDepiction: https://BekEs-505.github.io/depictions/com.tuggle.tweak/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.tuggle.tweak/index.html
+
+Package: xyz.cypwn.storeswitcher2
+Maintainer: CyPwn
+Architecture: iphoneos-arm64
+Name: StoreSwitcher 2
+Version: 1.0.4
+Description: Adds a button to switch account in App Store account page on iOS 11+.
+Author: 0xkuj
+Section: Tweaks
+Depends: firmware (>= 11)
+Filename: ./debs/xyz.cypwn.storeswitcher2_1.0.4_iphoneos-arm64.deb
+Size: 24528
+MD5sum: be9e571f646fdac1076863cbdacc7a7f
+SHA1: ad4cbe90e50c60d24f2dae6482622259cb9ed8ac
+SHA256: 3771babd03f2f04ce43a4a49435ed969b80f36c4ce4c8a3d117ba6d09a86ca31
+SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.storeswitcher2/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.storeswitcher2/index.html
+
+Package: com.baldaran.powercuff-r3vamp
+Name: Powercuff R3vamp
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Description: Advanced semi-autonomic power management for iOS 16. Includes IPC bridging and Iron Curtain screen-off throttling. Added control center switch.
+Maintainer: Baldaran
+Author: rpetrich, dlevi309, Baldaran, F0rd0w
+Section: Tweaks
+Tag: role::developer, compatible::ios16
+Architecture: iphoneos-arm64
+Version: 1.5.1
+Installed-Size: 192
+Homepage: http://rpetri.ch/cydia/powercuff/
+Filename: ./debs/com.baldaran.powercuff-r3vamp_1.5.1_iphoneos-arm64.deb
+Size: 29900
+MD5sum: 77af15ba9a4e51e93d71f18ad42eeb6c
+SHA1: e712d640392fd69ae7a8fb6e8070f471df6afc7c
+SHA256: f9907f6ae3ecbacf7b9c1c0aa307434e95cb0ee6bb69a7fbdb9b1688e73189b8
+SileoDepiction: https://BekEs-505.github.io/depictions/com.baldaran.powercuff-r3vamp/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.baldaran.powercuff-r3vamp/index.html
+
+Package: cn.octoforce.copyvault
+Name: CopyVault (Rootless)
+Description: Your Copy Vault, Your Pasteboard
+Maintainer: SquidForce, Backup
+Author: SquidForce, Backup
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.squidforce.copyvault
+Architecture: iphoneos-arm64
+Version: 1.9.0
+Installed-Size: 6220
+icon: https://media.havoc.app/66424f2de151fb3d56c76edb
+Filename: ./debs/cn.octoforce.copyvault_1.9.0_iphoneos-arm64.deb
+Size: 1669896
+MD5sum: 8dce9680546caf2fb116dbb74bde2c98
+SHA1: 422c774c2c84c24dcb3a6718580c4cff2c26b0d7
+SHA256: b235f647dd621f37eb9ba82bb6d77f312910179fa8ddffd7947cb024fdf245f2
+SileoDepiction: https://BekEs-505.github.io/depictions/cn.octoforce.copyvault/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/cn.octoforce.copyvault/index.html
+
+Package: jp.dcsyhi.kbappdock
+Name: KBApp
+Depends: mobilesubstrate, preferenceloader
+Description: You can arrange apps on the dock of keyboard ⌨️.
+Maintainer: Dcsyhi
+Author: Dcsyhi
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.8.5
+Installed-Size: 2088
+Filename: ./debs/jp.dcsyhi.kbappdock_1.8.5_iphoneos-arm64.deb
+Size: 1041628
+MD5sum: 334f661cbdb206f611d689b0fb63d9cc
+SHA1: 4c569ea633726eee84f4402225539cdcef105ac5
+SHA256: bd127e37e4df82f5ac7e4a12ac64ea1c64c640e0e27d2a3c2d5698c8dfbc2f0e
+SileoDepiction: https://BekEs-505.github.io/depictions/jp.dcsyhi.kbappdock/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/jp.dcsyhi.kbappdock/index.html
+
+Package: com.hitori.misaki
+Section: Tweaks
+Installed-Size: 1049
+Maintainer: Hitori <mikasa-san@outlook.jp>
+Architecture: iphoneos-arm64
+Version: 2.2
+Depends: mobilesubstrate, preferenceloader, ws.hbang.alderis
+Description: Customize your iOS 15 & 16 experience with Misaki. customization options to make your iPhone truly yours.
+Author: Hitori <mikasa-san@outlook.jp>
+Name: Misaki
+Taq: cydia::commercial, compatible_min::ios15.0
+Filename: ./debs/com.hitori.misaki_2.2_iphoneos-arm64.deb
+Size: 305972
+MD5sum: 44745c03c25ef23517c9c578447c80c9
+SHA1: 720ba62dec0e2aeecbba6a39f885f47b34f851a5
+SHA256: 13eeced095d28d13c79ee7acdbeabafc8e83ac62f3e281d88217ab54d77b86dd
+SileoDepiction: https://BekEs-505.github.io/depictions/com.hitori.misaki/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.hitori.misaki/index.html
+
+Package: com.m4fn3.mikkyy
+Name: Mikkyy
+Description: Modern, lightweight theme engine for iOS 16 through 26. Applies icon themes to the Home Screen, Dock, App Switcher, Share Sheet, Settings, folder previews, and live Calendar and Clock icons.
+Maintainer: m4fn3
+Author: m4fn3
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Installed-Size: 1812
+Filename: ./debs/com.m4fn3.mikkyy_1.0.2_iphoneos-arm64.deb
+Size: 426254
+MD5sum: 7a5eda0273c9bcb3a27b7073cea279c4
+SHA1: a5b42ec5696e02f8e8546faf96ddf75e2668a52b
+SHA256: 2067bc1787a26c974c95a08d896c616213cfd4fa399f24fc0c47fdd9f22e9b37
+SileoDepiction: https://BekEs-505.github.io/depictions/com.m4fn3.mikkyy/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.m4fn3.mikkyy/index.html
+
+Package: xyz.cypwn.switchshades
+Maintainer: CyPwn
+Version: 1.2k
+Architecture: iphoneos-arm64
+Section: Tweaks
+Author: AnthoPak
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common, xyz.cypwn.anthocrack2
+Name: SwitchShades
+Description: Bring color to your app switcher based on app icon
+Filename: ./debs/xyz.cypwn.switchshades_1.2k_iphoneos-arm64.deb
+Size: 152452
+MD5sum: ad61cf699815f05a863d23d051a52aef
+SHA1: 9c50c2281437db00c5048e06fd565e3658189678
+SHA256: 69f5ffb21298aa0253b040030c3987262db132aa8b27a77f7be9f2ad53d3772f
+SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.switchshades/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.switchshades/index.html
+
+Package: com.jtis.betteruiswitch
+Architecture: iphoneos-arm64
+Name: BetteruSwitch (Rootless)
+Version: 1.1
+Description: Thêm hiệu ứng đặc biệt vào công tắc trên điện thoại di động.
+Author: TiaoTiao <qiaozhani000@163.com>
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Maintainer: JTISVN Repo
+Filename: ./debs/com.jtis.betteruiswitch_1.1_iphoneos-arm64.deb
+Size: 58548
+MD5sum: c6dfffa3a0ef1f3c4837838d9739d726
+SHA1: 5c479af318f9e734c63f2c136951ed9cbf061ccb
+SHA256: 06366de3e211f313e3ad89d06bf8515f5ad5f6531f79ab28dd05ad3502da6230
+SileoDepiction: https://BekEs-505.github.io/depictions/com.jtis.betteruiswitch/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.jtis.betteruiswitch/index.html
