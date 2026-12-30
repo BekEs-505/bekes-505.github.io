@@ -5017,13 +5017,13 @@ Author: Ginsu
 Section: Tweaks
 Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet, com.ginsu.gscore
 Architecture: iphoneos-arm64
-Version: 5.0.5
+Version: 5.0.8
 Installed-Size: 1964
-Filename: ./debs/com.ginsu.dodo_5.0.5_iphoneos-arm64.deb
-Size: 367180
-MD5sum: 2a93cfea7cecaab483a7dfb8e9141cd2
-SHA1: 28668a100eb7278d1ee4811aab4afa90f9a5de1c
-SHA256: 5ebab8fedfd9d610bfe37889ea3d5f88d2a7cfbfc992a78ef527e19f4d49062b
+Filename: ./debs/com.ginsu.dodo_5.0.8_iphoneos-arm64.deb
+Size: 369268
+MD5sum: 745c28909fea82ce8a93c70eab883799
+SHA1: 7dcd443c444a3b5b287d47e021fb4a84d3077b00
+SHA256: 0812e4812570f6f0ba5f801b462b2e386e3ccaf3cd2d4896ffb07fce3177652b
 SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.dodo/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.ginsu.dodo/index.html
 
@@ -5248,3 +5248,159 @@ SHA1: 5c479af318f9e734c63f2c136951ed9cbf061ccb
 SHA256: 06366de3e211f313e3ad89d06bf8515f5ad5f6531f79ab28dd05ad3502da6230
 SileoDepiction: https://BekEs-505.github.io/depictions/com.jtis.betteruiswitch/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.jtis.betteruiswitch/index.html
+
+Author: aReo <minikissbye@foxmail.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: AppTools
+Package: com.flex2areo.apptools15rootless
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Section: Tweaks
+Installed-Size: 3823
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Description: AppTools for iOS15-17 Rootless
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=apptools15rootlessDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: areo
+Tag: purpose::extension
+Filename: ./debs/com.flex2areo.apptools15rootless_1.0.3_iphoneos-arm64.deb
+Size: 1296686
+MD5sum: e4c5bda55dfeb948326a50633a2730fe
+SHA1: a6ddfdcfc7924334f44dbed931bbd8fb27b3c5e2
+SHA256: 67feaeb1db3c20cfd05ac18f2be5f2815452c83bf20f76d0d0a5b02c045964ed
+SileoDepiction: https://BekEs-505.github.io/depictions/com.flex2areo.apptools15rootless/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.flex2areo.apptools15rootless/index.html
+
+Package: com.johndie.sieve
+Name: Sieve
+Version: 1.0.0~beta1
+Architecture: iphoneos-arm64
+Description: Per-app firewall for Wi-Fi and cellular, ad and tracker blocking by DNS on the iPhone, and a per-app VPN through SOCKS5, HTTP, WireGuard or Tor.
+Maintainer: Jond_ie
+Author: Jond_ie
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Conflicts: local.rethink.ios
+Replaces: local.rethink.ios
+Filename: ./debs/com.johndie.sieve_1.0.0~beta1_iphoneos-arm64.deb
+Size: 13089368
+MD5sum: 60ec23629b5af3fb4e2d9ebe41940641
+SHA1: 365e16021c0b3ced709691ed3c170bead7e9b701
+SHA256: 9dfcece8697f5865951cffb7990b37c4a068dd2e338b4e07ee481040e23bb947
+SileoDepiction: https://BekEs-505.github.io/depictions/com.johndie.sieve/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.johndie.sieve/index.html
+
+Package: com.johndie.blankpass
+Name: BlankPass
+Description: Blank passcode keypad: the numbers on the Lock Screen passcode buttons are hidden. No settings.
+Maintainer: Jond-ie
+Author: Jond-ie
+Section: Tweaks
+Depends: ellekit, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 168
+Filename: ./debs/com.johndie.blankpass_1.0.0_iphoneos-arm64.deb
+Size: 3468
+MD5sum: 8df5d536b8186163ce82e9965923fccb
+SHA1: 918b25d3d9227a8bdb36385d5998c08359a10af2
+SHA256: eed2e220bf37992844f3afcc022e58777f6c4350881f3e5d8cceecebca3c613e
+SileoDepiction: https://BekEs-505.github.io/depictions/com.johndie.blankpass/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.johndie.blankpass/index.html
+
+Package: com.johndie.begonecia
+Name: BegoneCIA
+Description: CC toggle to disable microphone, camera and GPS system-wide. Rootless and RootHide port (iOS 15-27, arm64 and arm64e). Total silence: mic audio is zeroed in the audio server and Siri, location delegates are nulled, camera inputs are dropped.
+Depends: mobilesubstrate, com.opa334.ccsupport, ws.hbang.common, preferenceloader, com.opa334.altlist
+Conflicts: me.nepeta.begonecia
+Replaces: me.nepeta.begonecia
+Maintainer: Jond-ie
+Author: Nepeta <ominousness@protonmail.com>
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.2.1
+Installed-Size: 744
+Filename: ./debs/com.johndie.begonecia_1.2.1_iphoneos-arm64.deb
+Size: 51424
+MD5sum: 33362dd021884c7e8a2a1062f01192a8
+SHA1: 8068a3478be37807d7ae7951c263d36bcbb35971
+SHA256: ef40f25ed1bc49bb2d77863624c78c5aee839e7ca2eb06445aeefe300f4a1fdf
+SileoDepiction: https://BekEs-505.github.io/depictions/com.johndie.begonecia/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.johndie.begonecia/index.html
+
+Package: com.johndie.catapult
+Name: Catapult
+Version: 0.1.0~beta3
+Architecture: iphoneos-arm64
+Description: Make your iPhone's Home Screen work like Android's. Swaps it for Trebuchet from LineageOS: an app drawer with search, one-page folders, widgets, icon shapes, themes and your own font. Everything else stays iOS. Built on MakrSas's Trebuchet port.
+Maintainer: Jond-ie
+Author: Jond-ie
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.makr.materialyou
+Conflicts: com.makr.trebuchet.springboard, com.johndie.trebuchet
+Replaces: com.makr.trebuchet.springboard, com.johndie.trebuchet
+Provides: com.makr.trebuchet.springboard
+Filename: ./debs/com.johndie.catapult_0.1.0~beta3_iphoneos-arm64.deb
+Size: 1551412
+MD5sum: 1feda38dd7bff447108f1a229e0828a3
+SHA1: 96b4ae345877881d70e565bf5ddcc72ebed61fec
+SHA256: 51f6ae23995a67773abc260212210ae672b01a58bc22b09e2ae792e278b7e4f0
+SileoDepiction: https://BekEs-505.github.io/depictions/com.johndie.catapult/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.johndie.catapult/index.html
+
+Package: com.ginsu.kbpro
+Name: KBPro
+Description: Select, copy and paste shortcuts on the keyboard.
+Maintainer: Ginsu
+Author: Ginsu
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4)
+Architecture: iphoneos-arm64
+Version: 4.0.0
+Installed-Size: 608
+Filename: ./debs/com.ginsu.kbpro_4.0.0_iphoneos-arm64.deb
+Size: 78664
+MD5sum: d052c5fb09cc79498d62bff7e9c68904
+SHA1: 5777dfbfb287857a07f39ee81d4fa89808a320b5
+SHA256: 7b6a8acb2acc739af9e6804333fc125c3ede5309c9f21beea8caa9481aadf5dc
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ginsu.kbpro/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ginsu.kbpro/index.html
+
+Package: com.johndie.bounceit-rootless
+Name: Bounce It! (Rootless)
+Description: Bouncy spring animations across SpringBoard. Rootless and RootHide port of Jake James's Bounce It! (iOS 11-13), rebuilt for iOS 15-27.
+Maintainer: Jond-ie
+Author: Jake James (port: Jond-ie)
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.jakeashacks.bounceit
+Architecture: iphoneos-arm64
+Version: 1.0.4-1~jd2
+Installed-Size: 168
+Filename: ./debs/com.johndie.bounceit-rootless_1.0.4-1~jd2_iphoneos-arm64.deb
+Size: 6068
+MD5sum: 75ecb5925ec24fc584aa8eeee2a17307
+SHA1: e7cefee8d65cafca90e71a4cfa5f1c23dae8778f
+SHA256: c6a5c5245e4c9bb399ca668ff30333d35adc964c98632926f5e3ad62ed24e753
+SileoDepiction: https://BekEs-505.github.io/depictions/com.johndie.bounceit-rootless/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.johndie.bounceit-rootless/index.html
+
+Package: com.bazik1337.panorama
+Name: Panorama Wallpaper (Rootless)
+Description: https://t.me/ba31k_tweaks
+Homepage: https://t.me/ba31k_tweaks
+Maintainer: bazik1337 <https://t.me/bazik1337>
+Author: bazik1337 <https://t.me/bazik1337>
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 13924
+Filename: ./debs/com.bazik1337.panorama_1.0.1_iphoneos-arm64.deb
+Size: 13769224
+MD5sum: 91b67de8810deda3c38b67decf83bab3
+SHA1: 39bb695e7bc8e7c93e308043be4aa32cd054ef21
+SHA256: 7ea7b62f97d2599746c291148e658eb73bae6e26a7c1d9ea7864dedf746af198
+SileoDepiction: https://BekEs-505.github.io/depictions/com.bazik1337.panorama/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.bazik1337.panorama/index.html
