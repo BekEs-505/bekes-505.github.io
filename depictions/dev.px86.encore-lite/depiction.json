@@ -23,7 +23,7 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "v0.5.6  •  4.8 MB  •  Tweaks",
+          "title": "v0.6.6  •  9.7 MB  •  Tweaks",
           "useBoldText": false
         },
         {
@@ -46,12 +46,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "🔢  الإصدار",
-          "text": "0.5.6"
+          "text": "0.6.6"
         },
         {
           "class": "DepictionTableTextView",
           "title": "💾  الحجم",
-          "text": "4.8 MB"
+          "text": "9.7 MB"
         },
         {
           "class": "DepictionTableTextView",
@@ -83,7 +83,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Run App Store apps that need a newer iOS, up to iOS 18.\nGet an app from the App Store as usual. Encore Lite lets your iPhone install it,\nthen adapts it on the phone so it opens. This takes a moment after each\ninstall or update, and opening the app before that says so. Not every app\nworks."
+          "markdown": "Run App Store apps that need a newer iOS, up to iOS 27.\nGet an app from the App Store as usual. Encore Lite lets your iPhone install it,\nthen adapts it on the phone so it opens. This takes a moment after each\ninstall or update, and opening the app before that says so. Not every app\nworks."
         },
         {
           "class": "DepictionSeparatorView"

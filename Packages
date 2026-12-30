@@ -2613,22 +2613,21 @@ SileoDepiction: https://BekEs-505.github.io/depictions/com.rpgfarm.a-font/depict
 Depiction: https://BekEs-505.github.io/depictions/com.rpgfarm.a-font/index.html
 
 Package: com.ryannair05.cylinder
+Version: 1.2.1
 Architecture: iphoneos-arm64
-Version: 1.2.0
 Section: Tweaks
 Maintainer: Ryan Nair <ryannairtweaks@gmail.com>
-Installed-Size: 1527
+Author: Ryan Nair <ryannairtweaks@gmail.com>
+Installed-Size: 1482
 Depends: firmware (>= 11.0), mobilesubstrate (>= 0.9.6011), preferenceloader
-Filename: ./debs/com.ryannair05.cylinder_1.2.0_iphoneos-arm64.deb
-Size: 286174
-MD5sum: 09ee1b41ffc3fb70b741272c90e05081
-SHA1: bcd38c8d2e6b94208d5ad0a048a7246babea76f1
-SHA256: 789c65bb44838f4afd5067264e387a417c4764e6f9c586117b0e5326f33cad2a
-SHA512: c22841aa09f7f5f6f575d46e1e591afb40a637f4ab2d76c3e9ac5cbfd0be7da1edbddc0711c18ce5ffbc117e9ebee9856f4f2e8353163935ae000ac454d67bf0
+Name: Cylinder Reborn
 Description: Make your icons dance
 Tag: compatible_min::ios11.0
-Author: Ryan Nair <ryannairtweaks@gmail.com>
-Name: Cylinder Reborn
+Filename: ./debs/com.ryannair05.cylinder_1.2.1_iphoneos-arm64.deb
+Size: 287698
+MD5sum: 9ab4fe7c340b18ed15ccc74f7cb85e57
+SHA1: c2bd234986ed7dec619e6db6ca68ee8c3c7c6faa
+SHA256: 2d5bff5e0e469fe2ef6619b626d14956fd5eb084c4e415c0fc3e08a70419945a
 SileoDepiction: https://BekEs-505.github.io/depictions/com.ryannair05.cylinder/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.ryannair05.cylinder/index.html
 
@@ -3134,25 +3133,25 @@ Depiction: https://BekEs-505.github.io/depictions/dev.objcmsgsend.iota.ar/index.
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
-Version: 0.5.6
+Version: 0.6.6
 Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
 Author: px86
-Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
 Conflicts: dev.px86.encore-lite17
 Replaces: dev.px86.encore-lite17
-Description: Run App Store apps that need a newer iOS, up to iOS 18.
+Description: Run App Store apps that need a newer iOS, up to iOS 27.
  Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
-Installed-Size: 44033
-Filename: ./debs/dev.px86.encore-lite_0.5.6_iphoneos-arm64.deb
-Size: 4997124
-MD5sum: ec21d402aa47a2b6fa67910c03425964
-SHA1: ae4a3734292ef9addade9a14e7a95c9e1584cd42
-SHA256: f398015ac9be62c207d2308df9321da6b6e09d9b0b7a21a00734d850622d8185
+Installed-Size: 78271
+Filename: ./debs/dev.px86.encore-lite_0.6.6_iphoneos-arm64.deb
+Size: 10164584
+MD5sum: f0c8ce9f33ae99b09fa6ed71c2b24968
+SHA1: ca28c440056d8cfcb419fb49a49132edbd0fc7e4
+SHA256: d5580bddc73b864e603ec265543c8c2c407d4f77f5938a240624d0c715514897
 SileoDepiction: https://BekEs-505.github.io/depictions/dev.px86.encore-lite/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/dev.px86.encore-lite/index.html
 
@@ -5404,3 +5403,131 @@ SHA1: 39bb695e7bc8e7c93e308043be4aa32cd054ef21
 SHA256: 7ea7b62f97d2599746c291148e658eb73bae6e26a7c1d9ea7864dedf746af198
 SileoDepiction: https://BekEs-505.github.io/depictions/com.bazik1337.panorama/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.bazik1337.panorama/index.html
+
+Package: com.ryannair05.cask3
+Version: 1.0.3
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: Ryan Nair <ryannairtweaks@gmail.com>
+Author: Ryan Nair <ryannairtweaks@gmail.com>
+Installed-Size: 840
+Depends: firmware (>= 14.0)
+Replaces: com.ryannair05.cask2
+Name: Cask 3
+Description: Animated table scrolling
+Tag: compatible_min::ios14.0
+Filename: ./debs/com.ryannair05.cask3_1.0.3_iphoneos-arm64.deb
+Size: 312938
+MD5sum: bab3a2df1c473ee14780f4d98378a9fe
+SHA1: 7df464702ba42d22f93eca739db11de552f43b44
+SHA256: d210890e558278218f633d960b937d5eb0da2c809b68cd76e62c71fc0ec80c89
+SileoDepiction: https://BekEs-505.github.io/depictions/com.ryannair05.cask3/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.ryannair05.cask3/index.html
+
+Package: xyz.cypwn.bigsurcenter
+Maintainer: CyPwn
+Name: BigSurCenter
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, ws.hbang.common (>= 1.17), ws.hbang.alderis (>= 1.2)
+Description: BigSurCenter replaces the default iOS control center with a new lightweight and elegant one inspired by the control center in MacOS Big Sur. Cracked by CBZ
+Author: nicho1asdev
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.4.5k
+Installed-Size: 1820
+Filename: ./debs/xyz.cypwn.bigsurcenter_1.4.5k_iphoneos-arm64.deb
+Size: 875788
+MD5sum: 10dc0982c423da7d618d4a3a92e9ccd8
+SHA1: 0ce40e4c29fe5b55eb1f6ee8a148b3b0b2391df1
+SHA256: 7f54ffc81027c8ec4b47ae21387214d0d579721e851a765a7996b696449ef123
+SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.bigsurcenter/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.bigsurcenter/index.html
+
+Package: com.kitsudo.backgroundcaller
+Name: BackgroundCaller (Rootless)
+Description: Thêm hình nền ảnh hoặc video cho cuộc gọi đến và cuộc gọi đi.
+Maintainer: Kitsudo
+Author: Kitsudo
+Section: Tweaks
+Homepage: https://k37ios.pages.dev
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Installed-Size: 400
+Filename: ./debs/com.kitsudo.backgroundcaller_1.0.3_iphoneos-arm64.deb
+Size: 30660
+MD5sum: bebc5e9256a7398074af05d16d8e42c9
+SHA1: 4795dba8d4b718b23948490b1b13b4bf0543d896
+SHA256: 7f95513c4db937f0c88ce7c01a9999cbcc446eb47a8d8caee6f6f401dc9d986b
+SileoDepiction: https://BekEs-505.github.io/depictions/com.kitsudo.backgroundcaller/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.kitsudo.backgroundcaller/index.html
+
+Package: com.johndie.slaplock
+Name: Slaplock
+Description: Lock chosen apps behind Face ID / Touch ID (with passcode fallback).
+Maintainer: Jond-ie
+Author: Jond-ie
+Section: Tweaks
+Conflicts: com.sentinel.applock
+Replaces: com.sentinel.applock
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.2.0~beta1-2
+Installed-Size: 388
+Filename: ./debs/com.johndie.slaplock_0.2.0~beta1-2_iphoneos-arm64.deb
+Size: 17224
+MD5sum: b65994afb9731fdf1d69024ae4bed1b0
+SHA1: 126e38384e1d4c9b0944fa0aeef7b0dc266e82b1
+SHA256: 6c985c7c9f57f00d92851b451af2c8c7d0dd3584989bb798219ac9cb34d60e25
+SileoDepiction: https://BekEs-505.github.io/depictions/com.johndie.slaplock/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.johndie.slaplock/index.html
+
+Package: xyz.cypwn.safeccmodules
+Section: Tweaks
+Maintainer: CyPwn
+Architecture: iphoneos-arm64
+Version: 1.5-2
+Description: Control center modules for iOS 11/12/13/15. New in v1.5-1: Fix for Tiny Volume and Silent Mode modules causing issues.
+Author: jailbreak365 + AnubisTweaks
+Name: CCModules (rootless)
+Filename: ./debs/xyz.cypwn.safeccmodules_1.5-2_iphoneos-arm64.deb
+Size: 1131184
+MD5sum: 6740c9ec1e5485ca21e142d5b3c356b0
+SHA1: 6eb6cf946583688a9b7818bc36d710463ea86c31
+SHA256: ed94ba0901e3dbc198b78a0861c8ac201a27e5ad1e18e10fce7f536be0ef2aff
+SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.safeccmodules/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.safeccmodules/index.html
+
+Package: xyz.cypwn.bloom
+Maintainer: CyPwn
+Name: Bloom
+Description: Beautiful animated notifications. Cracked by trwmd34.
+Author: yan
+Section: Tweaks
+Depends: firmware (>= 14.0), com.ginsu.comet, com.yan.lottie
+Architecture: iphoneos-arm64
+Version: 1.6k
+Filename: ./debs/xyz.cypwn.bloom_1.6k_iphoneos-arm64.deb
+Size: 893866
+MD5sum: dd8d803e9ec03c32744164af90459b34
+SHA1: af71061ab54812ad9388620c5e21ca63e04dee74
+SHA256: 0cef2f12d8110c39c37455541a54b1d786989581db4ea45c3f2357132db56f23
+SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.bloom/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.bloom/index.html
+
+Package: com.jtis.bridge
+Name: Bridge (Rootless)
+Description: The Apple Watch homescreen experience brought to iOS
+Maintainer: JTISVN Repo
+Author: MTAC • ETHN
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), ws.hbang.common
+Architecture: iphoneos-arm64
+Version: 1.2.1
+Installed-Size: 7104
+Filename: ./debs/com.jtis.bridge_1.2.1_iphoneos-arm64.deb
+Size: 4949744
+MD5sum: 61c69b3c0da75f8dcc0ca384a8f7b28e
+SHA1: 8be69dc78026e0e1b7c27654e8e2402d860996aa
+SHA256: fe121d820a6b999aa866aa56ca833c50cf5a886805f585600efd5e4e398217a3
+SileoDepiction: https://BekEs-505.github.io/depictions/com.jtis.bridge/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.jtis.bridge/index.html
