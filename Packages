@@ -5085,3 +5085,21 @@ SHA1: d1a8a25239d62040154839d23054eff9a98e6bd0
 SHA256: 2a22a0e39fc03df37baa2899c61d4f566c5fd59bc3ab7f1a3afec3d4badc7b7f
 SileoDepiction: https://BekEs-505.github.io/depictions/ai.akemi.appsyncunified/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/ai.akemi.appsyncunified/index.html
+
+Package: com.tuggle.tweak
+Name: Tuggle
+Description: A pull lamp for your Lock Screen, in 15 designs or made from your own pictures. Tug it to flip a switch.
+Maintainer: Billie
+Author: Billie
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64
+Version: 1.5.2
+Installed-Size: 3444
+Filename: ./debs/Tuggle_1.5.2_rootless.deb
+Size: 920490
+MD5sum: f5954f1cff5b3e8ad209b4651e26f8da
+SHA1: 837c3f155fb9f5178b716962366f306d85996ee3
+SHA256: a2f530e7681ef61f20b19ec7c3c65aa9913dba1025f0bff17275271df2e9da5d
+SileoDepiction: https://BekEs-505.github.io/depictions/com.tuggle.tweak/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.tuggle.tweak/index.html
