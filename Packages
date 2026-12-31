@@ -2651,79 +2651,75 @@ SileoDepiction: https://BekEs-505.github.io/depictions/com.saihgupr.remotecompan
 Depiction: https://BekEs-505.github.io/depictions/com.saihgupr.remotecompanion/index.html
 
 Package: com.spark.laetus
+Name: Laetus
+Depends: mobilesubstrate, preferenceloader, com.spark.libsparkcolourpicker (>= 1.0.1)
+Description: Unparalleled Keyboard Customisation
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 3.5.1-rootless
-Section: Tweaks
-Maintainer: Spark
 Installed-Size: 1828
-Depends: mobilesubstrate, preferenceloader, com.spark.libsparkcolourpicker (>= 1.0.1)
 Filename: ./debs/com.spark.laetus_3.5.1-rootless_iphoneos-arm64.deb
 Size: 835356
 MD5sum: dda37dcbcc2c5522620f8481c8d7c43e
 SHA1: ca833f05671b6828386387b11c4525e5d57ef661
 SHA256: b0df3116eba0a73f83c85443d212ff4a2885dcc73b507f746abf12e58459e3b2
-SHA512: dc4aa1b8cdb4975393dfe70ff006fc0229531825bb2d774e08bf5232277ff4a733c8f3e64b25d6e49d9e63ab2e12b782977ac6a8a948efb427a1ee7cb283459c
-Description: Unparalleled Keyboard Customisation
-Name: Laetus
-Author: Spark
 SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.laetus/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.spark.laetus/index.html
 
 Package: com.spark.libsparkapplist
+Name: libSparkAppList
 Architecture: iphoneos-arm64
-Version: 1.1.0~rootless
-Section: Tweaks
+Description: AppList alternative
 Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Tag: role::developer
+Version: 1.1.0~rootless
 Installed-Size: 408
 Filename: ./debs/com.spark.libsparkapplist_1.1.0~rootless_iphoneos-arm64.deb
-Size: 24872
-MD5sum: 14774b74f395b48432d9f5d2ea274cb6
-SHA1: a431fb3082b8a4d9a83ade511ca9a01eb6ec5346
-SHA256: c44f30ea76a4a481929572f54ed9cca7a574d6b9df7028e0383c681db8c674e3
-SHA512: 7ed7f825c4a75e3fac4206f71886e58fa29d9f721cfda06e1c3d91feacc12031b72e61fb222290bde050781ac1f17694217564e39824e95ff4d306aa66a7eec4
-Description: AppList alternative
-Tag: role::developer
-name: libSparkAppList
-author: Spark
+Size: 24834
+MD5sum: 0b8283166fd138011c971c9e466002c4
+SHA1: 986f8a4c07c63d9685b7fc61644dda220566438c
+SHA256: 3c99db2ec79f728826536bd55d2902c03c46ac995909c02b80c2fd5e9e8e812e
 SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.libsparkapplist/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.spark.libsparkapplist/index.html
 
 Package: com.spark.libsparkcolourpicker
+Name: libsparkcolourpicker
+Depends: 
+Description: Simple to implement, simple to use colour picker library. Built by SparkDev.
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Tag: role::developer
 Architecture: iphoneos-arm64
 Version: 1.0.3-rootless
-Section: Tweaks
-Maintainer: Spark
 Installed-Size: 424
-Depends: 
 Filename: ./debs/com.spark.libsparkcolourpicker_1.0.3-rootless_iphoneos-arm64.deb
 Size: 71040
 MD5sum: 2d6f2707d84e95f56a6f52402aa72996
 SHA1: f6d2f6acfe010b7c443f78921b490185f4ddd518
 SHA256: 22844b4abdd5bd37fa302ec6ce50c28948a7b88d3d363ae072e8bea081d025ad
-SHA512: fc80f0fe70f595ba5502ec9ce5e902d0b9b58d16faf99324862da3f487e9fc0a3b8071cd956961720fc22a8fbc57cb34102ecd7871c6cc1e1468cd31ab4f15ab
-Description: Simple to implement, simple to use colour picker library. Built by SparkDev.
-Tag: role::developer
-Name: libsparkcolourpicker
-Author: Spark
 SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.libsparkcolourpicker/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.spark.libsparkcolourpicker/index.html
 
 Package: com.spark.snowboard.masks
-Architecture: iphoneos-arm64
-Version: 1.2.2-Beta2-rootless
-Section: Tweaks
-Maintainer: Spark
-Installed-Size: 340
-Depends: mobilesubstrate, com.spark.snowboard (>= 1.2.100)
-Filename: ./debs/com.spark.snowboard.masks_1.2.2-Beta2-rootless_iphoneos-arm64.deb
-Size: 18832
-MD5sum: 246eaba55a36f13a50c96768dea54f15
-SHA1: 603253dc2221670effbfff4322e1ba049299dd0a
-SHA256: 07ae9bfbef4dfad67c04d7af13e8efe6ec90c0497414e29b1ebcd492b1c9a168
-SHA512: 8dcd7d032aee513271f6313252da7628e6064855eb929bb0e9a6a97d40c6879f7f5aa802bd1454796886d8cea3ea8ceda724dbb12bcc7ac2b2a0c723509d4b0a
+Name: SnowBoard Icon Masks Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
 Description: Icon masks for SnowBoard
-author: Spark
-name: SnowBoard Icon Masks Extension
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 396
+Filename: ./debs/com.spark.snowboard.masks_2.0.6_iphoneos-arm64.deb
+Size: 37614
+MD5sum: 4136e9ed0bf3aed96ede797ca8ef18a8
+SHA1: f2e9055714bb711ee0fe6bf77b61bdf72aa7e621
+SHA256: 56d8add100e5572fe989bd613a35e1544b99100605314d631473c622293e704a
 SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.masks/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.masks/index.html
 
@@ -2747,25 +2743,24 @@ SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.ui/de
 Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.ui/index.html
 
 Package: com.spark.snowboard
+Name: SnowBoard
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Breaks: com.spark.snowboard.effects (<< 2.0.0)
+Description: Snowboard theming engine
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Maintainer: Spark
+Author: Spark & Dennis D. Bednarz
+Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 2.0.6
-Section: Tweaks
-Maintainer: Spark
 Installed-Size: 4092
-Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
-Breaks: com.spark.snowboard.effects (<< 2.0.0)
-Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
 Filename: ./debs/com.spark.snowboard_2.0.6_iphoneos-arm64.deb
 Size: 1424260
 MD5sum: d1fd6c152b13a21b3ec2545297f1b47b
 SHA1: 450ac0a6edf2d1cf2dca2181a22561287e05d9f1
 SHA256: c62dbcf81d41a5674e1e000096feeeb848b120c44d1e615a7cf67457e40c9f9b
-SHA512: 19810d20fc819852d0e89295b45014e7da4a9748bc09429b141a224e014c25c32a7758cffb1c10c2dc3c9b62f8324d8be5fd3ea197e910ce96fdebac575510a9
-Description: Snowboard theming engine
-Name: SnowBoard
-Author: Spark & Dennis D. Bednarz
 SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard/index.html
 
@@ -5614,3 +5609,132 @@ SHA1: 1bc1040f533e7eb48c58e2d59b7c1188492bb515
 SHA256: 2d112c4f2e6e4fad8de44e6a4d81a9e2b7412c5009286b3d99bd94ad92689f89
 SileoDepiction: https://BekEs-505.github.io/depictions/wiki.qaq.irisin/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/wiki.qaq.irisin/index.html
+
+Package: com.spark.snowboard.effects
+Name: SnowBoard Icon Effects Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Icon Effects for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 468
+Filename: ./debs/com.spark.snowboard.effects_2.0.6_iphoneos-arm64.deb
+Size: 55046
+MD5sum: 7daaa593043b157cf7f92b070f29d278
+SHA1: 3c8bd97d0b53f3df3af154cb3262bb705650a5aa
+SHA256: 78441338e9ca33cea1be37dede727dbf5cac3f8c63d240822b61e891227fbcce
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.effects/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.effects/index.html
+
+Package: com.spark.snowboard.labels
+Name: SnowBoard Labels Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Labels for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 372
+Filename: ./debs/com.spark.snowboard.labels_2.0.6_iphoneos-arm64.deb
+Size: 21212
+MD5sum: 0563832aca73ea188feb662d9680e243
+SHA1: a449cd04e944f45f6997f8740019d421138642f3
+SHA256: 0cb33a9a2dd0ab2d2f27d1a644a627af29b7876bc28084b1cac7bc2fa0a195e2
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.labels/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.labels/index.html
+
+Package: com.spark.autounlockx
+Name: AutoUnlockX
+Depends: mobilesubstrate, preferenceloader
+Description: Unless there are notifications, the device will automatically unlock when valid Face ID is detected
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.1.0-rootless
+Installed-Size: 416
+Filename: ./debs/com.spark.autounlockx_1.1.0-rootless_iphoneos-arm64.deb
+Size: 63138
+MD5sum: c5f25e3b04928df98b4ff9b7db750fe0
+SHA1: ce1985399cc0436647311d49584aa726ba1ffce2
+SHA256: 9c422475cedc276aa2cc846d3ad40ecde2c71c87f0ad6af30b3bc4f5ec521524
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.autounlockx/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.autounlockx/index.html
+
+Package: com.spark.snowboard.dock
+Name: SnowBoard Dock Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Dock for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 504
+Filename: ./debs/com.spark.snowboard.dock_2.0.6_iphoneos-arm64.deb
+Size: 48604
+MD5sum: 627ad466402b8909e807666d09492255
+SHA1: 0bdcbb767ddda843a736ab90ab703c711b034b56
+SHA256: f129e000ace465159510d6b86e60d3e9969f87b656a2a4b9a3fb9050d5e129f6
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.dock/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.dock/index.html
+
+Package: com.spark.snowboard.fonts
+Name: SnowBoard Fonts Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Fonts for SnowBoard
+Provides: com.ipr.bytafont, com.bytafont.bytafont3
+Replaces: com.ipr.bytafont, com.bytafont.bytafont3
+Conflicts: com.ipr.bytafont, com.bytafont.bytafont3
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 396
+Filename: ./debs/com.spark.snowboard.fonts_2.0.6_iphoneos-arm64.deb
+Size: 29886
+MD5sum: 257be69743eb389971648b398a55b6ad
+SHA1: bf4aa30b2b0b451d407a774d405373e8b5289a90
+SHA256: 513e912f0b8a54e380044116a7e339c869fe8174b5d63429f8124c9f431ad3a4
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.fonts/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.fonts/index.html
+
+Package: com.spark.snowboard.pagedots
+Name: SnowBoard Page Dots Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Page Dots for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 380
+Filename: ./debs/com.spark.snowboard.pagedots_2.0.6_iphoneos-arm64.deb
+Size: 29020
+MD5sum: 654731ef2e9aa4828db781df7a096296
+SHA1: ee6764a33ec8428b34c1d8a81e18f42f12f37457
+SHA256: ae3c5645a9d68c2bf274f6c1b1e645181cbb4915149fd5577836c48fa4e8cc6c
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.pagedots/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.pagedots/index.html
+
+Package: com.spark.snowboard.blur
+Name: SnowBoard Icon Blur Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Icon Blur and Liquid Glass for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 504
+Filename: ./debs/com.spark.snowboard.blur_2.0.6_iphoneos-arm64.deb
+Size: 56162
+MD5sum: 40dcb25a1baf8c0b4d5853820a4a3e9e
+SHA1: 2ba96c05363fb965d145473fbe11851a8a66d0c6
+SHA256: 6824853703f5b33ce6c31716938c2b4be1bb268eb6f77f08bb7d9cb0c247d1f6
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.blur/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.blur/index.html
