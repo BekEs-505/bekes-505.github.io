@@ -2724,21 +2724,20 @@ SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.masks
 Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.masks/index.html
 
 Package: com.spark.snowboard.ui
+Name: SnowBoard UI Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: UI Extension for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 2.0.6
-Section: Tweaks
-Maintainer: Spark
 Installed-Size: 760
-Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
 Filename: ./debs/com.spark.snowboard.ui_2.0.6_iphoneos-arm64.deb
 Size: 85452
 MD5sum: 542b996aa42746cd9efd255685091b1a
 SHA1: 0b5e55ac2c91bb4f30eb6cf80e93645c6508a4a0
 SHA256: 2d7ea3a4566a677736cef29e4ff3a67471ad14db47142cbd905f3b458f093c95
-SHA512: 37abf75b86e50185efb9f84912fddfa4b29c587d29fc8c2cbcd405fe201a1c6f99b295a4feb36a4195762df6f78317504ad62690627ce691efdc968e110c7a70
-Description: UI Extension for SnowBoard
-Name: SnowBoard UI Extension
-Author: Spark
 SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.ui/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.ui/index.html
 
@@ -5738,3 +5737,132 @@ SHA1: 2ba96c05363fb965d145473fbe11851a8a66d0c6
 SHA256: 6824853703f5b33ce6c31716938c2b4be1bb268eb6f77f08bb7d9cb0c247d1f6
 SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.blur/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.blur/index.html
+
+Package: com.spark.snowboard.sharesheets
+Name: SnowBoard Share Sheet Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Share Sheet for SnowBoard
+Provides: com.ipr.bytasharesheet, com.bytasharesheet.bytasharesheet3
+Replaces: com.ipr.bytasharesheet, com.bytasharesheet.bytasharesheet3
+Conflicts: com.ipr.bytasharesheet, com.bytasharesheet.bytasharesheet3
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 372
+Filename: ./debs/com.spark.snowboard.sharesheets_2.0.6_iphoneos-arm64.deb
+Size: 22992
+MD5sum: a9bfde6e7ea7a47d00e87526ab4d5c42
+SHA1: 5976b71c5d8a9c7ff23f3efea3de8e3546082dff
+SHA256: 0d89715962954eecb74de0bd56bf1d3d80925b63ba2ebd44ce269b3e24966103
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.sharesheets/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.sharesheets/index.html
+
+Package: com.spark.snowboardapplication
+Name: SnowBoard
+Depends: com.spark.snowboard (>= 2.0.4), firmware (>= 15.0)
+Description: Open SnowBoard settings from the Home Screen.
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 260
+Filename: ./debs/com.spark.snowboardapplication_2.0.6_iphoneos-arm64.deb
+Size: 119510
+MD5sum: 3d5797402172acf1fcc521a7bed74bbf
+SHA1: 12f001ee65f6017050bddd0861cd24f07f56eb14
+SHA256: eede67de7969df8c6a1c3b03038491d4648f75b72d919052b321610028340353
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboardapplication/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboardapplication/index.html
+
+Package: com.spark.snowboard.statusbar
+Name: SnowBoard StatusBar Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: StatusBar for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 412
+Filename: ./debs/com.spark.snowboard.statusbar_2.0.6_iphoneos-arm64.deb
+Size: 37270
+MD5sum: 9bb6428ed5084ec090b826ca8a02872e
+SHA1: 210d920095f9201c33f519153a0815b3943f13ba
+SHA256: b78e1670dbf3dbbb90b0d8380f1cff22ed85d20604072cb3e46adc7fce8b97d8
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.statusbar/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.statusbar/index.html
+
+Package: com.spark.snowboard.sounds
+Name: SnowBoard Sounds Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Sounds for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 340
+Filename: ./debs/com.spark.snowboard.sounds_2.0.6_iphoneos-arm64.deb
+Size: 17092
+MD5sum: 7819cb71c3447504c00c7db025d1d20c
+SHA1: 7d853bf67882ff044575fd015c236388065f2e3d
+SHA256: 2130a18cdd5614f07588b7464cdb5b1b651e41ee03e74e7edfa8b5b9604f6b2f
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.sounds/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.sounds/index.html
+
+Package: com.spark.snowboard.presetextension
+Name: SnowBoard Preset Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: SnowBoard Presets Extension
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 508
+Filename: ./debs/com.spark.snowboard.presetextension_2.0.6_iphoneos-arm64.deb
+Size: 53910
+MD5sum: 5dbb5229ae932f0d3680ac1557f0a6fe
+SHA1: 72a739a0492603ce7ecad4d8b9329d54a4f88be4
+SHA256: e24e6f512ec39a7e9045ead47b78fad0b13be9c2d71f3fce249ca4945c897738
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.presetextension/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.presetextension/index.html
+
+Package: com.spark.snowboard.settingsicons
+Name: SnowBoard Settings Icons Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Settings Icons for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 540
+Filename: ./debs/com.spark.snowboard.settingsicons_2.0.6_iphoneos-arm64.deb
+Size: 64590
+MD5sum: 422fd585f5472be79dc67ec0ca0bca3c
+SHA1: f00e371ed0dce4dadbfb1743eedd0f915192ac12
+SHA256: 6a2bd67005cf908e8d825b35506528a5f170f81db826be572e565b2014251696
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.settingsicons/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.settingsicons/index.html
+
+Package: com.spark.snowboard.respringextension
+Name: SnowBoard Respring Extension
+Depends: mobilesubstrate, com.spark.snowboard (>= 2.0.2), firmware (>= 15.0)
+Description: Respring icon extension for SnowBoard
+Maintainer: Spark
+Author: Spark
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.0.6
+Installed-Size: 408
+Filename: ./debs/com.spark.snowboard.respringextension_2.0.6_iphoneos-arm64.deb
+Size: 33550
+MD5sum: 972cef093dfaca96abd19d7fa439000b
+SHA1: f730dfa690c42439fc814fb26761505b66797bc0
+SHA256: 7d41caed28a09ad3117cdeb91d1b73c0db0c1a1df33df4834cf717ca83f3ee36
+SileoDepiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.respringextension/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/com.spark.snowboard.respringextension/index.html
