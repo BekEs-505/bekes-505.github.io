@@ -2830,44 +2830,42 @@ SileoDepiction: https://BekEs-505.github.io/depictions/com.tigisoftware.filza64b
 Depiction: https://BekEs-505.github.io/depictions/com.tigisoftware.filza64bit/index.html
 
 Package: com.turkbro.waimmortal.lite
-Architecture: iphoneos-arm64
-Version: 2027-HOHO
-Section: Tweaks
+Name: WAImmortal Lite
+Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootful & rootless jailbreaks (iOS 14+)
 Maintainer: turkbro
-Installed-Size: 240
-Depends: ellekit
+Author: turkbro
+Section: Tweaks
+Depends: mobilesubstrate
 Conflicts: com.turkbro.waimmortal
 Replaces: com.turkbro.waimmortal
-Filename: ./debs/com.turkbro.waimmortal.lite_2027-HOHO_iphoneos-arm64.deb
-Size: 29738
-MD5sum: d893e6c24685b76bc1010442c17b769a
-SHA1: 661afc8e64e00ef51ecd10a84b42294c15b79ab3
-SHA256: 7b66d66ac11fba8d137b9c418b849e38768f7b6405e64c3d0b65b786494c628b
-SHA512: 7652b41178e81938c82aeaa04c6af5d1f8d5dfebef248b59c2971b7385f73f99355d32b6fc1d9dbc7c706372924220f68f968c9a6eba4fa8e0ef71d1f1f65fbb
-Description: Lightweight bypass for WhatsApp iOS version deprecation, security build blocks, expiry & OS update warnings on rootless jailbreaks (iOS 15-18)
-Name: WAImmortal Lite
-Author: turkbro
+Architecture: iphoneos-arm64
+Version: 2027.1.8
+Installed-Size: 308
+Filename: ./debs/com.turkbro.waimmortal.lite_2027.1.8_iphoneos-arm64.deb
+Size: 51800
+MD5sum: 07f00e4a1b29e2cc8ffdae0c1d453b8c
+SHA1: 9a13218c31585f81a8d918a19959bfe1381c46cd
+SHA256: b3209c093c7093757bd7d3ef2bc466081ae62559c78d9baa7cc64377f94cba93
 SileoDepiction: https://BekEs-505.github.io/depictions/com.turkbro.waimmortal.lite/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.turkbro.waimmortal.lite/index.html
 
 Package: com.turkbro.waimmortal
-Architecture: iphoneos-arm64
-Version: 1.2.4
-Section: Tweaks
+Name: WAImmortal
+Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootful & rootless jailbreaks (iOS 14+)
 Maintainer: turkbro
-Installed-Size: 356
-Depends: ellekit
+Author: turkbro
+Section: Tweaks
+Depends: mobilesubstrate
 Conflicts: com.turkbro.waimmortal.lite
 Replaces: com.turkbro.waimmortal.lite
-Filename: ./debs/com.turkbro.waimmortal_1.2.4_iphoneos-arm64.deb
-Size: 56410
-MD5sum: 35a1ea2ccad3cd633cbbde36f604b439
-SHA1: 709dae7f99fe86a51aca746e67fd3012f75174b8
-SHA256: 1238bf6860ab9950e5e2d8427ae27bfc450d9ecdf059a2e2c762072380e0c1f0
-SHA512: e8f6bb78a8c6f1029e6ebc3f3e64f7e9857a60d8b3d53b5cd7a38182b380a06cad27b5c0ea299e7091efac5af5a645f29e9453ddb5011637e772d6c106a9eeac
-Description: All-in-one bypass for WhatsApp iOS version deprecation, security build blocks, expiry & full enhancement suite for rootless jailbreaks (iOS 15-18)
-Name: WAImmortal
-Author: turkbro
+Architecture: iphoneos-arm64
+Version: 2027.1.8
+Installed-Size: 1040
+Filename: ./debs/com.turkbro.waimmortal_2027.1.8_iphoneos-arm64.deb
+Size: 244926
+MD5sum: 540f508834161a6fb7c9cd6f373358dd
+SHA1: 2e0be8503656b1099ef893ba5fde3957e6689d81
+SHA256: b5b5b4f4532daa56212cb4a2ee7e0858eac1b279758eed1a97b4353ce64035a1
 SileoDepiction: https://BekEs-505.github.io/depictions/com.turkbro.waimmortal/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.turkbro.waimmortal/index.html
 
@@ -3133,7 +3131,7 @@ Depiction: https://BekEs-505.github.io/depictions/dev.objcmsgsend.iota.ar/index.
 
 Package: dev.px86.encore-lite
 Name: Encore Lite
-Version: 0.6.6
+Version: 0.6.9
 Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
@@ -3146,12 +3144,12 @@ Description: Run App Store apps that need a newer iOS, up to iOS 27.
  then adapts it on the phone so it opens. This takes a moment after each
  install or update, and opening the app before that says so. Not every app
  works.
-Installed-Size: 78271
-Filename: ./debs/dev.px86.encore-lite_0.6.6_iphoneos-arm64.deb
-Size: 10164584
-MD5sum: f0c8ce9f33ae99b09fa6ed71c2b24968
-SHA1: ca28c440056d8cfcb419fb49a49132edbd0fc7e4
-SHA256: d5580bddc73b864e603ec265543c8c2c407d4f77f5938a240624d0c715514897
+Installed-Size: 84574
+Filename: ./debs/dev.px86.encore-lite_0.6.9_iphoneos-arm64.deb
+Size: 10605908
+MD5sum: 8e5f1c671e86e6066ce4387fbfded868
+SHA1: 3937f117aceeb7b2d7d37cb2b88199bfeb3a992b
+SHA256: c0743c684e878d98e58ea0a0ce28cab95ea25846aa0ae942a0e8730f275c55f9
 SileoDepiction: https://BekEs-505.github.io/depictions/dev.px86.encore-lite/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/dev.px86.encore-lite/index.html
 
@@ -5531,3 +5529,88 @@ SHA1: 8be69dc78026e0e1b7c27654e8e2402d860996aa
 SHA256: fe121d820a6b999aa866aa56ca833c50cf5a886805f585600efd5e4e398217a3
 SileoDepiction: https://BekEs-505.github.io/depictions/com.jtis.bridge/depiction.json
 Depiction: https://BekEs-505.github.io/depictions/com.jtis.bridge/index.html
+
+Package: xyz.cypwn.igg
+Maintainer: CyPwn
+Name: iGameGod
+Description: Be the god of your games! Crack features: no update/no sign in/no ads.
+Author: iGameGod
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), ldid, fakeroot, odcctools
+Architecture: iphoneos-arm64
+Version: 0.8.9.8k
+Conflicts: com.gamegod.igg.rootless
+Replaces: com.gamegod.igg.rootless
+Provides: com.gamegod.igg.rootless
+Filename: ./debs/xyz.cypwn.igg_0.8.9.8k_iphoneos-arm64.deb
+Size: 10260250
+MD5sum: 7bfe0b1955db2b39ffa052310e58bff2
+SHA1: 04014c87ba3f55933caff02d4a0b303feea41e83
+SHA256: 596982fa60072bd35e910885c503fb1a0ead4bac751856fd4f75135871dafee9
+SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.igg/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.igg/index.html
+
+Package: xyz.cypwn.hellokeyboardai
+Maintainer: CyPwn
+Name: HelloKeyboardAI
+Description: Quickly activate AI mode.
+Author: zqbb
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: cn.zqbb.hello.keyboard.ai, com.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64
+Version: 6.8.0-8k
+Replaces: com.zqbb.hello.keyboard.ai
+Provides: com.zqbb.hello.keyboard.ai
+Filename: ./debs/xyz.cypwn.hellokeyboardai_6.8.0-8k_iphoneos-arm64.deb
+Size: 12047726
+MD5sum: 9d8be329883d4b2ea2fad8dea587ea57
+SHA1: aa9e6e3f936ce3e11644fe68b54a615ddcc31180
+SHA256: 3b21aa4c8b48a99b230b5f0d51c58844161a8799d4889cc00cc908ed7ad4ec99
+SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.hellokeyboardai/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.hellokeyboardai/index.html
+
+Package: xyz.cypwn.anxietea
+Maintainer: CyPwn
+Name: AnxieTea
+Description: Network monitor and firewall for your iPhone
+Author: AADiOS
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: dev.tattle, com.aadios.anxietea
+Replaces: dev.tattle, com.aadios.anxietea
+Architecture: iphoneos-arm64
+Version: 1.2.1k
+Provides: com.aadios.anxietea
+Filename: ./debs/xyz.cypwn.anxietea_1.2.1k_iphoneos-arm64.deb
+Size: 2957596
+MD5sum: 0909828b22de4da8728b56219c0263f2
+SHA1: 389952c62b9642f3c72eab8e87f4e809a1e53221
+SHA256: 2ea0e6102698e30b06864ff654a425773a3a32137eab3e9d7a0cf2749ce03f12
+SileoDepiction: https://BekEs-505.github.io/depictions/xyz.cypwn.anxietea/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/xyz.cypwn.anxietea/index.html
+
+Package: wiki.qaq.irisin
+Name: Irisin
+Version: 5.3.2
+Architecture: iphoneos-arm64
+Description: Modern package manager for rootless custom firmware
+ Browse your repositories, install and remove packages, keep tweaks updated
+ and read every depiction, on iPhone and iPad. The app runs without root;
+ installs go through a small on-demand root daemon whose helper installs
+ packages natively and registers apps with LaunchServices itself. No dpkg,
+ no uicache.
+Homepage: https://github.com/Lakr233/Irisin
+Maintainer: OwnGoal Studio <no-reply@owngoal.dev>
+Author: OwnGoal Studio <no-reply@owngoal.dev>
+Section: Tweaks
+Priority: optional
+Depends: firmware (>= 15.0)
+Installed-Size: 20020
+Filename: ./debs/wiki.qaq.irisin_5.3.2_iphoneos-arm64.deb
+Size: 5110472
+MD5sum: ba65948e9bbbbc7ebad9c49c21c3f936
+SHA1: 1bc1040f533e7eb48c58e2d59b7c1188492bb515
+SHA256: 2d112c4f2e6e4fad8de44e6a4d81a9e2b7412c5009286b3d99bd94ad92689f89
+SileoDepiction: https://BekEs-505.github.io/depictions/wiki.qaq.irisin/depiction.json
+Depiction: https://BekEs-505.github.io/depictions/wiki.qaq.irisin/index.html
